@@ -50,6 +50,8 @@ export default async function NearbyDetail({ params }: Props) {
   setRequestLocale(lang);
   const labels = nearbyLabels[lang];
   const [history, landscape, access, visit, photo, question, answer] = place.text[lang];
+  const visitor = place.visitor?.[lang];
+  const questions = [[question, answer] as const, ...(visitor?.faq ?? [])];
   const related = nearbyPlaces.filter((candidate) => candidate.slug !== slug);
   const suggestions = [
     ...related.filter((entry) => entry.town === place.town),
@@ -78,6 +80,7 @@ export default async function NearbyDetail({ params }: Props) {
         <header className="mb-7">
           <p className="mb-2" style={{ color: 'var(--text-muted)' }}>{place.town} · {categories[place.category][lang]}</p>
           <h1 className="font-display text-4xl sm:text-6xl font-bold">{place.name}</h1>
+          {visitor && <p className="mt-4 max-w-2xl leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{visitor.intro}</p>}
           <a className="mt-4 inline-block underline" href={`https://www.google.com/maps/search/?api=1&query=${query}`}>{labels.maps}</a>
         </header>
         {place.image
@@ -85,23 +88,27 @@ export default async function NearbyDetail({ params }: Props) {
               <img src={place.image.url} alt={place.name} className="w-full max-h-96 object-contain rounded-2xl" />
               <figcaption className="mt-2 text-sm"><a className="underline" href={place.image.page}>{place.image.credit}</a></figcaption>
             </figure>
-          : <div className="rounded-2xl grid place-items-center mb-6 h-36 sm:h-52 border" style={{ background: 'var(--bg-tertiary)', borderColor: 'var(--border-color)', color: 'var(--text-muted)' }}>{labels.pending}</div>}
+          : visitor ? null : <div className="rounded-2xl grid place-items-center mb-6 h-36 sm:h-52 border" style={{ background: 'var(--bg-tertiary)', borderColor: 'var(--border-color)', color: 'var(--text-muted)' }}>{labels.pending}</div>}
         <section className="rounded-xl border px-5 py-4 mb-8" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
           <h2 className="font-semibold">{labels.manager}</h2>
           {place.manager ? <a className="underline" href={place.source}>{place.manager}</a> : <p>{labels.unknown}</p>}
+          {visitor && <p className="mt-2 text-sm" style={{ color: 'var(--text-secondary)' }}>{place.visitor?.address}</p>}
         </section>
         {[[labels.history, history], [labels.landscape, landscape], [labels.access, access], [labels.visit, visit], [labels.photo, photo]].map(([heading, content]) => (
           <section key={heading} className="my-8 max-w-3xl">
             <h2 className="font-display text-2xl font-semibold mb-2">{heading}</h2>
             <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{content}</p>
+            {heading === labels.visit && visitor && <p className="mt-3 leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{visitor.practical}</p>}
           </section>
         ))}
         <section className="my-8">
           <h2 className="font-display text-2xl font-semibold mb-3">{labels.faq}</h2>
-          <details className="rounded-xl border p-4" style={{ borderColor: 'var(--border-color)' }}>
-            <summary className="cursor-pointer font-semibold">{question}</summary>
-            <p className="mt-2 leading-relaxed">{answer}</p>
-          </details>
+          {questions.map(([prompt, response]) => (
+            <details key={prompt} className={visitor ? "mb-2 rounded-xl border p-4" : "rounded-xl border p-4"} style={{ borderColor: 'var(--border-color)' }}>
+              <summary className="cursor-pointer font-semibold">{prompt}</summary>
+              <p className="mt-2 leading-relaxed">{response}</p>
+            </details>
+          ))}
         </section>
         <section className="my-8">
           <h2 className="font-display text-2xl font-semibold mb-3">{labels.maps}</h2>

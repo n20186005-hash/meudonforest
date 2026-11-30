@@ -1,6 +1,7 @@
 import { forestPlaces } from './forest';
 import { meudonPlaces } from './meudon';
 import { regionalPlaces } from './region';
+import { museumPlaces } from './museums';
 
 type Localized = Record<'fr' | 'en' | 'zh', string>;
 
@@ -14,10 +15,15 @@ export type NearbyPlace = {
   source: string;
   more?: string;
   image?: { url: string; credit: string; page: string };
+  visitor?: { address: string } & Record<'fr' | 'en' | 'zh', {
+    intro: string;
+    practical: string;
+    faq: ReadonlyArray<readonly [string, string]>;
+  }>;
   text: Record<'fr' | 'en' | 'zh', readonly [string, string, string, string, string, string, string]>;
 };
 
-export const nearbyPlaces: NearbyPlace[] = [...forestPlaces, ...meudonPlaces, ...regionalPlaces];
+export const nearbyPlaces: NearbyPlace[] = [...forestPlaces, ...meudonPlaces, ...regionalPlaces, ...museumPlaces];
 
 export function nearbyHref(place: NearbyPlace) {
   return { pathname: '/a-proximite/[place]' as const, params: { place: place.slug } };
