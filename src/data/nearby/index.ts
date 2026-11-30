@@ -18,6 +18,7 @@ import { suresnesIssyPlaces } from './suresnes-issy';
 import { issyChatenayPlaces } from './issy-chatenay';
 import { sainteJamesPlace } from './sainte-james';
 import { rothschildPark } from './rothschild';
+import { cheminIlePark } from './nanterre-riverside';
 
 type Localized = Record<'fr' | 'en' | 'zh', string>;
 
@@ -39,7 +40,7 @@ export type NearbyPlace = {
   text: Record<'fr' | 'en' | 'zh', readonly [string, string, string, string, string, string, string]>;
 };
 
-export const nearbyPlaces: NearbyPlace[] = [...forestPlaces, ...meudonPlaces, ...regionalPlaces, ...museumPlaces, ...jardyBelmondoPlaces, ...clamartSceauxPlaces, ...boulogneArtPlaces, ...issySevresPlaces, ...auteuilBillancourtPlaces, ...vanvesVersaillesPlaces, ...architectureVenues, ...molitorJavelPlaces, ...natureBrassensPlaces, ...versaillesClamartPlaces, ...lesserBagatellePlaces, ...valerienJouyPlaces, ...suresnesIssyPlaces, ...issyChatenayPlaces, sainteJamesPlace, rothschildPark];
+export const nearbyPlaces: NearbyPlace[] = [...forestPlaces, ...meudonPlaces, ...regionalPlaces, ...museumPlaces, ...jardyBelmondoPlaces, ...clamartSceauxPlaces, ...boulogneArtPlaces, ...issySevresPlaces, ...auteuilBillancourtPlaces, ...vanvesVersaillesPlaces, ...architectureVenues, ...molitorJavelPlaces, ...natureBrassensPlaces, ...versaillesClamartPlaces, ...lesserBagatellePlaces, ...valerienJouyPlaces, ...suresnesIssyPlaces, ...issyChatenayPlaces, sainteJamesPlace, rothschildPark, cheminIlePark];
 
 export function nearbyHref(place: NearbyPlace) {
   return { pathname: '/a-proximite/[place]' as const, params: { place: place.slug } };
