@@ -36,6 +36,7 @@ import { museeMauriceDenis } from './musee-maurice-denis';
 import { maisonLeonBlum } from './maison-leon-blum';
 import { maisonZolaMuseeDreyfus } from './maison-zola-musee-dreyfus';
 import { villaSavoye } from './villa-savoye';
+import { museeJouetPoissy } from './musee-jouet-poissy';
 
 type Localized = Record<'fr' | 'en' | 'zh', string>;
 
@@ -57,7 +58,7 @@ export type NearbyPlace = {
   text: Record<'fr' | 'en' | 'zh', readonly [string, string, string, string, string, string, string]>;
 };
 
-export const nearbyPlaces: NearbyPlace[] = [...forestPlaces, ...meudonPlaces, ...regionalPlaces, ...museumPlaces, ...jardyBelmondoPlaces, ...clamartSceauxPlaces, ...boulogneArtPlaces, ...issySevresPlaces, ...auteuilBillancourtPlaces, ...vanvesVersaillesPlaces, ...architectureVenues, ...molitorJavelPlaces, ...natureBrassensPlaces, ...versaillesClamartPlaces, ...lesserBagatellePlaces, ...valerienJouyPlaces, ...suresnesIssyPlaces, ...issyChatenayPlaces, sainteJamesPlace, rothschildPark, cheminIlePark, andreMalrauxPark, anciennePoste, jeuDePaume, bertheMorisot, museeMarly, monteCristo, museeFournaise, museeArtSoufis, museeGrenouillere, maisonDebussy, museeArcheologieNationale, chateauMalmaison, museeHistoireRueil, museeMauriceDenis, maisonLeonBlum, maisonZolaMuseeDreyfus, villaSavoye];
+export const nearbyPlaces: NearbyPlace[] = [...forestPlaces, ...meudonPlaces, ...regionalPlaces, ...museumPlaces, ...jardyBelmondoPlaces, ...clamartSceauxPlaces, ...boulogneArtPlaces, ...issySevresPlaces, ...auteuilBillancourtPlaces, ...vanvesVersaillesPlaces, ...architectureVenues, ...molitorJavelPlaces, ...natureBrassensPlaces, ...versaillesClamartPlaces, ...lesserBagatellePlaces, ...valerienJouyPlaces, ...suresnesIssyPlaces, ...issyChatenayPlaces, sainteJamesPlace, rothschildPark, cheminIlePark, andreMalrauxPark, anciennePoste, jeuDePaume, bertheMorisot, museeMarly, monteCristo, museeFournaise, museeArtSoufis, museeGrenouillere, maisonDebussy, museeArcheologieNationale, chateauMalmaison, museeHistoireRueil, museeMauriceDenis, maisonLeonBlum, maisonZolaMuseeDreyfus, villaSavoye, museeJouetPoissy];
 
 export function nearbyHref(place: NearbyPlace) {
   return { pathname: '/a-proximite/[place]' as const, params: { place: place.slug } };
