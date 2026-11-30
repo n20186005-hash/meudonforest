@@ -5,6 +5,7 @@ import { museumPlaces } from './museums';
 import { jardyBelmondoPlaces } from './jardy-belmondo';
 import { clamartSceauxPlaces } from './clamart-sceaux';
 import { boulogneArtPlaces } from './boulogne-art';
+import { issySevresPlaces } from './issy-sevres';
 
 type Localized = Record<'fr' | 'en' | 'zh', string>;
 
@@ -26,7 +27,7 @@ export type NearbyPlace = {
   text: Record<'fr' | 'en' | 'zh', readonly [string, string, string, string, string, string, string]>;
 };
 
-export const nearbyPlaces: NearbyPlace[] = [...forestPlaces, ...meudonPlaces, ...regionalPlaces, ...museumPlaces, ...jardyBelmondoPlaces, ...clamartSceauxPlaces, ...boulogneArtPlaces];
+export const nearbyPlaces: NearbyPlace[] = [...forestPlaces, ...meudonPlaces, ...regionalPlaces, ...museumPlaces, ...jardyBelmondoPlaces, ...clamartSceauxPlaces, ...boulogneArtPlaces, ...issySevresPlaces];
 
 export function nearbyHref(place: NearbyPlace) {
   return { pathname: '/a-proximite/[place]' as const, params: { place: place.slug } };
