@@ -10,6 +10,7 @@ import { auteuilBillancourtPlaces } from './auteuil-billancourt';
 import { vanvesVersaillesPlaces } from './vanves-versailles';
 import { architectureVenues } from './architecture-venues';
 import { molitorJavelPlaces } from './molitor-javel';
+import { natureBrassensPlaces } from './nature-brassens';
 
 type Localized = Record<'fr' | 'en' | 'zh', string>;
 
@@ -31,7 +32,7 @@ export type NearbyPlace = {
   text: Record<'fr' | 'en' | 'zh', readonly [string, string, string, string, string, string, string]>;
 };
 
-export const nearbyPlaces: NearbyPlace[] = [...forestPlaces, ...meudonPlaces, ...regionalPlaces, ...museumPlaces, ...jardyBelmondoPlaces, ...clamartSceauxPlaces, ...boulogneArtPlaces, ...issySevresPlaces, ...auteuilBillancourtPlaces, ...vanvesVersaillesPlaces, ...architectureVenues, ...molitorJavelPlaces];
+export const nearbyPlaces: NearbyPlace[] = [...forestPlaces, ...meudonPlaces, ...regionalPlaces, ...museumPlaces, ...jardyBelmondoPlaces, ...clamartSceauxPlaces, ...boulogneArtPlaces, ...issySevresPlaces, ...auteuilBillancourtPlaces, ...vanvesVersaillesPlaces, ...architectureVenues, ...molitorJavelPlaces, ...natureBrassensPlaces];
 
 export function nearbyHref(place: NearbyPlace) {
   return { pathname: '/a-proximite/[place]' as const, params: { place: place.slug } };
