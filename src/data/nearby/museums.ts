@@ -10,6 +10,11 @@ export const museumPlaces: NearbyPlace[] = [
     map: 'Musée départemental Albert-Kahn, 2 rue du Port, 92100 Boulogne-Billancourt, France',
     source: 'https://albert-kahn.hauts-de-seine.fr/ma-visite/informations-pratiques',
     more: 'https://albert-kahn.hauts-de-seine.fr/les-collections/presentation/jardin/',
+    image: {
+      url: '/nearby/musee-albert-kahn.webp',
+      credit: 'Dinkum · CC0',
+      page: 'https://commons.wikimedia.org/wiki/File:Jardin_Albert_Kahn_Pont_Japonais.JPG',
+    },
     text: {
       fr: [
         "Entre 1895 et 1920, le banquier Albert Kahn achète des parcelles autour de sa villa pour aménager un jardin à scènes. Le musée départemental conserve aussi les Archives de la Planète. Les autochromes du domaine permettent de comparer le jardin du début du XXe siècle avec ses aménagements actuels.",

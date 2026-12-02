@@ -1,3 +1,4 @@
+import { regionalVisit } from '@/data/nearby/regional-visits';
 import type { Metadata } from 'next';
 import { hasLocale } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
@@ -57,14 +58,20 @@ export default async function NearbyDetail({ params }: Props) {
   const hangar = ['hangar-y', 'bassin-de-chalais'].includes(slug) ? hangarVisit[lang] : undefined;
   const publicForest = Boolean(local && !hangar);
   const schedule = localSchedules[slug];
-  const address = local?.address ?? schedule?.address ?? place.visitor?.address;
-  const visitorSource = schedule?.source ?? place.more ?? place.source;
-  const hours = hangar?.hours ?? schedule?.hours[lang] ?? (publicForest ? guide.day : undefined);
-  const tickets = hangar?.tickets ?? schedule?.tickets?.[lang] ?? (publicForest ? guide.free : undefined);
+  const regional = regionalVisit(slug);
+  const regionalText = regional?.text[lang];
+  const route = regionalText?.route ?? local?.route[lang];
+  const stay = regionalText?.stay ?? (local ? localStay[lang] : undefined);
+  const practical = regionalText?.practical ?? hangar?.facilities ?? visitor?.practical;
+  const address = regional?.address ?? local?.address ?? schedule?.address ?? place.visitor?.address;
+  const visitorSource = regional?.source ?? schedule?.source ?? place.more ?? place.source;
+  const hours = regionalText?.hours ?? hangar?.hours ?? schedule?.hours[lang] ?? (publicForest ? guide.day : undefined);
+  const tickets = regionalText?.tickets ?? hangar?.tickets ?? schedule?.tickets?.[lang] ?? (publicForest ? guide.free : undefined);
   const supplementalAnswers = [access, hangar?.facilities ?? visitor?.practical ?? visit, landscape, photo, null];
   const questions = [
     [question, answer],
     ...(visitor?.faq ?? []),
+    ...(regionalText?.faq ?? []),
     ...(hangar?.faq ?? []),
     ...(publicForest ? forestFaq[lang] : []),
     ...guide.faq.map((prompt, index) => [prompt, supplementalAnswers[index]]),
@@ -114,7 +121,7 @@ export default async function NearbyDetail({ params }: Props) {
           <div className="p-5 sm:p-8">
             <p className="mb-2" style={{ color: 'var(--text-muted)' }}>{place.town} · {categories[place.category][lang]}</p>
             <h1 className="font-display text-4xl sm:text-6xl font-bold">{place.name}</h1>
-
+            {regionalText && <p className="mt-3 max-w-3xl" style={{ color: 'var(--text-secondary)' }}>{regionalText.hours}</p>}
             <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
               <a className="font-semibold underline" href="#opening-hours">{guide.hours}</a>
               <a className="font-semibold underline" href={maps}>{guide.openMap}</a>
@@ -153,33 +160,33 @@ export default async function NearbyDetail({ params }: Props) {
           <section>
             <h2 className="font-display text-2xl font-semibold mb-2">{guide.tickets}</h2>
             {tickets && <p className="mb-2">{tickets}</p>}
-            {!publicForest && !schedule?.tickets && <a href={visitorSource} className="underline">{guide.booking}</a>}
+            {!publicForest && (!schedule?.tickets || regional?.booking) && <a href={regional?.booking ?? visitorSource} className="underline">{guide.booking}</a>}
           </section>
         </div>
         <section className="my-8 max-w-3xl">
           <h2 className="font-display text-2xl font-semibold mb-2">{labels.access}</h2>
           <p>{access}</p>
         </section>
-        {local && (
+        {route && (
           <section className="my-8 max-w-3xl">
             <h2 className="font-display text-2xl font-semibold mb-2">{guide.route}</h2>
-            <ol className="list-decimal space-y-2 pl-6">{local.route[lang].map((step) => <li key={step}>{step}</li>)}</ol>
+            <ol className="list-decimal space-y-2 pl-6">{route.map((step) => <li key={step}>{step}</li>)}</ol>
           </section>
         )}
-        {(visitor || hangar) && (
+        {practical && (
           <section className="my-8 max-w-3xl">
             <h2 className="font-display text-2xl font-semibold mb-2">{labels.visit}</h2>
-            <p>{hangar?.facilities ?? visitor?.practical}</p>
+            <p>{practical}</p>
           </section>
         )}
         <section className="my-8 max-w-3xl">
           <h2 className="font-display text-2xl font-semibold mb-2">{labels.photo}</h2>
           <p>{photo}</p>
         </section>
-        {local && (
+        {stay && (
           <section className="my-8 max-w-3xl">
             <h2 className="font-display text-2xl font-semibold mb-2">{guide.lodging}</h2>
-            <p>{localStay[lang]}</p>
+            <p>{stay}</p>
           </section>
         )}
         <section className="my-8">

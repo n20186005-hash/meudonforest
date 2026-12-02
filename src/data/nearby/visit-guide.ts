@@ -148,6 +148,7 @@ type Schedule = {
 
 export const localSchedules: Readonly<Record<string, Schedule>> = {
   'terrasse-de-meudon': { address: 'Place Jules Janssen, 92190 Meudon', hours: municipalHours, source: municipalParks },
+  'parc-du-tronchet': { address: 'Avenue du Maréchal Leclerc, 92360 Meudon-la-Forêt', hours: municipalHours, source: municipalParks },
   'parc-paumier': { address: 'Rue du Haut-Arthelon, 92190 Meudon', hours: municipalHours, source: municipalParks },
   'potager-du-dauphin': { address: '15 Rue de Porto-Riche, 92190 Meudon', hours: municipalHours, source: municipalParks },
   'orangerie-de-meudon': {
