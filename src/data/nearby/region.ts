@@ -83,6 +83,11 @@ export const regionalPlaces: NearbyPlace[] = [
   {
     slug: 'maison-de-chateaubriand', name: 'Maison de Chateaubriand', town: 'Châtenay-Malabry', map: 'Maison de Chateaubriand, 87 rue de Chateaubriand, Châtenay-Malabry', category: 'culture', manager: department,
     source: 'https://maisondechateaubriand.hauts-de-seine.fr/', more: valley,
+    image: {
+      url: '/nearby/maison-de-chateaubriand.webp',
+      credit: 'Myrabella · CC BY-SA 3.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Maison_Chateaubriand_Vallee-aux-Loups.jpg',
+    },
     text: {
       fr: ["Chateaubriand a vécu dans cette maison de la Vallée-aux-Loups. Le parcours met en relation sa vie, son écriture et l’histoire des jardins.", "La maison et ses abords donnent une échelle intime à la visite. Regardez le rapport entre les pièces du musée, les arbres du domaine et le terrain en pente.", "Ciblez l’entrée de la Maison de Chateaubriand à Châtenay-Malabry. Le domaine comprend plusieurs sites : vérifiez le dernier tronçon piéton en fonction de l’arrêt.", "Consultez les conditions des visites de la maison. Si vous ajoutez l’Arboretum, préparez le trajet entre les deux entrées.", "Cadrez la maison à distance depuis une allée autorisée. Renseignez-vous sur les photographies à l’intérieur avant de sortir l’appareil.", "La maison et l’arboretum sont-ils la même visite ?", "Le domaine regroupe plusieurs sites. La maison et l’Arboretum ont chacun leur parcours et leur accès à vérifier."],
       en: ["Chateaubriand lived in this house in the Vallée-aux-Loups. The visit connects his biography and writing with the history of the grounds.", "The house and its grounds make for a small-scale visit. Notice the relation between the museum rooms, the trees and the sloping land.", "Pin the Maison de Chateaubriand entrance in Châtenay-Malabry. The estate has several sites, so check the last walking section from your stop.", "Check arrangements for the house. If adding the Arboretum, plan the walk between their entrances.", "Frame the house from a permitted path at a distance. Ask about photography rules before taking pictures inside.", "Are the house and arboretum the same visit?", "The estate includes several sites. The house and the Arboretum each have their own route and access arrangements."],

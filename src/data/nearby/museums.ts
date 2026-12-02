@@ -81,6 +81,11 @@ export const museumPlaces: NearbyPlace[] = [
     map: 'Musée des Avelines, 60 rue Gounod, 92210 Saint-Cloud, France',
     source: 'https://www.musee-saintcloud.fr/venir-au-musee',
     more: 'https://www.musee-saintcloud.fr/un-musee-dart-et-dhistoire',
+    image: {
+      url: '/nearby/musee-des-avelines.webp',
+      credit: 'Moonik · CC BY-SA 3.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Saint-Cloud_Mus%C3%A9e_des_Avelines_001.JPG',
+    },
     text: {
       fr: [
         "Le musée municipal de Saint-Cloud occupe la villa Brunet, construite dans les années 1930 pour le pharmacien et collectionneur Alfred Daniel Brunet. Ses collections retracent l’histoire de la ville, du château disparu aux artistes qui y ont séjourné.",

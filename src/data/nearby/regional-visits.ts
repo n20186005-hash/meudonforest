@@ -110,6 +110,66 @@ const visits: Record<string, RegionalVisit> = {
       },
     },
   },
+  'musee-des-avelines': {
+    address: '60 rue Gounod, 92210 Saint-Cloud',
+    source: 'https://www.musee-saintcloud.fr/',
+    text: {
+      fr: {
+        hours: 'Du mercredi au samedi de 12 h à 18 h, le dimanche de 14 h à 18 h. Fermé les jours fériés et en août. Fermeture de fin d’année du 23 décembre 2026 au 1er janvier 2027 inclus.',
+        tickets: 'Entrée gratuite.',
+        practical: 'Consultez le programme des ateliers avant une sortie en famille. L’âge conseillé figure sur chaque activité.',
+        stay: 'Choisissez le quartier de la gare de Saint-Cloud si vous combinez le musée avec le domaine national.',
+        route: ['Depuis l’arrêt Général Leclerc, rejoignez le jardin au 60 rue Gounod.', 'Repérez la villa Brunet depuis le jardin, puis entrez au musée.', 'Choisissez une vue ancienne de Saint-Cloud et comparez-la avec les repères du quartier à la sortie.'],
+        faq: [['L’entrée est-elle payante ?', 'L’entrée au musée est gratuite.'], ['Puis-je venir le dimanche matin ?', 'Le musée ouvre à 14 h le dimanche.'], ['Y a-t-il des activités pour les enfants ?', 'Le programme propose des ateliers par âge et des activités parent-enfant.']],
+      },
+      en: {
+        hours: 'Wednesday–Saturday noon–6 pm and Sunday 2–6 pm. Closed on public holidays and in August. Year-end closure runs from 23 December 2026 to 1 January 2027 inclusive.',
+        tickets: 'Free museum admission.',
+        practical: 'Check the workshop calendar for a family visit. Each activity lists the suggested age.',
+        stay: 'Stay near Saint-Cloud station to combine the museum with a walk in the national estate.',
+        route: ['From the Général Leclerc stop, head to the garden at 60 Rue Gounod.', 'Look at Villa Brunet from the garden, then enter the museum.', 'Pick an old view of Saint-Cloud and compare it with the neighbourhood on your way out.'],
+        faq: [['Do I pay to enter?', 'Museum admission is free.'], ['Can I visit on Sunday morning?', 'The museum opens at 2 pm on Sunday.'], ['Are there activities for children?', 'The programme lists workshops for specific ages and parent-child activities.']],
+      },
+      zh: {
+        hours: '周三至周六 12:00–18:00，周日 14:00–18:00。公共假日和 8 月闭馆。2026 年 12 月 23 日至 2027 年 1 月 1 日闭馆。',
+        tickets: '博物馆免费入场。',
+        practical: '带孩子来可以先看活动日历，每场工作坊均标注适龄范围。',
+        stay: '想同一天游博物馆和圣克卢国家庄园，住宿可选圣克卢火车站附近。',
+        route: ['从 Général Leclerc 站步行到 Rue Gounod 60 号的花园入口。', '在花园看布吕内别墅外观，再进馆参观。', '选一幅圣克卢旧景，出馆后对照周边街区的地标。'],
+        faq: [['入馆收费吗？', '博物馆免费入场。'], ['周日上午能参观吗？', '周日 14:00 开馆。'], ['有适合孩子的活动吗？', '活动日历列出不同年龄段的工作坊以及亲子活动。']],
+      },
+    },
+  },
+  'maison-de-chateaubriand': {
+    address: '87 rue de Chateaubriand, 92290 Châtenay-Malabry',
+    source: 'https://www.chatenay-malabry.fr/loisirs/maison-de-chateaubriand/',
+    text: {
+      fr: {
+        hours: 'Maison du mardi au dimanche à partir de 13 h. Fermeture à 16 h 30 de novembre à février, à 18 h en mars et octobre, à 18 h 30 d’avril à septembre. Dernière entrée 45 minutes avant. Parc ouvert à 9 h, maison et parc fermés les 1er janvier et 25 décembre.',
+        tickets: 'Parc gratuit. Maison : 4 €, réduit 3 €. Pendant les expositions : 5 €, réduit 4 €. Premier dimanche du mois gratuit.',
+        practical: 'Arrivez dans le parc le matin si vous souhaitez marcher avant l’ouverture de la maison. Pour visiter les salles, gardez 45 minutes de marge avant la fermeture.',
+        stay: 'Choisissez Châtenay-Malabry pour consacrer du temps à la Vallée-aux-Loups, ou Robinson pour privilégier le RER B.',
+        route: ['Entrez dans le domaine par le 87 rue de Chateaubriand.', 'Faites le tour de la maison par les allées du parc pour situer la demeure dans le relief.', 'Entrez dans la maison après 13 h, puis revenez au parc pour terminer la promenade.'],
+        faq: [['Le parc est-il payant ?', 'Le parc est gratuit, la maison dispose de sa propre billetterie.'], ['Puis-je visiter la maison le matin ?', 'Les matinées sont réservées aux groupes. Les visites individuelles commencent à 13 h.'], ['Quel jour la maison est-elle gratuite ?', 'L’entrée est gratuite le premier dimanche du mois.']],
+      },
+      en: {
+        hours: 'House opens Tuesday–Sunday from 1 pm. It closes at 4:30 pm November–February, 6 pm in March and October, and 6:30 pm April–September. Last admission 45 minutes before closing. The park opens at 9 am. Both close on 1 January and 25 December.',
+        tickets: 'The park is free. House €4 full price or €3 reduced. During exhibitions, €5 full price or €4 reduced. Free on the first Sunday of the month.',
+        practical: 'Start in the park in the morning if you want a walk before the house opens. Allow for the last admission, 45 minutes before closing.',
+        stay: 'Choose Châtenay-Malabry for time in the Vallée-aux-Loups, or Robinson for access to RER B.',
+        route: ['Enter the grounds at 87 Rue de Chateaubriand.', 'Use the garden paths to see how the house sits in the landscape.', 'Visit the house after 1 pm, then return to the park to finish the walk.'],
+        faq: [['Is there a charge for the park?', 'The park is free. The house has separate admission.'], ['Can individuals visit the house in the morning?', 'Mornings are reserved for groups. Individual visits start at 1 pm.'], ['When is house admission free?', 'House admission is free on the first Sunday of the month.']],
+      },
+      zh: {
+        hours: '故居周二至周日 13:00 开馆，11 月至次年 2 月 16:30 闭馆，3 月和 10 月 18:00 闭馆，4–9 月 18:30 闭馆。闭馆前 45 分钟停止入场。公园 09:00 开门，故居和公园均在 1 月 1 日、12 月 25 日关闭。',
+        tickets: '公园免费。故居全价 4 欧元、优惠价 3 欧元，展览期间为 5 欧元及 4 欧元。每月第一个周日免费。',
+        practical: '上午适合先走公园，想进故居请把闭馆前 45 分钟的停止入场时间算进行程。',
+        stay: '想多留时间游狼谷，可住沙特奈马拉布里。优先考虑 RER B 接驳，可住 Robinson 站附近。',
+        route: ['从 Rue de Chateaubriand 87 号进园。', '先走故居周围的花园步道，看看建筑和坡地的关系。', '13:00 后入内参观故居，出馆可回到公园再走一段。'],
+        faq: [['公园需要买票吗？', '公园免费，参观故居另购门票。'], ['上午能进故居参观吗？', '上午时段留给团体，散客从 13:00 开始入场。'], ['故居什么时候免费？', '每月第一个周日免费入场。']],
+      },
+    },
+  },
 };
 
 export function regionalVisit(slug: string) {
