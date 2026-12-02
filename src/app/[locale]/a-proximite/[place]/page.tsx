@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import { Link } from '@/i18n/navigation';
 import { routing, type Locale } from '@/i18n/routing';
 import { nearbyHref, nearbyPlaces, nearbyLabels, categories, mapQuery } from '@/data/nearby';
+import { forestFaq, guideLabels, hangarVisit, localSchedules, localStay, localVisits } from '@/data/nearby/visit-guide';
 import { absoluteUrl, buildAlternates } from '@/lib/seo';
 import { buildBreadcrumbSchema, buildWebPageSchema } from '@/lib/site';
 import { NearbyCards } from '@/components/NearbyPlaces';
@@ -51,7 +52,23 @@ export default async function NearbyDetail({ params }: Props) {
   const labels = nearbyLabels[lang];
   const [history, landscape, access, visit, photo, question, answer] = place.text[lang];
   const visitor = place.visitor?.[lang];
-  const questions = [[question, answer] as const, ...(visitor?.faq ?? [])];
+  const guide = guideLabels[lang];
+  const local = localVisits[slug];
+  const hangar = ['hangar-y', 'bassin-de-chalais'].includes(slug) ? hangarVisit[lang] : undefined;
+  const publicForest = Boolean(local && !hangar);
+  const schedule = localSchedules[slug];
+  const address = local?.address ?? schedule?.address ?? place.visitor?.address;
+  const visitorSource = schedule?.source ?? place.more ?? place.source;
+  const hours = hangar?.hours ?? schedule?.hours[lang] ?? (publicForest ? guide.day : undefined);
+  const tickets = hangar?.tickets ?? schedule?.tickets?.[lang] ?? (publicForest ? guide.free : undefined);
+  const supplementalAnswers = [access, hangar?.facilities ?? visitor?.practical ?? visit, landscape, photo, null];
+  const questions = [
+    [question, answer],
+    ...(visitor?.faq ?? []),
+    ...(hangar?.faq ?? []),
+    ...(publicForest ? forestFaq[lang] : []),
+    ...guide.faq.map((prompt, index) => [prompt, supplementalAnswers[index]]),
+  ];
   const related = nearbyPlaces.filter((candidate) => candidate.slug !== slug);
   const suggestions = [
     ...related.filter((entry) => entry.town === place.town),
@@ -59,6 +76,16 @@ export default async function NearbyDetail({ params }: Props) {
   ].slice(0, 3);
   const url = absoluteUrl(nearbyHref(place), lang);
   const query = mapQuery(place);
+  const maps = `https://www.google.com/maps/search/?api=1&query=${query}`;
+  const facts = [[guide.type, categories[place.category][lang]], [guide.locality, place.town]];
+  if (address) facts.push([guide.address, address]);
+  if (place.manager) facts.push([labels.manager, place.manager]);
+  const sections = [
+    [guide.explore, visitor?.intro ?? landscape],
+    [guide.tips, visit],
+    ...(visitor ? [[labels.landscape, landscape]] : []),
+    [guide.about, history],
+  ];
 
   return (
     <>
@@ -77,43 +104,104 @@ export default async function NearbyDetail({ params }: Props) {
           <Link href="/a-proximite" className="underline">{labels.name}</Link>
           <div className="ml-auto"><LanguageToggle /></div>
         </nav>
-        <header className="mb-7">
-          <p className="mb-2" style={{ color: 'var(--text-muted)' }}>{place.town} · {categories[place.category][lang]}</p>
-          <h1 className="font-display text-4xl sm:text-6xl font-bold">{place.name}</h1>
-          {visitor && <p className="mt-4 max-w-2xl leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{visitor.intro}</p>}
-          <a className="mt-4 inline-block underline" href={`https://www.google.com/maps/search/?api=1&query=${query}`}>{labels.maps}</a>
-        </header>
-        {place.image
-          ? <figure className="mb-6">
-              <img src={place.image.url} alt={place.name} className="w-full max-h-96 object-contain rounded-2xl" />
-              <figcaption className="mt-2 text-sm"><a className="underline" href={place.image.page}>{place.image.credit}</a></figcaption>
+        <header className="mb-8 rounded-2xl overflow-hidden border" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
+          {place.image && (
+            <figure>
+              <img src={place.image.url} alt={place.name} className="w-full max-h-96 object-contain" style={{ background: 'var(--bg-tertiary)' }} />
+              <figcaption className="px-5 pt-2 text-sm"><a className="underline" href={place.image.page}>{place.image.credit}</a></figcaption>
             </figure>
-          : visitor ? null : <div className="rounded-2xl grid place-items-center mb-6 h-36 sm:h-52 border" style={{ background: 'var(--bg-tertiary)', borderColor: 'var(--border-color)', color: 'var(--text-muted)' }}>{labels.pending}</div>}
-        <section className="rounded-xl border px-5 py-4 mb-8" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
-          <h2 className="font-semibold">{labels.manager}</h2>
-          {place.manager ? <a className="underline" href={place.source}>{place.manager}</a> : <p>{labels.unknown}</p>}
-          {visitor && <p className="mt-2 text-sm" style={{ color: 'var(--text-secondary)' }}>{place.visitor?.address}</p>}
-        </section>
-        {[[labels.history, history], [labels.landscape, landscape], [labels.access, access], [labels.visit, visit], [labels.photo, photo]].map(([heading, content]) => (
+          )}
+          <div className="p-5 sm:p-8">
+            <p className="mb-2" style={{ color: 'var(--text-muted)' }}>{place.town} · {categories[place.category][lang]}</p>
+            <h1 className="font-display text-4xl sm:text-6xl font-bold">{place.name}</h1>
+
+            <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+              <a className="font-semibold underline" href="#opening-hours">{guide.hours}</a>
+              <a className="font-semibold underline" href={maps}>{guide.openMap}</a>
+            </div>
+          </div>
+        </header>
+        {place.manager && (
+          <section className="rounded-xl border px-5 py-4 mb-8" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
+            <h2 className="font-semibold">{labels.manager}</h2>
+            <a className="underline" href={place.source}>{place.manager}</a>
+          </section>
+        )}
+        {sections.map(([heading, content]) => (
           <section key={heading} className="my-8 max-w-3xl">
             <h2 className="font-display text-2xl font-semibold mb-2">{heading}</h2>
             <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{content}</p>
-            {heading === labels.visit && visitor && <p className="mt-3 leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{visitor.practical}</p>}
           </section>
         ))}
         <section className="my-8">
+          <h2 className="font-display text-2xl font-semibold mb-3">{guide.basics}</h2>
+          <dl className="grid sm:grid-cols-2 gap-3 rounded-xl border p-5" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
+            {facts.map(([label, value]) => (
+              <div key={label}>
+                <dt className="font-semibold">{label}</dt>
+                <dd style={{ color: 'var(--text-secondary)' }}>{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+        <div className="my-8 grid sm:grid-cols-2 gap-5">
+          <section id="opening-hours">
+            <h2 className="font-display text-2xl font-semibold mb-2">{guide.hours}</h2>
+            {hours && <p className="mb-2">{hours}</p>}
+            <a href={visitorSource} className="underline">{guide.schedule}</a>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl font-semibold mb-2">{guide.tickets}</h2>
+            {tickets && <p className="mb-2">{tickets}</p>}
+            {!publicForest && !schedule?.tickets && <a href={visitorSource} className="underline">{guide.booking}</a>}
+          </section>
+        </div>
+        <section className="my-8 max-w-3xl">
+          <h2 className="font-display text-2xl font-semibold mb-2">{labels.access}</h2>
+          <p>{access}</p>
+        </section>
+        {local && (
+          <section className="my-8 max-w-3xl">
+            <h2 className="font-display text-2xl font-semibold mb-2">{guide.route}</h2>
+            <ol className="list-decimal space-y-2 pl-6">{local.route[lang].map((step) => <li key={step}>{step}</li>)}</ol>
+          </section>
+        )}
+        {(visitor || hangar) && (
+          <section className="my-8 max-w-3xl">
+            <h2 className="font-display text-2xl font-semibold mb-2">{labels.visit}</h2>
+            <p>{hangar?.facilities ?? visitor?.practical}</p>
+          </section>
+        )}
+        <section className="my-8 max-w-3xl">
+          <h2 className="font-display text-2xl font-semibold mb-2">{labels.photo}</h2>
+          <p>{photo}</p>
+        </section>
+        {local && (
+          <section className="my-8 max-w-3xl">
+            <h2 className="font-display text-2xl font-semibold mb-2">{guide.lodging}</h2>
+            <p>{localStay[lang]}</p>
+          </section>
+        )}
+        <section className="my-8">
+          <h2 className="font-display text-2xl font-semibold mb-2">{guide.reviews}</h2>
+          <a className="underline" href={maps}>{guide.reviewLink}</a>
+        </section>
+        <section className="my-8">
           <h2 className="font-display text-2xl font-semibold mb-3">{labels.faq}</h2>
           {questions.map(([prompt, response]) => (
-            <details key={prompt} className={visitor ? "mb-2 rounded-xl border p-4" : "rounded-xl border p-4"} style={{ borderColor: 'var(--border-color)' }}>
+            <details key={prompt} className="mb-2 rounded-xl border p-4" style={{ borderColor: 'var(--border-color)' }}>
               <summary className="cursor-pointer font-semibold">{prompt}</summary>
-              <p className="mt-2 leading-relaxed">{response}</p>
+              {response
+                ? <p className="mt-2 leading-relaxed">{response}</p>
+                : <a className="mt-2 inline-block underline" href={visitorSource}>{guide.source}</a>}
             </details>
           ))}
         </section>
         <section className="my-8">
           <h2 className="font-display text-2xl font-semibold mb-3">{labels.maps}</h2>
+          <p className="mb-3">{address ?? place.town}</p>
           <iframe className="rounded-xl w-full h-72 border-0" loading="lazy" title={`${labels.maps} — ${place.name}`} src={`https://maps.google.com/maps?q=${query}&output=embed`} referrerPolicy="no-referrer-when-downgrade" />
-          <a className="mt-3 inline-block underline" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.town}, Île-de-France, France`)}`}>{labels.region} · {place.town}</a>
+          <a className="mt-3 inline-block underline" href={maps}>{guide.openMap}</a>
           <Link href="/carte-foret-meudon" className="block mt-2 underline">{labels.forestMap}</Link>
         </section>
         <section className="my-8">

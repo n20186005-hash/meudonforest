@@ -22,6 +22,11 @@ export const forestPlaces: NearbyPlace[] = [
   },
   {
     slug: 'etang-de-meudon', name: 'Étang de Meudon', town: 'Meudon', category: 'forest', manager: onf, source: forest, more: walk,
+    image: {
+      url: "/nearby/etang-de-meudon.webp",
+      credit: "Decathlon Outdoor",
+      page: "https://www.decathlon-outdoor.com/fr-fr/explore/france/tour-de-l-etang-de-meudon-681790540c9e2",
+    },
     text: {
       fr: ["Étang de Meudon fait partie du paysage d’étangs de la forêt domaniale. Le circuit départemental des trois étangs replace ces plans d’eau dans une boucle qui part du Val-Fleury.", "Sur le circuit des trois étangs, un pont de pierre franchit le canal qui rejoint Villebon. Observez l’eau et les oiseaux depuis le chemin de berge.", "Depuis Meudon Val-Fleury (RER C), utilisez le tracé départemental ou repérez d’abord l’accès piéton exact à l’étang de Meudon sur la carte.", "Décidez avant le départ si vous faites une halte ou la boucle complète. Le parcours comporte des portions en ville et en forêt.", "Utilisez le bord du bois pour encadrer le bassin. Après une averse, évitez les pentes humides en dehors du chemin.", "Étang de Meudon et Villebon sont-ils le même arrêt ?", "Ce sont deux étangs distincts. Vérifiez les noms sur la carte avant de décider de relier les deux à pied."],
       en: ["Étang de Meudon is part of the state forest’s pond landscape. The department’s three-pond walk puts the waters in context on a loop from Val-Fleury.", "On the three-pond route, a stone bridge crosses the channel to Villebon. Look across the pond for waterbirds from the bankside path.", "From Meudon Val-Fleury (RER C), follow the published walk or identify your pedestrian approach to the Étang de Meudon in advance.", "Decide whether to make a single stop or take the full loop. The published route includes both streets and forest paths.", "Use trees on the forest edge to frame the water. After rain, stay on the path around wet slopes.", "Are Étang de Meudon and Villebon the same stop?", "They are separate ponds. Check the names on your map before deciding to walk between them."],
@@ -30,6 +35,11 @@ export const forestPlaces: NearbyPlace[] = [
   },
   {
     slug: 'bassin-de-chalais', name: 'Bassin de Chalais', town: 'Meudon', category: 'forest', manager: 'Hangar Y', source: 'https://hangar-y.com/histoire-du-lieu/', more: 'https://hangar-y.com/infos-pratiques/',
+    image: {
+      url: "/nearby/bassin-de-chalais.webp",
+      credit: "Hangar Y",
+      page: "https://hangar-y.com/histoire-du-lieu/",
+    },
     text: {
       fr: ["Le bassin hexagonal a été aménagé avant les interventions d’André Le Nôtre. La Grande Perspective l’a ensuite intégré à l’axe du domaine de Meudon.","Le bassin restauré se lit comme une pièce de jardin à part entière, avec une roselière et des points de vue sur l’axe paysager. Le Hangar Y constitue un repère à côté de l’eau.","Pour l’accès par le site culturel, visez le Hangar Y avenue de Trivaux. Choisissez l’arrêt avec le calculateur de transport et vérifiez l’entrée du parc sur le site du lieu.","Vérifiez les conditions du parc du Hangar Y avant de partir. Si vous randonnez autour du domaine, gardez l’itinéraire forestier public comme option séparée.","Cadrez l’axe du bassin depuis un chemin ouvert. Pour isoler la roselière et les reflets, décentrez le bâtiment.","Peut-on contourner librement le bassin depuis la forêt ?","Ne comptez pas sur une traversée du domaine culturel. Suivez le parcours indiqué et vérifiez les conditions d’accès au parc."],
       en: ["The hexagonal basin predates André Le Nôtre’s work. The Grande Perspective later incorporated it into the Meudon estate’s main axis.","The restored basin has the scale of a garden feature, with a reed bed and views along the designed landscape. Hangar Y stands beside the water.","For access through the culture venue, aim for Hangar Y on Avenue de Trivaux. Pick a stop using the journey planner and check the venue’s park entrance.","Check the terms for entering the Hangar Y park first. If you are hiking around the estate, plan a separate option using public forest paths.","Frame the basin along its axis from an open path. Keep the building off-centre to bring out the reflections and reeds.","Can I walk freely around the basin from the forest?","Do not rely on cutting through the cultural estate. Follow the signed route and check park access with the venue."],
@@ -50,7 +60,7 @@ export const forestPlaces: NearbyPlace[] = [
     },
   },
   {
-    slug: 'tapis-vert', name: 'Tapis Vert', town: 'Meudon', category: 'forest', manager: onf, source: 'https://www.onf.fr/onf/%2B/682%3A%3Alonf-restaure-le-tapis-vert-de-la-foret-domaniale-de-meudon.html',
+    slug: 'tapis-vert', name: 'Tapis Vert', town: 'Meudon', category: 'forest', manager: onf, source: 'https://www.onf.fr/onf/%2B/682%3A%3Alonf-et-ses-partenaires-restaurent-le-tapis-vert-de-la-foret-domaniale-de-meudon.html',
     text: {
       fr: ["Le Tapis Vert appartient à la Grande Perspective voulue par Louvois. L’ONF a restauré cette ouverture paysagère à la lisière de Meudon et Clamart.","Cette pelouse d’environ 600 mètres de long tranche avec les chemins fermés par le sous-bois. Les allées latérales laissent lire la pente et l’axe historique.","Depuis le tram T6 à Meudon-la-Forêt, repérez le côté de la pelouse que vous voulez rejoindre et préparez la liaison à pied.","Parcourez une des allées latérales, puis comparez la vue depuis l’autre extrémité. Les bords boisés offrent une halte lorsque la pelouse est en plein soleil.","Un cadrage en longueur raconte mieux le lieu qu’un gros plan de la pelouse. Essayez aussi de prendre l’axe en biais pour montrer le relief.","La forêt et la perspective sont-elles visibles ensemble ?", "Oui, les bordures boisées encadrent l’axe dégagé. Les allées latérales permettent de passer de l’un à l’autre sans quitter le chemin."],
       en: ["The Tapis Vert formed part of the Grande Perspective commissioned by Louvois. The ONF restored the open landscape feature on the Meudon–Clamart edge.","The roughly 600-metre lawn feels very different from enclosed forest paths. Side avenues reveal both the slope and the historic sightline.","From Meudon-la-Forêt on tram T6, pick the side of the lawn you want to reach and plan your walk to it.","Take one of the side paths before looking back from the opposite end. The wooded edges offer a break when the lawn is in full sun.","A picture along the length explains the site better than a close-up of the grass. Try an oblique angle to show the slope.","Can I see the forest and the formal vista together?", "Yes. Woodland edges frame the open axis, and the side avenues let you move between the two without leaving the path."],
@@ -59,6 +69,11 @@ export const forestPlaces: NearbyPlace[] = [
   },
   {
     slug: 'chene-des-missions', name: 'Chêne des Missions', town: 'Forêt de Meudon, secteur de Chaville', map: 'Chêne des Missions, Forêt de Meudon, France', category: 'forest', manager: onf, source: forest, more: chavilleWalk,
+    image: {
+      url: "/nearby/chene-des-missions.webp",
+      credit: "Decathlon Outdoor",
+      page: "https://www.decathlon-outdoor.com/fr-fr/explore/france/une-heure-tranquille-dans-la-foret-de-meudon-63e371d8ae7ee",
+    },
     text: {
       fr: ["L’ONF rattache cet arbre à des pratiques religieuses du XIXe siècle. Le nom de l’arbre témoigne d’une autre histoire de la forêt, distincte de celle des chasses royales.","Le sujet est un repère historique en sous-bois. Cherchez le contraste entre le vieux site et la forêt environnante plutôt qu’un vaste panorama.","Depuis Chaville-Rive-Gauche (ligne N), suivez le tracé de la balade forestière chavilloise jusqu’au Chêne des Missions.","Traitez le site comme une courte étape de marche. Emportez la carte du massif et ne prenez pas de raccourci si un passage est fermé.","Photographiez le repère et les arbres voisins ensemble. Laissez les racines et la végétation hors des zones de passage en place.","Est-ce le Chêne de la Vierge ?","Ce sont deux repères distincts. Le Chêne de la Vierge est associé à Viroflay."],
       en: ["The ONF connects this site with nineteenth-century religious practice. Its name records a strand of forest history apart from the royal hunts.","This is a woodland landmark. Look at the relationship between the old site and the surrounding trees rather than expecting an open panorama.","From Chaville Rive Gauche (Line N), use the department’s Chaville Forest Walk to reach the oak.","Treat the site as a short stop on a walk. Carry a forest map and avoid shortcuts around any closure.","Include the landmark and surrounding trees in one frame. Leave roots and ground vegetation outside the path undisturbed.","Is it the Chêne de la Vierge?", "They are separate landmarks. The Chêne de la Vierge is associated with Viroflay."],
@@ -67,6 +82,11 @@ export const forestPlaces: NearbyPlace[] = [
   },
   {
     slug: 'chene-de-la-vierge', name: 'Chêne de la Vierge', town: 'Viroflay', category: 'forest', manager: onf, source: forest, more: 'https://www.ville-viroflay.fr/dhier-a-aujourdhui/',
+    image: {
+      url: "/nearby/chene-de-la-vierge.webp",
+      credit: "Chabe01 · CC BY-SA 4.0",
+      page: "https://commons.wikimedia.org/wiki/File:Ch%C3%AAne_Vierge_-_Viroflay_%28FR78%29_-_2025-05-01_-_1.jpg",
+    },
     text: {
       fr: ["L’ONF cite le Chêne de la Vierge parmi les arbres associés à des pratiques religieuses au XIXe siècle.","Le site forestier forme une étape à part, entre patrimoine local et promenade de lisière. Le relief compte davantage dans la marche que la distance à vol d’oiseau.","Ciblez le chêne à Viroflay, puis vérifiez le chemin montant depuis Viroflay-Rive-Gauche (ligne N, RER C, T6) avant de partir.","Gardez la visite courte si vous la combinez avec d’autres sites de Viroflay. Restez sur les chemins ouverts au retour.","Pour faire ressortir le repère, utilisez la lumière du sous-bois et incluez un bout de sentier comme référence d’échelle.","Peut-on faire la halte au départ de Viroflay ?", "Oui, mais préparez l’approche piétonne et tenez compte du dénivelé entre la gare et la lisière."],
       en: ["The ONF lists the Chêne de la Vierge among trees associated with religious practice in the nineteenth century.","The woodland landmark combines local heritage with a walk along the forest edge. The slope matters more to the walk than the straight-line distance.","Pin the oak in Viroflay and check the uphill route from Viroflay Rive Gauche (Line N, RER C, T6) before leaving.","Keep the stop short if you are pairing it with other Viroflay sights. Use open paths for the return.","Use soft woodland light and include part of the path in the frame to show scale.","Can I start the walk in Viroflay?", "Yes. Plan the pedestrian approach and allow for the climb from the station to the forest edge."],
@@ -74,7 +94,7 @@ export const forestPlaces: NearbyPlace[] = [
     },
   },
   {
-    slug: 'etang-d-ursine', name: 'Étang d’Ursine', town: 'Vélizy-Villacoublay', category: 'forest', source: chavilleWalk,
+    slug: 'etang-d-ursine', name: 'Étang d’Ursine', town: 'Vélizy-Villacoublay', category: 'forest', manager: onf, source: forest,
     more: 'https://www.ville-chaville.fr/culture-patrimoine/le-patrimoine-historique/les-bornes-historiques-436.html',
     image: {
       url: 'https://upload.wikimedia.org/wikipedia/commons/6/6f/Chaville_%C3%A9tang_d%27Ursine.JPG',

@@ -37,6 +37,11 @@ export const meudonPlaces: NearbyPlace[] = [
   {
     slug: 'musee-art-histoire-meudon', name: 'Musée d’Art et d’Histoire de Meudon', town, category: 'culture', manager: 'Ville de Meudon',
     source: 'https://destination.hauts-de-seine.fr/musee-art-histoire-meudon.html', more: 'https://data.meudon.fr/explore/dataset/equipements-culturels/',
+    image: {
+      url: '/nearby/musee-art-histoire-meudon.webp',
+      credit: 'Destination Hauts-de-Seine',
+      page: 'https://destination.hauts-de-seine.fr/musee-art-histoire-meudon.html',
+    },
     text: {
       fr: ["La maison a été associée au chirurgien Ambroise Paré puis à Armande Béjart. Le musée municipal raconte notamment l’histoire du domaine de Meudon.", "La demeure fournit le cadre d’une visite à taille humaine. Les paysages peints et les collections du XXe siècle offrent deux façons de découvrir le musée.", "Recherchez la Maison Armande Béjart dans le centre de Meudon. La balade départementale passe devant le musée entre les terrasses et la gare du Val-Fleury.", "Regardez le programme avant de choisir entre collection permanente et exposition temporaire. Prévoyez séparément le trajet en pente vers la terrasse.", "Depuis l’espace public, cadrez la maison avec un morceau de rue pour montrer son contexte dans le vieux Meudon.", "Armande Béjart désigne-t-elle un autre musée ?", "Non. Maison Armande Béjart désigne le bâtiment qui accueille le Musée d’Art et d’Histoire de Meudon."],
       en: ["The house was associated with surgeon Ambroise Paré and later with Armande Béjart. The municipal museum includes the story of the Meudon estate.", "The house makes for a compact visit. Landscape paintings and twentieth-century collections offer two different ways into the museum.", "Pin Maison Armande Béjart in central Meudon. The department’s walk passes the museum between the terraces and Val-Fleury station.", "Check current displays before choosing between the permanent collection and a temporary exhibition. Allow separately for the uphill walk to the terrace.", "From public space, include part of the street in your frame to set the house in old Meudon.", "Is Maison Armande Béjart a separate museum?", "It is the historic house in which Meudon’s Museum of Art and History is located."],
@@ -46,6 +51,11 @@ export const meudonPlaces: NearbyPlace[] = [
   {
     slug: 'terrasse-de-meudon', name: 'Terrasse de l’Observatoire de Meudon', town, category: 'heritage',
     source: townWalk, more: estate,
+    image: {
+      url: "/nearby/terrasse-de-meudon.webp",
+      credit: "Airial",
+      page: "https://www.airial.travel/attractions/france/meudon/meudon-observatory-terrace--r-HAUMj",
+    },
     text: {
       fr: ["La terrasse appartient au paysage de l’ancien domaine de Meudon, où l’Observatoire occupe le site du château. La perspective se prolonge en direction des bois.", "Le plateau ouvert offre un large point de vue sur Paris. Vers l’autre côté, la composition du domaine se lit en direction de l’ancienne perspective.", "Visez la terrasse publique sur le plan. L’itinéraire en ville depuis Meudon ou Val-Fleury monte; comparez les approches avant de partir.", "Une courte halte suffit pour le panorama. Pour une sortie plus longue, associez la terrasse au musée municipal en descendant vers le centre.", "En air clair, resserrez le cadre sur les lignes du paysage urbain. Par ciel couvert, privilégiez les murs et les axes de la terrasse.", "Un accès à la terrasse donne-t-il accès à l’Observatoire ?", "Les espaces publics de la terrasse et les espaces scientifiques se visitent selon des conditions distinctes. Vérifiez auprès de l’Observatoire pour une visite dédiée."],
       en: ["The terrace is part of the former Meudon estate. The observatory occupies the château site and the designed perspective runs towards the forest.", "This open plateau offers a broad view towards Paris. In the other direction, the grounds reveal how the historic estate was laid out.", "Pin the public terrace. Approaches from Meudon or Val-Fleury climb through town, so compare walking routes before setting out.", "Make a short stop for the view, or head downhill towards the municipal museum for a longer outing.", "On a clear day, focus on lines in the cityscape. In grey weather, use the terrace walls and sightlines in the foreground.", "Does access to the terrace include the observatory?", "The public terrace and the scientific facilities have separate access arrangements. Check directly with the observatory for a dedicated visit."],
@@ -55,6 +65,11 @@ export const meudonPlaces: NearbyPlace[] = [
   {
     slug: 'orangerie-de-meudon', name: 'Orangerie du domaine national de Meudon', town, category: 'heritage',
     source: estate, more: townWalk,
+    image: {
+      url: "/nearby/orangerie-de-meudon.webp",
+      credit: "Franck devedjian · CC BY-SA 4.0",
+      page: "https://commons.wikimedia.org/wiki/File:Orangerie_de_Meudon_2013.JPG",
+    },
     text: {
       fr: ["L’Orangerie appartient à l’ensemble patrimonial du domaine de Meudon. Sa relation avec les terrasses rappelle le rôle des jardins dans l’ancien domaine.","La maçonnerie de l’Orangerie est un point d’observation à part dans la composition en niveaux du domaine. Regardez la transition entre le bâti, les murs et les jardins.","Dans le centre de Meudon, ciblez l’Orangerie, puis cherchez l’accès public depuis le secteur de l’Observatoire. Le point du panorama et le bâtiment ne sont pas interchangeables.","Prévoyez d’abord une observation extérieure depuis un chemin ouvert. Pour une visite intérieure ou une programmation, consultez l’organisateur.","Incluez la maçonnerie et la différence de niveau dans le cadre. La vue oblique rend mieux la profondeur qu’une façade cadrée de trop près.","Faut-il compter sur une visite intérieure ?","L’accès dépend des conditions du lieu. Prévoyez le parcours extérieur comme base et vérifiez les ouvertures annoncées."],
       en: ["The Orangerie belongs to the historic Meudon estate. Its relationship with the terraces shows the importance of gardens to the old grounds.","The masonry is a separate point of interest in the estate’s stepped layout. Look at the transition between building, walls and garden.","Pin the Orangerie in Meudon and check the public approach from the observatory area. The viewpoint and the building are different destinations.","Plan to look from an open outdoor path first. Check with the organiser if you want to go inside or attend a specific event.","Put the masonry and change of level in the same frame. An oblique view shows the depth better than a close frontal shot.","Can I count on going inside?","Access depends on the venue’s arrangements. Use the outdoor walk as your base and check announced openings."],
@@ -64,6 +79,11 @@ export const meudonPlaces: NearbyPlace[] = [
   {
     slug: 'potager-du-dauphin', name: 'Potager du Dauphin', town, category: 'heritage', manager: 'Ville de Meudon',
     source: cityParks, more: townWalk,
+    image: {
+      url: "/nearby/potager-du-dauphin.webp",
+      credit: "Tripadvisor",
+      page: "https://www.tripadvisor.fr/Attraction_Review-g1941116-d8818145-Reviews-Le_Potager_du_Dauphin-Meudon_Hauts_de_Seine_Ile_de_France.html",
+    },
     text: {
       fr: ["Le potager historique remonte aux aménagements du domaine par Louvois. Le site a été réaménagé pour accueillir des métiers d’art.","Ce jardin fait une pause au milieu du tissu ancien de Meudon. Les bâtiments et le cadre végétal permettent de relier le lieu à l’histoire du domaine.","Ciblez le Potager du Dauphin près de la rue de Porto-Riche. Depuis la terrasse, vérifiez le chemin piéton par les rues ouvertes du centre.","Considérez le parc et les ateliers comme deux visites. Vérifiez l’ouverture du jardin et contactez les artisans avant une rencontre.","Utilisez les lignes du jardin pour cadrer les bâtiments. Demandez leur accord aux personnes qui travaillent sur place avant de les photographier.","Peut-on entrer dans les ateliers au fil de la promenade ?","Les ateliers ont leurs propres conditions d’accueil. Vérifiez les visites annoncées ou prenez contact séparément."],
       en: ["This historic kitchen garden dates to Louvois’s work on the estate. The site was later adapted for craft workshops.","The garden is a pause in Meudon’s old street network. The buildings and planted spaces connect it to the estate’s story.","Aim for the Potager du Dauphin by Rue de Porto-Riche. From the terrace, use the public streets through central Meudon.","Treat the garden and workshops as separate visits. Check garden access and contact makers before planning to meet them.","Use lines in the garden to frame the buildings. Ask before photographing anyone working there.","Can I walk into an atelier as part of the garden visit?","The workshops have their own arrangements. Look for advertised visits or contact the maker separately."],
@@ -73,6 +93,11 @@ export const meudonPlaces: NearbyPlace[] = [
   {
     slug: 'parc-paumier', name: 'Parc Paumier', town, category: 'parks', manager: 'Ville de Meudon',
     source: cityParks, more: 'https://destination.hauts-de-seine.fr/cdt92/parc-paumier-meudon.html',
+    image: {
+      url: "/nearby/parc-paumier.webp",
+      credit: "Ville de Meudon",
+      page: "https://jeparticipe.meudon.fr/project/budget-participatif-2022/collect/deposez-vos-projets/proposals/amenagement-du-parc-paumier",
+    },
     text: {
       fr: ["Le parc porte le nom d’un donateur de la ville. Il figure dans la première partie de la boucle des étangs au départ du Val-Fleury.","Le parc municipal offre une pause dans la montée entre le quartier habité et les bois. Il se prête à une halte de quartier avant ou après la randonnée.","Partez de Meudon Val-Fleury et vérifiez l’entrée du Parc Paumier sur le plan. Pour continuer aux étangs, reprenez le tracé départemental.","Faites du parc le premier point de décision de la sortie. Si la météo se dégrade, gardez cette halte courte et revenez en ville.","Cadrez les allées avec les arbres, en laissant les jeux et les familles hors champ si le parc est fréquenté.","Peut-on l’associer à la promenade des étangs ?", "Oui. Le circuit officiel du département traverse le parc avant d’entrer dans la forêt."],
       en: ["The park takes its name from a town benefactor. It appears early in the department’s pond walk from Val-Fleury.","This municipal park offers a pause on the climb from the neighbourhood to the woods. It works as a short stop before or after hiking.","Start at Meudon Val-Fleury and pin the Parc Paumier entrance. Use the department’s route to continue towards the ponds.","Make the park your first decision point. If the weather turns, keep it a short stop and head back into town.","Frame the paths with trees. Leave play areas and families out of the shot when the park is busy.","Can I combine it with the pond walk?", "Yes. The department’s published walk goes through the park before entering the forest."],
@@ -82,6 +107,11 @@ export const meudonPlaces: NearbyPlace[] = [
   {
     slug: 'parc-du-tronchet', name: 'Parc du Tronchet', town: 'Meudon-la-Forêt', category: 'parks', manager: 'Ville de Meudon',
     source: cityParks, more: 'https://destination.hauts-de-seine.fr/parc-du-tronchet-meudon.html',
+    image: {
+      url: "/nearby/parc-du-tronchet.webp",
+      credit: "P’tit Explorer",
+      page: "https://ptitexplorer.com/kidfriendly/ile-de-france/hauts-de-seine/chaville/accrocamp-foret-de-meudon",
+    },
     text: {
       fr: ["Le Tronchet est un parc municipal du quartier de Meudon-la-Forêt. Il constitue un espace vert de proximité dans le quartier construit au sud du massif.","Le parc propose une halte urbaine à comparer avec le relief des chemins forestiers. Ses espaces ouverts permettent de faire une pause sans entrer dans les bois.","Depuis le T6 à Meudon-la-Forêt, choisissez sur la carte l’entrée du parc. Pour prolonger vers le massif, vérifiez le franchissement des voies autour du quartier.","Prévoyez une étape indépendante ou un retour par le tram. Vérifiez les équipements et ouvertures dans la fiche municipale.","Cadrez un chemin et sa bordure végétale. Préférez un moment calme si vous voulez montrer le parc sans passants.","Le parc est-il une entrée de la forêt domaniale ?", "C’est un parc du quartier. Repérez séparément l’accès forestier si vous voulez prolonger la promenade dans le massif."],
       en: ["Tronchet is a municipal park in Meudon-la-Forêt. It provides neighbourhood green space in the district south of the massif.","The park makes an urban break from the slopes and wooded trails nearby. Its open areas let you pause without committing to a walk in the woods.","From Meudon-la-Forêt on tram T6, pin the park entrance. If continuing to the forest, check pedestrian crossings around the district.","Plan a separate stop or an easy return to the tram. Check the municipal listing for facilities and access.","Frame a path and its planted edge. Try a quieter time if you want a picture without passers-by.","Is the park an entrance to the state forest?", "It is a neighbourhood park. Plan a separate forest access point if you want to continue into the woods."],
@@ -91,6 +121,11 @@ export const meudonPlaces: NearbyPlace[] = [
   {
     slug: 'eglise-saint-martin-meudon', name: 'Église Saint-Martin de Meudon', town, category: 'heritage',
     source: 'https://pop.culture.gouv.fr/notice/merimee/PA00088118',
+    image: {
+      url: "/nearby/eglise-saint-martin-meudon.webp",
+      credit: "Henry Salomé",
+      page: "https://commons.wikimedia.org/wiki/File:Meudon_%C3%89glise_Saint-Martin.JPG",
+    },
     text: {
       fr: ["L’église Saint-Martin est protégée au titre des monuments historiques. La notice du ministère identifie l’édifice dans le centre ancien de Meudon.","Le volume de l’église sert de repère dans la rue. Le passage du parvis aux rues voisines donne une autre lecture du centre que celle de la terrasse.","Depuis la gare de Meudon (ligne N), localisez l’église Saint-Martin et suivez les rues publiques vers le centre ancien.","Prévoyez l’observation extérieure comme base. Si l’église est ouverte, faites une visite discrète en dehors des offices.","Travaillez les angles de façade depuis l’espace public. À l’intérieur, vérifiez les consignes et évitez de photographier les personnes.","Peut-on enchaîner avec le musée municipal ?", "Oui, préparez une courte liaison à pied dans le centre. Vérifiez séparément l’ouverture du musée."],
       en: ["Saint-Martin is protected as a historic monument. The Ministry of Culture identifies it in the old centre of Meudon.","The church is a landmark among the streets. Its forecourt and adjacent streets offer a different view of town from the observatory terrace.","From Meudon station (Line N), pin Église Saint-Martin and use public streets into the old centre.","Plan to see the exterior first. If the church is open, keep any interior visit quiet and outside services.","Try oblique views of the facade from public space. Inside, follow posted rules and avoid photographing people.","Can I add the municipal museum to this stop?", "Yes, plan a short walk through the centre and check the museum’s hours separately."],
@@ -100,6 +135,11 @@ export const meudonPlaces: NearbyPlace[] = [
   {
     slug: 'viaduc-de-val-fleury', name: 'Viaduc du Val-Fleury', town, category: 'heritage',
     source: 'https://collections.domaine-de-sceaux.hauts-de-seine.fr/fr/notice/84-28-6-viaduc-du-val-fleury-pres-de-meudon-6d6c7682-df47-4966-95ee-1a1c79cbefdd',
+    image: {
+      url: "/nearby/viaduc-de-val-fleury.webp",
+      credit: "Remontees · CC BY-SA 4.0",
+      page: "https://commons.wikimedia.org/wiki/File:Le_viaduc_de_Meudon.jpg",
+    },
     text: {
       fr: ["Le viaduc ferroviaire est documenté par les collections du Domaine de Sceaux. Il témoigne de l’arrivée du rail dans un paysage de vallée.","Les arches donnent une mesure du relief du Val-Fleury. Pour comprendre l’ouvrage, cherchez une rue d’où les piles se détachent du bâti.","Utilisez le RER C jusqu’à Meudon Val-Fleury et choisissez un point de vue sur la voirie publique. L’accès aux voies ferrées reste réservé.","Prévoyez un arrêt d’observation, puis continuez vers le parc Paumier si vous voulez associer architecture et promenade.","Cadrez plusieurs arches à la fois depuis un emplacement autorisé. Utilisez les maisons ou le relief comme références d’échelle.","Peut-on traverser le viaduc à pied ?", "Prévoyez de le regarder depuis les rues publiques. Utilisez uniquement les traversées piétonnes indiquées autour des voies."],
       en: ["The railway viaduct is documented in the Domaine de Sceaux collections. It shows how rail was built into the valley landscape.","The arches reveal the depth of Val-Fleury. Find a public street where the piers stand clear of nearby buildings.","Take RER C to Meudon Val-Fleury and pick a viewpoint on a public street. Railway tracks are out of bounds.","Make it a viewpoint stop before continuing to Parc Paumier if you want to combine architecture and green space.","Include several arches in the frame from a safe public position. Use buildings or the slope to give them scale.","Can I walk across the viaduct?", "Plan to view it from public streets. Use only signed pedestrian crossings around the railway."],
