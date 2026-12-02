@@ -61,6 +61,11 @@ export const forestPlaces: NearbyPlace[] = [
   },
   {
     slug: 'tapis-vert', name: 'Tapis Vert', town: 'Meudon', category: 'forest', manager: onf, source: 'https://www.onf.fr/onf/%2B/682%3A%3Alonf-et-ses-partenaires-restaurent-le-tapis-vert-de-la-foret-domaniale-de-meudon.html',
+    image: {
+      url: '/nearby/tapis-vert.jpg',
+      credit: 'Ville de Meudon · Chloroville',
+      page: 'https://musee.meudon.fr/app/uploads/2024/05/Chloroville_HS_2023.pdf#page=50',
+    },
     text: {
       fr: ["Le Tapis Vert appartient à la Grande Perspective voulue par Louvois. L’ONF a restauré cette ouverture paysagère à la lisière de Meudon et Clamart.","Cette pelouse d’environ 600 mètres de long tranche avec les chemins fermés par le sous-bois. Les allées latérales laissent lire la pente et l’axe historique.","Depuis le tram T6 à Meudon-la-Forêt, repérez le côté de la pelouse que vous voulez rejoindre et préparez la liaison à pied.","Parcourez une des allées latérales, puis comparez la vue depuis l’autre extrémité. Les bords boisés offrent une halte lorsque la pelouse est en plein soleil.","Un cadrage en longueur raconte mieux le lieu qu’un gros plan de la pelouse. Essayez aussi de prendre l’axe en biais pour montrer le relief.","La forêt et la perspective sont-elles visibles ensemble ?", "Oui, les bordures boisées encadrent l’axe dégagé. Les allées latérales permettent de passer de l’un à l’autre sans quitter le chemin."],
       en: ["The Tapis Vert formed part of the Grande Perspective commissioned by Louvois. The ONF restored the open landscape feature on the Meudon–Clamart edge.","The roughly 600-metre lawn feels very different from enclosed forest paths. Side avenues reveal both the slope and the historic sightline.","From Meudon-la-Forêt on tram T6, pick the side of the lawn you want to reach and plan your walk to it.","Take one of the side paths before looking back from the opposite end. The wooded edges offer a break when the lawn is in full sun.","A picture along the length explains the site better than a close-up of the grass. Try an oblique angle to show the slope.","Can I see the forest and the formal vista together?", "Yes. Woodland edges frame the open axis, and the side avenues let you move between the two without leaving the path."],
