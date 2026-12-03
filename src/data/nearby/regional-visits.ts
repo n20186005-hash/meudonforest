@@ -170,6 +170,169 @@ const visits: Record<string, RegionalVisit> = {
       },
     },
   },
+  "domaine-de-sceaux": {
+    "address": "Allée d’Honneur, 8 avenue Claude-Perrault, 92330 Sceaux",
+    "source": "https://domaine-de-sceaux.hauts-de-seine.fr/preparez-votre-visite/informations-pratiques/horaires-et-acces",
+    "booking": "https://domaine-de-sceaux.hauts-de-seine.fr/preparez-votre-visite/informations-pratiques/tarifs/billetterie",
+    "text": {
+      "fr": {
+        "hours": "Parc : novembre–janvier 8 h–17 h, février 8 h–18 h, mars 7 h 30–19 h (20 h 30 après le changement d’heure), avril et août 7 h–20 h 30, mai–juillet 7 h–21 h, septembre 7 h 30–20 h, octobre 8 h–19 h (17 h après le changement d’heure). Château : 14 h–18 h 30 de mars au changement d’heure d’octobre, puis 13 h–17 h jusqu’à fin février. Fermé le lundi, le 1er janvier, le 1er mai et le 25 décembre.",
+        "tickets": "Parc gratuit. Visite libre du musée : 6 €, tarif réduit 4 €.",
+        "practical": "Dernière admission au château 30 minutes avant la fermeture. Le parking gratuit le plus proche du château se trouve face à l’allée d’Honneur.",
+        "stay": "Logez à Sceaux ou près du RER B pour rejoindre le domaine facilement.",
+        "route": [
+          "Entrez par l’allée d’Honneur, au 8 avenue Claude-Perrault.",
+          "Visitez le château puis rejoignez les parterres pour voir la façade dans son axe.",
+          "Descendez vers le Grand Canal et remontez par les allées vers votre sortie."
+        ],
+        "faq": [
+          [
+            "La promenade au Grand Canal est-elle payante ?",
+            "Le parc et ses allées sont gratuits."
+          ],
+          [
+            "À quelle heure arrive-t-on au plus tard en hiver ?",
+            "Pour entrer au château avant la fermeture de 17 h, présentez-vous avant la dernière admission à 16 h 30."
+          ],
+          [
+            "Par quelle station venir depuis Paris ?",
+            "Le RER B dessert plusieurs côtés du domaine. Pour une visite du château, visez l’allée d’Honneur."
+          ]
+        ]
+      },
+      "en": {
+        "hours": "Park: November–January 8 am–5 pm, February 8 am–6 pm, March 7:30 am–7 pm (8:30 pm after the clock change), April and August 7 am–8:30 pm, May–July 7 am–9 pm, September 7:30 am–8 pm, October 8 am–7 pm (5 pm after the clock change). Château: 2–6:30 pm from March to the October clock change, then 1–5 pm through February. Closed Mondays, 1 January, 1 May and 25 December.",
+        "tickets": "The park is free. Self-guided museum admission €6, reduced €4.",
+        "practical": "Last admission to the château is 30 minutes before closing. The closest free car park faces the Allée d’Honneur.",
+        "stay": "Stay in Sceaux or near an RER B station to simplify the trip.",
+        "route": [
+          "Enter via Allée d’Honneur at 8 Avenue Claude-Perrault.",
+          "Visit the château, then use the formal gardens for a view along the axis of the façade.",
+          "Walk down to the Grand Canal and follow the paths uphill to your chosen exit."
+        ],
+        "faq": [
+          [
+            "Is the Grand Canal walk free?",
+            "The park and its paths are free to enter."
+          ],
+          [
+            "What is the last entry in winter?",
+            "For a 5 pm château closing time, arrive by last admission at 4:30 pm."
+          ],
+          [
+            "Which train should I take from Paris?",
+            "RER B serves several sides of the park. For the château, aim for Allée d’Honneur."
+          ]
+        ]
+      },
+      "zh": {
+        "hours": "公园：11 月至次年 1 月 08:00–17:00，2 月 08:00–18:00，3 月 07:30–19:00（换夏令时后至 20:30），4 月和 8 月 07:00–20:30，5–7 月 07:00–21:00，9 月 07:30–20:00，10 月 08:00–19:00（换冬令时后至 17:00）。 城堡：3 月至 10 月换冬令时前 14:00–18:30，换时后至次年 2 月 13:00–17:00。周一、1 月 1 日、5 月 1 日及 12 月 25 日闭馆。",
+        "tickets": "公园免费。博物馆自由参观全价 6 欧元、优惠价 4 欧元。",
+        "practical": "城堡闭馆前 30 分钟停止入场。自驾可停在荣誉大道对面的免费停车场，离城堡最近。",
+        "stay": "可住索镇或 RER B 沿线，往返庄园更方便。",
+        "route": [
+          "从 Avenue Claude-Perrault 8 号的荣誉大道入口进园。",
+          "参观城堡后到花坛一侧，沿园林轴线看建筑立面。",
+          "下行到大运河，再沿步道上坡回选好的出口。"
+        ],
+        "faq": [
+          [
+            "散步到大运河需要买票吗？",
+            "公园和园内步道免费开放。"
+          ],
+          [
+            "冬季最晚几点进城堡？",
+            "冬季城堡 17:00 关闭，最后入场是 16:30。"
+          ],
+          [
+            "从巴黎坐哪条车？",
+            "乘 RER B 可抵达庄园不同方向。以城堡为主时，导航到荣誉大道入口。"
+          ]
+        ]
+      }
+    }
+  },
+  "parc-henri-sellier": {
+    "address": "Avenue Charles-de-Gaulle, 92350 Le Plessis-Robinson",
+    "source": "https://www.hauts-de-seine.fr/faq-parc-departemental-henri-sellier",
+    "text": {
+      "fr": {
+        "hours": "Parc : novembre–janvier 8 h–17 h, février 8 h–18 h, mars 7 h 30–19 h (20 h 30 après le changement d’heure), avril et août 7 h–20 h 30, mai–juillet 7 h–21 h, septembre 7 h 30–20 h, octobre 8 h–19 h (17 h après le changement d’heure).",
+        "tickets": "Entrée gratuite.",
+        "practical": "Prenez le plan à l’entrée pour choisir les allées adaptées à votre mobilité. Les vélos et trottinettes restent à l’extérieur.",
+        "stay": "Logez au Plessis-Robinson pour commencer la promenade dans le quartier.",
+        "route": [
+          "Entrez côté avenue Charles-de-Gaulle.",
+          "Montez par les allées vers la terrasse haute pour ouvrir la vue.",
+          "Redescendez vers l’aire de jeux ou les tables de pique-nique avant de retrouver votre sortie."
+        ],
+        "faq": [
+          [
+            "Peut-on entrer à vélo ?",
+            "Laissez vélos et trottinettes à l’extérieur, puis parcourez les allées à pied."
+          ],
+          [
+            "Quels accès choisir ?",
+            "Les deux accès principaux sont avenue Charles-de-Gaulle et rue de Malabry."
+          ],
+          [
+            "Où faire une pause avec des enfants ?",
+            "Le parc comporte une aire de jeux et des tables de pique-nique."
+          ]
+        ]
+      },
+      "en": {
+        "hours": "Park: November–January 8 am–5 pm, February 8 am–6 pm, March 7:30 am–7 pm (8:30 pm after the clock change), April and August 7 am–8:30 pm, May–July 7 am–9 pm, September 7:30 am–8 pm, October 8 am–7 pm (5 pm after the clock change).",
+        "tickets": "Free entry.",
+        "practical": "Use the entrance map to choose paths that suit your mobility. Leave bikes and scooters outside.",
+        "stay": "Stay in Le Plessis-Robinson if you want to start the walk in the neighbourhood.",
+        "route": [
+          "Enter from Avenue Charles-de-Gaulle.",
+          "Follow the uphill paths to the upper terrace for the view.",
+          "Descend towards the playground or picnic tables before returning to your exit."
+        ],
+        "faq": [
+          [
+            "Can I bring a bicycle into the park?",
+            "Leave bikes and scooters outside and follow the paths on foot."
+          ],
+          [
+            "Which gates should I look for?",
+            "The main entrances are on Avenue Charles-de-Gaulle and Rue de Malabry."
+          ],
+          [
+            "Where can families take a break?",
+            "The park has a playground and picnic tables."
+          ]
+        ]
+      },
+      "zh": {
+        "hours": "公园：11 月至次年 1 月 08:00–17:00，2 月 08:00–18:00，3 月 07:30–19:00（换夏令时后至 20:30），4 月和 8 月 07:00–20:30，5–7 月 07:00–21:00，9 月 07:30–20:00，10 月 08:00–19:00（换冬令时后至 17:00）。",
+        "tickets": "免费入园。",
+        "practical": "入口有园区图，可按步行能力选择坡度合适的路段。自行车和滑板车停在园外。",
+        "stay": "想以这里作为上午第一站，可住勒普莱西罗班松镇内。",
+        "route": [
+          "从 Avenue Charles-de-Gaulle 一侧入园。",
+          "沿步道上行到高台，看看林地和远景。",
+          "下行到游乐区或野餐桌短休，再走回选定的出口。"
+        ],
+        "faq": [
+          [
+            "自行车能骑进园吗？",
+            "骑行和滑板车停在园外，园内步行。"
+          ],
+          [
+            "地图上要找哪个入口？",
+            "主要入口在 Avenue Charles-de-Gaulle 和 Rue de Malabry。"
+          ],
+          [
+            "带小朋友在哪里休息？",
+            "园内设有儿童游乐区和野餐桌。"
+          ]
+        ]
+      }
+    }
+  },
 };
 
 export function regionalVisit(slug: string) {

@@ -9,6 +9,11 @@ export const regionalPlaces: NearbyPlace[] = [
   {
     slug: 'parc-de-brimborion', name: 'Parc de Brimborion', town: 'Sèvres', category: 'parks', manager: 'Ville de Sèvres',
     source: 'https://www.sevres.fr/brimborion/', more: 'https://www.sevres.fr/actualites/le-parc-de-brimborion-labellise-ecojardin/',
+    image: {
+      url: '/nearby/parc-de-brimborion.webp',
+      credit: 'Guilhem Vellut · CC BY 2.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Parc_de_Brimborion_%40_S%C3%A8vres_%2827710026003%29.jpg',
+    },
     text: {
       fr: ["Le nom Brimborion a désigné deux propriétés liées au coteau de Sèvres. L’histoire racontée par la ville rattache la première à Madame de Pompadour et au château de Bellevue.", "La pente relie le bas de vallée aux hauteurs. Les allées du parc font sentir ce relief que l’on perçoit moins depuis la ligne de tramway.", "Au départ du T2 à Brimborion, sélectionnez l’entrée du parc à Sèvres. Comparez la montée et la descente si vous poursuivez à Meudon.", "Suivez les chemins ouverts et choisissez une boucle courte pour une première visite. Les marches et les pentes méritent une vérification si vous utilisez une poussette.", "Cadrez le coteau depuis une allée qui montre le changement de niveau. Tenez compte de l’ombre des arbres pour les détails.", "Le château historique se visite-t-il ?", "Prévoyez la visite du parc. La fiche de la ville explique les propriétés anciennes et les vestiges conservés."],
       en: ["The name Brimborion applied to two estates on the Sèvres hillside. The city links the first with Madame de Pompadour and the Château de Bellevue.", "The slope connects the valley with higher ground. The paths reveal a change in level that is less obvious from the tram.", "From Brimborion on tram T2, pin a park entrance in Sèvres. Compare up- and downhill approaches if continuing into Meudon.", "Stay on open paths and try a short loop on a first visit. Check the slope and steps if bringing a pushchair.", "Frame the hillside from a path where the levels are clear. Use soft tree shade when photographing details.", "Can I tour the historic château?", "Plan a park visit. The city’s history page describes the former properties and surviving features."],
@@ -74,6 +79,11 @@ export const regionalPlaces: NearbyPlace[] = [
   {
     slug: 'parc-henri-sellier', name: 'Parc départemental Henri-Sellier', town: 'Le Plessis-Robinson', category: 'parks', manager: department,
     source: 'https://destination.hauts-de-seine.fr/parc-henri-sellier-le-plessis-robinson.html',
+    image: {
+      url: '/nearby/parc-henri-sellier.webp',
+      credit: 'Chabe01',
+      page: 'https://commons.wikimedia.org/wiki/File:Parc_Henri_Sellier_-_Le_Plessis-Robinson_%28FR92%29_-_2021-07-31_-_5.jpg',
+    },
     text: {
       fr: ["Ce parc départemental préserve un espace boisé à flanc de coteau au Plessis-Robinson. Son nom rappelle Henri Sellier, figure des cités-jardins franciliennes.", "Le relief et les parties boisées structurent la promenade. Alternez secteurs en pente et parties dégagées pour lire la relation du parc au quartier.", "Le département indique Robinson (RER B) et des arrêts de bus autour du parc. Visez l’entrée choisie, rue de l’Étang de l’Écoute-s’il-Pleut ou côté ville selon le trajet.", "Commencez par une courte boucle sur le plan. Allongez sur place uniquement si les pentes et l’état des chemins conviennent au groupe.", "Cadrez la descente d’une allée depuis un endroit stable. Un alignement d’arbres au premier plan donne la profondeur du coteau.", "Est-ce une bonne alternative à une longue randonnée ?", "Oui pour une halte dans un parc boisé. Il faut tout de même choisir un parcours adapté au dénivelé."],
       en: ["This departmental park preserves a wooded hillside in Le Plessis-Robinson. Its name recalls Henri Sellier, associated with the Paris region’s garden cities.", "Slope and woodland shape the visit. Alternate wooded paths with open ground to see how the park sits in the neighbourhood.", "The department lists Robinson (RER B) and nearby bus stops. Pin your entrance by Rue de l’Étang de l’Écoute-s’il-Pleut or on the town side to suit your route.", "Start with a short marked loop on the map. Extend it only if the slopes and surfaces suit your group.", "Frame the descent from a stable place. A line of foreground trees helps show the depth of the hillside.", "Can it replace a long forest hike?", "It works as a shorter wooded stop. Choose paths with a gradient that suits your group."],

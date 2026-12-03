@@ -76,6 +76,11 @@ export const clamartSceauxPlaces: NearbyPlace[] = [
     map: 'Domaine départemental de Sceaux, Grille d’Honneur, 8 avenue Claude-Perrault, 92330 Sceaux, France',
     source: 'https://www.hauts-de-seine.fr/sortir-et-decouvrir/patrimoine-vert/les-espaces-verts-pres-de-chez-vous/les-parcs-departementaux/le-parc-du-domaine-de-sceaux',
     more: 'https://domaine-de-sceaux.hauts-de-seine.fr/preparez-votre-visite/informations-pratiques/horaires-et-acces',
+    image: {
+      url: '/nearby/domaine-de-sceaux.webp',
+      credit: 'Ibex73 · CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Sceaux%2C_Hauts-de-Seine_%281%29.jpg',
+    },
     text: {
       fr: [
         "À la fin du XVIIe siècle, Colbert puis son fils, le marquis de Seignelay, font aménager le domaine. André Le Nôtre compose le jardin régulier et intervient de nouveau pour le Grand Canal.",
