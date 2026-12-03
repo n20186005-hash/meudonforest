@@ -3,8 +3,8 @@ type Language = 'fr' | 'en' | 'zh';
 type GuideText = {
   hours: string;
   tickets: string;
-  practical: string;
-  stay: string;
+  practical?: string;
+  stay?: string;
   route: string[];
   faq: [string, string][];
 };
@@ -664,6 +664,150 @@ const visits: Record<string, RegionalVisit> = {
           "从 Boulevard de Vaugirard 34 号进去。",
           "先看邮件的运输和分拣如何演变。",
           "最后看邮票展区，细读边框、图案和面值。"
+        ],
+        "faq": []
+      }
+    }
+  },
+  "parc-andre-citroen": {
+    "address": "2 rue Cauchy, 75015 Paris",
+    "source": "https://www.paris.fr/lieux/parc-andre-citroen-1791",
+    "text": {
+      "fr": {
+        "hours": "Du 25 octobre 2026 au 28 février 2027 : 8 h–17 h 45 du lundi au vendredi ; 9 h–17 h 45 le week-end.",
+        "tickets": "Entrée libre.",
+        "route": [
+          "Entrez rue Cauchy et gagnez les grandes serres.",
+          "Traversez l’axe de la pelouse centrale vers la Seine.",
+          "Revenez par les jardins latéraux pour une promenade en boucle."
+        ],
+        "faq": []
+      },
+      "en": {
+        "hours": "25 October 2026–28 February 2027: 8 am–5:45 pm weekdays; 9 am–5:45 pm weekends.",
+        "tickets": "Free entry.",
+        "route": [
+          "Enter from Rue Cauchy and head towards the large greenhouses.",
+          "Follow the central lawn axis towards the Seine.",
+          "Return along the side gardens to make a loop."
+        ],
+        "faq": []
+      },
+      "zh": {
+        "hours": "2026 年 10 月 25 日至 2027 年 2 月 28 日：08:00–17:45（工作日），09:00–17:45（周末）。",
+        "tickets": "免费入园。",
+        "route": [
+          "从 Rue Cauchy 入口进园，先走到大温室。",
+          "沿中央草坪的轴线向塞纳河走。",
+          "回程走侧边花园，绕回入口。"
+        ],
+        "faq": []
+      }
+    }
+  },
+  "parc-georges-brassens": {
+    "address": "2 place Jacques-Marette, 75015 Paris",
+    "source": "https://www.paris.fr/lieux/parc-georges-brassens-1805",
+    "text": {
+      "fr": {
+        "hours": "Du 25 octobre 2026 au 28 février 2027 : 8 h–17 h 45 du lundi au vendredi ; 9 h–17 h 45 le week-end.",
+        "tickets": "Entrée libre.",
+        "route": [
+          "Entrez par la place Jacques-Marette.",
+          "Gagnez le bassin au pied du beffroi et observez les traces de l’ancien marché aux chevaux.",
+          "Parcourez les allées du parc et ressortez vers la rue Brancion ou revenez à votre entrée."
+        ],
+        "faq": []
+      },
+      "en": {
+        "hours": "25 October 2026–28 February 2027: 8 am–5:45 pm weekdays; 9 am–5:45 pm weekends.",
+        "tickets": "Free entry.",
+        "route": [
+          "Enter at Place Jacques-Marette.",
+          "Walk to the pond below the belfry and look for traces of the former horse market.",
+          "Follow the paths towards Rue Brancion, or return to your starting gate."
+        ],
+        "faq": []
+      },
+      "zh": {
+        "hours": "2026 年 10 月 25 日至 2027 年 2 月 28 日：08:00–17:45（工作日），09:00–17:45（周末）。",
+        "tickets": "免费入园。",
+        "route": [
+          "从 Jacques-Marette 广场进园。",
+          "走到钟楼脚下的水池，看昔日马市留下的建筑。",
+          "顺园路走向 Rue Brancion 出口，也可原路返回广场。"
+        ],
+        "faq": []
+      }
+    }
+  },
+  "jardin-serres-auteuil": {
+    "address": "3 avenue de la Porte-d’Auteuil, 75016 Paris",
+    "source": "https://www.paris.fr/lieux/jardin-des-serres-d-auteuil-1780",
+    "text": {
+      "fr": {
+        "hours": "Du 25 octobre 2026 au 28 février 2027 : 8 h–17 h du lundi au vendredi ; 9 h–17 h le week-end. Les serres ferment 45 minutes avant le jardin.",
+        "tickets": "Entrée libre.",
+        "route": [
+          "Arrivez par l’avenue de la Porte-d’Auteuil et choisissez une entrée ouverte.",
+          "Commencez par les serres, qui ferment avant le jardin.",
+          "Terminez à l’extérieur en comparant les silhouettes des serres anciennes et contemporaines."
+        ],
+        "faq": []
+      },
+      "en": {
+        "hours": "25 October 2026–28 February 2027: 8 am–5 pm weekdays; 9 am–5 pm weekends. The greenhouses close 45 minutes before the garden.",
+        "tickets": "Free entry.",
+        "route": [
+          "Approach from Avenue de la Porte-d’Auteuil and use an open gate.",
+          "Visit the greenhouses first because they close earlier than the garden.",
+          "Finish outdoors by comparing the outlines of the historic and modern greenhouses."
+        ],
+        "faq": []
+      },
+      "zh": {
+        "hours": "2026 年 10 月 25 日至 2027 年 2 月 28 日：08:00–17:00（工作日），09:00–17:00（周末）。 温室比花园早 45 分钟关闭。",
+        "tickets": "免费入园。",
+        "route": [
+          "从 Avenue de la Porte-d’Auteuil 一侧抵达，走开放的入口。",
+          "先参观温室，它们比花园提前关闭。",
+          "最后回到室外，对比老温室与现代温室的建筑轮廓。"
+        ],
+        "faq": []
+      }
+    }
+  },
+  "parc-de-bagatelle": {
+    "address": "Grille d’Honneur, allée de Longchamp, 75016 Paris",
+    "source": "https://www.paris.fr/lieux/parc-de-bagatelle-1808",
+    "text": {
+      "fr": {
+        "hours": "Du 25 octobre 2026 au 28 février 2027 : 9 h 30–17 h tous les jours.",
+        "tickets": "Gratuit d’octobre à mars. D’avril à septembre : 2,80 €, réduit 1,60 €.",
+        "route": [
+          "Depuis l’arrêt Bagatelle–Pré Catelan, rejoignez la grille d’Honneur côté est par l’allée de Longchamp.",
+          "Dirigez-vous vers la roseraie, puis cherchez les contrastes entre parterres et zones boisées.",
+          "Poursuivez vers les abords du château et revenez vers la grille par les allées ouvertes."
+        ],
+        "faq": []
+      },
+      "en": {
+        "hours": "25 October 2026–28 February 2027: 9:30 am–5 pm daily.",
+        "tickets": "Free October–March. April–September €2.80 full price or €1.60 reduced.",
+        "route": [
+          "From Bagatelle–Pré Catelan, approach the east gate along Allée de Longchamp.",
+          "Head for the rose garden, then compare the formal beds with the wooded areas.",
+          "Walk towards the château grounds and return to the gate along the open paths."
+        ],
+        "faq": []
+      },
+      "zh": {
+        "hours": "2026 年 10 月 25 日至 2027 年 2 月 28 日： 每日 09:30–17:00。",
+        "tickets": "10 月至次年 3 月免费。4–9 月全价 2.80 欧元，优惠价 1.60 欧元。",
+        "route": [
+          "从 Bagatelle–Pré Catelan 站沿 Longchamp 大道走到东侧荣誉门。",
+          "先去玫瑰园，再看看规整花坛和林地的对比。",
+          "走到城堡外围，沿开放步道返回入口。"
         ],
         "faq": []
       }

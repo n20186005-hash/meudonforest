@@ -60,7 +60,8 @@ export default async function NearbyDetail({ params }: Props) {
   const schedule = localSchedules[slug];
   const regional = regionalVisit(slug);
   const regionalText = regional?.text[lang];
-  const route = regionalText?.route ?? local?.route[lang];
+  const itinerary = regionalText?.route ?? local?.route[lang];
+  const route = itinerary ?? [visit, access, landscape, photo];
   const stay = regionalText?.stay ?? (local ? localStay[lang] : undefined);
   const practical = regionalText?.practical ?? hangar?.facilities ?? visitor?.practical;
   const address = regional?.address ?? local?.address ?? schedule?.address ?? place.visitor?.address;
@@ -167,12 +168,17 @@ export default async function NearbyDetail({ params }: Props) {
           <h2 className="font-display text-2xl font-semibold mb-2">{labels.access}</h2>
           <p>{access}</p>
         </section>
-        {route && (
-          <section className="my-8 max-w-3xl">
-            <h2 className="font-display text-2xl font-semibold mb-2">{guide.route}</h2>
-            <ol className="list-decimal space-y-2 pl-6">{route.map((step) => <li key={step}>{step}</li>)}</ol>
-          </section>
-        )}
+        <section className="my-8 max-w-3xl">
+          <h2 className="font-display text-2xl font-semibold mb-2">{itinerary ? guide.route : guide.visitPlan}</h2>
+          <ol className="list-decimal space-y-3 pl-6">
+            {route.map((step, index) => (
+              <li key={step}>
+                {!itinerary && <strong className="block">{guide.visitSteps[index]}</strong>}
+                {step}
+              </li>
+            ))}
+          </ol>
+        </section>
         {practical && (
           <section className="my-8 max-w-3xl">
             <h2 className="font-display text-2xl font-semibold mb-2">{labels.visit}</h2>

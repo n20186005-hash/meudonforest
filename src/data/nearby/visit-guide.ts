@@ -2,7 +2,8 @@ export const guideLabels = {
   fr: {
     explore: 'Découvrir le lieu', about: 'À propos', basics: 'Informations pratiques',
     type: 'Type de visite', locality: 'Commune ou secteur', address: 'Adresse ou point d’accès',
-    hours: 'Horaires d’ouverture', tickets: 'Tarifs et billets', route: 'Itinéraire de visite',
+    hours: 'Horaires d’ouverture', tickets: 'Tarifs et billets', route: 'Itinéraire de visite', visitPlan: 'Préparer la visite, étape par étape',
+    visitSteps: ['Avant le départ', 'En chemin', 'Sur place', 'Pour les photos'],
     tips: 'Conseils de visite', lodging: 'Où séjourner', reviews: 'Avis des visiteurs',
     source: 'Informations du site', openMap: 'Voir sur Google Maps', reviewLink: 'Lire les avis sur Google Maps',
     day: 'Promenade en journée sur les chemins ouverts.', free: 'Accès libre aux chemins publics.',
@@ -15,7 +16,8 @@ export const guideLabels = {
   en: {
     explore: 'Explore the site', about: 'About the site', basics: 'Basic information',
     type: 'Type of visit', locality: 'Town or area', address: 'Address or access point',
-    hours: 'Opening hours', tickets: 'Admission and tickets', route: 'Suggested route',
+    hours: 'Opening hours', tickets: 'Admission and tickets', route: 'Suggested route', visitPlan: 'Plan your visit step by step',
+    visitSteps: ['Before you leave', 'Getting there', 'At the site', 'Taking photos'],
     tips: 'Visit tips', lodging: 'Where to stay', reviews: 'Visitor reviews',
     source: 'Site information', openMap: 'Open in Google Maps', reviewLink: 'Read visitor reviews on Google Maps',
     day: 'Plan a daylight walk on open paths.', free: 'Public paths are free to use.',
@@ -28,7 +30,8 @@ export const guideLabels = {
   zh: {
     explore: '探索景点', about: '关于景点', basics: '基础信息',
     type: '景点类型', locality: '所在市镇或区域', address: '地址或入口',
-    hours: '开放时间', tickets: '门票价格', route: '游览路线',
+    hours: '开放时间', tickets: '门票价格', route: '游览路线', visitPlan: '分步游览指南',
+    visitSteps: ['出发前', '怎么到达', '到场看点', '拍照建议'],
     tips: '游览建议', lodging: '住宿建议', reviews: '游客评价',
     source: '景点参观信息', openMap: '在 Google 地图中打开', reviewLink: '查看 Google 地图游客评价',
     day: '白天沿开放林道游览。', free: '公共步道免费通行。',
