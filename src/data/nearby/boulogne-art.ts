@@ -36,7 +36,7 @@ export const boulogneArtPlaces: NearbyPlace[] = [
       ],
       zh: [
         "Le Large 是由 Emerige 集团推动的当代艺术中心，位于塞甘岛的艺术角（Pointe des Arts）。场馆以轮换展览和委托创作为主。",
-        "沿塞纳河散步后，可进展厅看当代艺术。2027 年 3 月 7 日前到访，可查开幕展《Moteur Imaginaire》，展览以工厂和机器为线索，并置雷诺艺术收藏与当代委托创作。",
+        "沿塞纳河散步后，可进展厅看当代艺术。开幕展《Moteur Imaginaire》展至 2027 年 3 月 7 日（含当天），展览以工厂和机器为线索，并置雷诺艺术收藏与当代委托创作。",
         "请以 Le Large 和 Parvis Amont 3 号导航。馆方估算，从 T2 的 Brimborion 站步行约 5 分钟，从 42 路公交的 Île Seguin 站步行约 1 分钟。",
         "可先看展，最后再去一楼的艺术书店。如果当天还要去塞纳音乐厅看演出，请分别规划两个场馆的入口。",
         "可以从公共区域把场馆与广场或塞纳河一起拍入画面。进入展厅后，请先确认展览现场的拍摄规定。",
@@ -127,7 +127,7 @@ export const boulogneArtPlaces: NearbyPlace[] = [
       },
       en: {
         intro: "See interwar art and Art Deco furniture in the city’s museum at Espace Landowski.",
-        practical: "Check the municipal museum portal for hours and ticket details. The Musée Paul-Landowski has its own collection in the same building.",
+        practical: "Check the municipal museum portal for hours and ticket details. The portal lists the Musée des Années 30 and the Musée Paul-Landowski separately. Both are in the same building.",
         faq: [
           ["What should I see on a first visit?", "Start with Art Deco furniture and objects, then choose a painting or sculpture gallery to put them in context."],
           ["Which address should I enter for the museum?", "Use Musée des Années 30 and 28 Avenue André Morizet. That is the visitor address listed by the municipal museum network."],
@@ -135,7 +135,7 @@ export const boulogneArtPlaces: NearbyPlace[] = [
       },
       zh: {
         intro: "在朗多夫斯基文化中心，从装饰艺术家具入手看两次世界大战之间的艺术与设计。",
-        practical: "出发前请查市立博物馆门户的开放时间和票务。同一栋楼里还有保罗·朗多夫斯基博物馆，两馆各有馆藏。",
+        practical: "出发前请查市立博物馆门户的开放时间和票务。三十年代博物馆和保罗·朗多夫斯基博物馆位于同一栋楼，市立博物馆门户分别列出两馆的参观信息。",
         faq: [
           ["第一次来，先看什么？", "先看装饰艺术风格的家具和器物，再选一个绘画或雕塑展厅，了解这些设计所处的时代。"],
           ["导航应该输入哪个门牌？", "请把 Musée des Années 30 与 Avenue André Morizet 28 号一起输入。这是市立博物馆网络公布的访客地址。"],

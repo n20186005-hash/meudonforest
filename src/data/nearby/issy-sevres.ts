@@ -35,7 +35,7 @@ export const issySevresPlaces: NearbyPlace[] = [
         "The city identifies the pond as a surviving feature. Look for it from the park paths beside the planting.",
       ],
       zh: [
-        "公园占据旧伊西城堡花园的一部分。城堡于 1871 年毁于火灾，市政府买下部分土地，于 1936 年开放公共花园，并以作家亨利·巴比塞命名。",
+        "公园占据旧伊西城堡花园的一部分。城堡于 1871 年被毁，市政府买下部分土地，于 1936 年开放公共花园，并以作家亨利·巴比塞命名。",
         "旧花园的池塘保存至今。市方资料记载，池塘区域于 2024 年恢复植被。园路串联池塘、音乐亭和游乐区，地处伊西市中心与上伊西之间。",
         "可用 Parc Henri Barbusse 和 Rue Henri Tariel 导航。市方还列有 Place du 8 Mai 1945 和 Rue de l’Égalité 等入口，建议先选门再规划末段步行。",
         "只想短暂停留，可先看池塘，再走向音乐亭。带孩子同行时可以找游乐区；若想参观教育农场，请另查农场开放安排。",
@@ -106,7 +106,7 @@ export const issySevresPlaces: NearbyPlace[] = [
         "Le JAD is at 6 Grande Rue in the former school buildings. The national manufactory and ceramics museum are next door and have their own visits.",
       ],
       zh: [
-        "Le JAD 于 2022 年在原国立高等陶瓷学校的历史建筑内开放。上塞纳省推动这个项目，让工艺创作者与设计师在同一场所开展创作。",
+        "Le JAD 于 2022 年在原国立高等陶瓷学校的列级保护建筑内开放。上塞纳省推动这个项目，让工艺创作者与设计师在同一场所开展创作。",
         "看展时可以留意材料和制作手法。在原学校建筑内，对照工具、工序与成品，更容易理解一件物品如何做出来。",
         "导航到塞夫尔 Grande Rue 6 号的 Le JAD。馆方列出 T2 的 Musée de Sèvres 站，以及地铁 9 号线 Pont de Sèvres 站 2 号出口；下车后请核对通往艺术中心入口的步行路线。",
         "可先看面向公众的展览。驻场创作者的工作室用于日常创作。若想参加 MakerLab 活动，请按馆方指引预约。",
@@ -135,7 +135,7 @@ export const issySevresPlaces: NearbyPlace[] = [
       },
       zh: {
         intro: "在原陶瓷学校的历史建筑里，看工艺与设计如何从材料走向成品。",
-        practical: "馆方说明，展览期间可免费进入展览空间。请在出发前查当期活动、闭馆公告及工坊预约要求。",
+        practical: "馆方说明，展览期间可免费进入展览空间。请在出发前查当期活动、闭馆公告及工作坊参加条件。",
         faq: [
           ["可以进入驻场创作者的工作室吗？", "这些工作室是创作者的工作场所。若想参观，请查看 Le JAD 公布的开放日或公众活动。"],
           ["MakerLab 能像展厅一样直接进入吗？", "MakerLab 需要预约。可以单独参观开放的展览，并另查工坊活动。"],

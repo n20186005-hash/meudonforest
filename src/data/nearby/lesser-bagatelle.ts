@@ -97,7 +97,7 @@ export const lesserBagatellePlaces: NearbyPlace[] = [
         "La Ville publie des horaires et des conditions tarifaires qui varient selon la saison. Vérifiez la fiche du parc avant de partir.",
       ],
       en: [
-        "The Count of Artois acquired Bagatelle in 1775. The City of Paris bought it in 1905 and commissioned Jean-Claude-Nicolas Forestier to reshape it. He established botanical collections and the rose garden.",
+        "The Count of Artois acquired Bagatelle in 1775. The City of Paris bought it in 1905 and commissioned Jean-Claude-Nicolas Forestier to reshape it. He developed the botanical collections and the rose garden.",
         "Landscaped paths connect ponds and plant collections. The rose garden near the orangery and the water-lily pond make two stops on a walk through the grounds.",
         "The city lists bus 244 to Bagatelle–Pré Catelan. Continue on foot to the Grille de Sèvres on Route de Sèvres à Neuilly, or use Allée de Longchamp to reach the Grille d’Honneur.",
         "Start with the seasonal collections, then walk to the water-lily pond. If you are coming mainly for the roses, check flowering information and current notices.",
@@ -107,7 +107,7 @@ export const lesserBagatellePlaces: NearbyPlace[] = [
       ],
       zh: [
         "阿图瓦伯爵于 1775 年买下巴加泰勒庄园。巴黎市政府于 1905 年收购庄园，并委托让-克洛德-尼古拉·福雷斯蒂耶整修。他在园内发展植物收藏与玫瑰园。",
-        "曲折园路串联池塘和植物收藏区。柑橘温室附近的玫瑰园和睡莲池都可作为途中停留点。",
+        "曲折园路串联池塘和植物收藏区。橘园建筑附近的玫瑰园和睡莲池都可作为途中停留点。",
         "巴黎市政府列有 244 路公交 Bagatelle–Pré Catelan 站。下车后可步行至 Route de Sèvres à Neuilly 上的 Grille de Sèvres 入口，也可从 Allée de Longchamp 走到 Grille d’Honneur 入口。",
         "可先看当季植物，再走到睡莲池。如果主要想看玫瑰，出发前先查花期和当天的园区公告。",
         "可以沿步道拍摄成排的玫瑰。从睡莲池边的开放步道拍水面时，请与园内动物保持距离。",
@@ -138,7 +138,7 @@ export const lesserBagatellePlaces: NearbyPlace[] = [
         practical: "请查看所选入口的开放时间和通行信息。市政府指出，园中部分路段对行动不便的访客较难通行。",
         faq: [
           ["Route de Sèvres à Neuilly 上是哪个入口？", "请走 Grille de Sèvres。Grille d’Honneur 则从 Allée de Longchamp 一侧到达。"],
-          ["玫瑰园在公园内吗？", "在。它是巴加泰勒公园的植物收藏区之一，位于柑橘温室附近，可沿园路前往。"],
+          ["玫瑰园在公园内吗？", "在。它是巴加泰勒公园的植物收藏区之一，位于橘园建筑附近，可沿园路前往。"],
         ],
       },
     },

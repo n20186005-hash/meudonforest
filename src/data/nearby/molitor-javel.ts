@@ -27,7 +27,7 @@ export const molitorJavelPlaces: NearbyPlace[] = [
       ],
       en: [
         "Le Corbusier and Pierre Jeanneret designed the Molitor building between 1931 and 1934. The duplex on the top two floors combined Le Corbusier’s home and painting studio.",
-        "Compare how the large glazed surfaces light the rooms. Look at how the large pivot doors change the way adjacent rooms connect.",
+        "Compare how the large glazed surfaces light the rooms and how the rooms are arranged. The large pivot doors change the way adjacent spaces connect.",
         "From Michel-Ange–Molitor on Métro line 9, walk to 24 rue Nungesser-et-Coli. Ring the intercom marked Fondation Le Corbusier. Reception is on the seventh floor.",
         "Book a time through the Foundation and check its access guidance. In the duplex, take time to compare the painting studio and the living rooms.",
         "From the pavement, frame the glass façade if the view is clear. Ask at reception about photography inside the apartment.",

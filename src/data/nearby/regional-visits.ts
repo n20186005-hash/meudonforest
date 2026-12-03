@@ -28,7 +28,7 @@ const visits: Record<string, RegionalVisit> = {
         practical: 'Le musée dispose d’un vestiaire. Pour le jardin, gardez des chaussures adaptées aux allées et prévoyez d’arriver bien avant la dernière admission si vous souhaitez voir aussi les salles.',
         stay: 'Près du rond-point Rhin-et-Danube, vous pourrez rejoindre le musée à pied. Pour loger dans Paris, choisissez un hébergement près du métro 10.',
         route: ['Rejoignez le 2 rue du Port depuis le métro Boulogne–Pont de Saint-Cloud.', 'Comparez les maisons du village japonais et les blocs de granit de la forêt vosgienne.', 'Terminez dans les salles des Archives de la Planète et repérez les détails du jardin dans les images anciennes.'],
-        faq: [['Peut-on prendre un billet pour le jardin seul ?', 'Le billet couvre le jardin et les expositions. Il existe un billet commun pour les deux.'], ['Quand réserver ?', 'Réservez de préférence le week-end, y compris le premier dimanche du mois, en choisissant le tarif correspondant.'], ['Puis-je me garer au musée ?', 'Le musée ne possède pas de parking. Le métro 10 vous dépose côté Boulogne.']],
+        faq: [['Peut-on prendre un billet pour le jardin seul ?', 'Le billet couvre le jardin et les expositions. Il existe un billet commun pour les deux.'], ['Quand réserver ?', 'Réservez de préférence le week-end. Pour le premier dimanche du mois, choisissez le billet gratuit.'], ['Puis-je me garer au musée ?', 'Le musée ne possède pas de parking. Le métro 10 vous dépose côté Boulogne.']],
       },
       en: {
         hours: 'Tuesday to Sunday, 11 am–7 pm April through September and 11 am–6 pm October through March. Last admission one hour before closing. Annual closure in January, plus 1 May and 25 December.',
@@ -36,7 +36,7 @@ const visits: Record<string, RegionalVisit> = {
         practical: 'The museum has a cloakroom. Wear shoes suited to the garden paths and arrive well ahead of last admission if you want to see the galleries as well.',
         stay: 'Stay near Rond-point Rhin-et-Danube to walk to the museum. In Paris, accommodation near Métro line 10 makes the trip simpler.',
         route: ['Walk from Boulogne–Pont de Saint-Cloud on Métro line 10 to 2 Rue du Port.', 'Compare the houses in the Japanese village with the granite blocks of the Vosges forest.', 'Finish in the Archives of the Planet galleries and look for garden details in the early photographs.'],
-        faq: [['Is there a garden-only ticket?', 'The standard admission covers both the garden and the exhibitions.'], ['When should I book ahead?', 'Book ahead for weekends, including the first Sunday of the month, and select the applicable price.'], ['Can I park at the museum?', 'The museum has no car park. Métro line 10 drops you on the Boulogne side.']],
+        faq: [['Is there a garden-only ticket?', 'The standard admission covers both the garden and the exhibitions.'], ['When should I book ahead?', 'Book ahead for weekends. For the first Sunday of the month, select the free ticket.'], ['Can I park at the museum?', 'The museum has no car park. Métro line 10 drops you on the Boulogne side.']],
       },
       zh: {
         hours: '周二至周日开放。4–9 月 11:00–19:00，10 月至次年 3 月 11:00–18:00，闭馆前一小时停止入场。1 月年度闭馆，5 月 1 日与 12 月 25 日闭馆。',
@@ -98,7 +98,7 @@ const visits: Record<string, RegionalVisit> = {
         practical: 'The museum and manufactory use different meeting points for some activities. Save the meeting address from your booking before leaving.',
         stay: 'Stay near Pont de Sèvres for Métro line 9, or on the T2 route for a direct ride to Musée de Sèvres.',
         route: ['Take tram T2 to Musée de Sèvres, or use exit 2 at Pont de Sèvres Métro and cross the bridge.', 'Follow your booking to the manufactory tour meeting point.', 'During the tour, watch for the stages of shaping and decoration that connect the craft to the finished pieces.'],
-        faq: [['Can I see the museum galleries?', 'The galleries are closed for renovation. Manufactory tours have separate bookings.'], ['Is the tram more direct than the Métro?', 'T2 stops at Musée de Sèvres. From Métro line 9, cross the Seine on foot.'], ['Is the manufactory wheelchair accessible?', 'The institution lists the manufactory as accessible. Use the meeting point given for your tour.']],
+        faq: [['Can I see the museum galleries?', 'The galleries are closed for renovation. Manufactory tours have separate bookings.'], ['Is the tram more direct than the Métro?', 'T2 stops at Musée de Sèvres. From Métro line 9, cross the Seine on foot.'], ['Is the manufactory wheelchair accessible?', 'The institution lists the manufactory as accessible to visitors with reduced mobility. Use the meeting point given for your tour.']],
       },
       zh: {
         hours: '博物馆因整修闭馆。制造工坊继续接受预约的团体参观。',
@@ -131,7 +131,7 @@ const visits: Record<string, RegionalVisit> = {
         faq: [['Do I pay to enter?', 'Museum admission is free.'], ['Can I visit on Sunday morning?', 'The museum opens at 2 pm on Sunday.'], ['Are there activities for children?', 'The programme lists workshops for specific ages and parent-child activities.']],
       },
       zh: {
-        hours: '周三至周六 12:00–18:00，周日 14:00–18:00。公共假日和 8 月闭馆。2026 年 12 月 23 日至 2027 年 1 月 1 日闭馆。',
+        hours: '周三至周六 12:00–18:00，周日 14:00–18:00。公共假日和 8 月闭馆。2026 年 12 月 23 日至 2027 年 1 月 1 日闭馆，含新年当天。',
         tickets: '博物馆免费入场。',
         practical: '带孩子来可以先看活动日历，每场工作坊均标注适龄范围。',
         stay: '想同一天游博物馆和圣克卢国家庄园，住宿可选圣克卢火车站附近。',
@@ -352,7 +352,7 @@ const visits: Record<string, RegionalVisit> = {
       "en": {
         "hours": "Tuesday–Sunday, 10 am–5 pm September–April and 10 am–6 pm 2 May–31 August. Last admission 30 minutes before closing. Closed 1 January, 1 May and 25 December.",
         "tickets": "The published individual ticket is €9. Check the box office for 2027 rates.",
-        "practical": "Allow time for the ramp and the return through the garden.",
+        "practical": "Allow time to walk up the ramp and return to the garden.",
         "stay": "Stay near Poissy station for a bus connection to the villa.",
         "route": [
           "Enter at 82 Rue de Villiers and view the pilotis from the garden.",
@@ -364,7 +364,7 @@ const visits: Record<string, RegionalVisit> = {
       "zh": {
         "hours": "周二至周日开放。9 月至次年 4 月 10:00–17:00，5 月 2 日至 8 月 31 日 10:00–18:00，闭馆前 30 分钟停止入场。1 月 1 日、5 月 1 日、12 月 25 日闭馆。",
         "tickets": "馆方现列个人票 9 欧元。2027 年票价以售票页公布为准。",
-        "practical": "给室内坡道和回程花园留出时间。",
+        "practical": "给沿坡道上行和返回花园留出时间。",
         "stay": "可住普瓦西火车站附近，换乘公交前往别墅。",
         "route": [
           "从 Rue de Villiers 82 号进园，先看底层架空柱。",
@@ -424,7 +424,7 @@ const visits: Record<string, RegionalVisit> = {
       "fr": {
         "hours": "Mardi–dimanche 10 h–18 h, dernière entrée 17 h. Vendredi jusqu’à 21 h, dernière entrée 20 h. Fermé le 1er janvier, le 1er mai et le 25 décembre.",
         "tickets": "Billet solo 14 €, réduit 12 €. Billet couplé 17 €, réduit 15 €. Gratuit pour les moins de 18 ans.",
-        "practical": "Réservez un créneau, y compris pour un billet gratuit.",
+        "practical": "Le musée recommande de réserver un créneau, y compris pour un billet gratuit.",
         "stay": "Logez près d’Iéna ou d’Alma–Marceau pour venir à pied.",
         "route": [
           "Rejoignez l’entrée avenue Pierre Ier de Serbie.",
@@ -436,7 +436,7 @@ const visits: Record<string, RegionalVisit> = {
       "en": {
         "hours": "Tuesday–Sunday 10 am–6 pm, last entry 5 pm. Friday until 9 pm, last entry 8 pm. Closed 1 January, 1 May and 25 December.",
         "tickets": "Single exhibition €14 or €12 reduced. Combined ticket €17 or €15 reduced. Free for under-18s.",
-        "practical": "Reserve a time slot, including for free admission.",
+        "practical": "The museum recommends booking a time slot, including for free admission.",
         "stay": "Stay near Iéna or Alma–Marceau to walk to the museum.",
         "route": [
           "Find the entrance on Avenue Pierre Ier de Serbie.",
@@ -507,7 +507,7 @@ const visits: Record<string, RegionalVisit> = {
     "text": {
       "fr": {
         "hours": "Mardi–dimanche, 10 h–18 h.",
-        "tickets": "Collections permanentes gratuites et sans réservation.",
+        "tickets": "Visite individuelle des collections permanentes gratuite et sans réservation.",
         "practical": "Pour une visite de groupe, réservez auprès du musée.",
         "stay": "Le secteur du Luxembourg permet de rejoindre le musée à pied.",
         "route": [
@@ -519,7 +519,7 @@ const visits: Record<string, RegionalVisit> = {
       },
       "en": {
         "hours": "Tuesday–Sunday, 10 am–6 pm.",
-        "tickets": "The permanent collection is free and requires no booking.",
+        "tickets": "Individual visits to the permanent collection are free and require no booking.",
         "practical": "Groups need to book with the museum.",
         "stay": "Stay near the Luxembourg Gardens for a short walk to the museum.",
         "route": [
@@ -633,7 +633,7 @@ const visits: Record<string, RegionalVisit> = {
     "text": {
       "fr": {
         "hours": "11 h–18 h, fermé le mardi ainsi que les 1er janvier, 1er mai et 25 décembre.",
-        "tickets": "11 € plein tarif, 9 € hors exposition temporaire, 6 € réduit. Gratuit le premier dimanche.",
+        "tickets": "11 € plein tarif, 9 € hors exposition temporaire, 6 € réduit. Gratuit le premier dimanche du mois.",
         "practical": "À Montparnasse-Bienvenüe, prenez la sortie 2 pour rejoindre le boulevard de Vaugirard.",
         "stay": "Choisissez Montparnasse si vous arrivez en train.",
         "route": [
@@ -766,7 +766,7 @@ const visits: Record<string, RegionalVisit> = {
         "faq": []
       },
       "zh": {
-        "hours": "2026 年 10 月 25 日至 2027 年 2 月 28 日：08:00–17:00（工作日），09:00–17:00（周末）。 温室比花园早 45 分钟关闭。",
+        "hours": "2026 年 10 月 25 日至 2027 年 2 月 28 日：08:00–17:00（工作日），09:00–17:00（周末）。温室比花园早 45 分钟关闭。",
         "tickets": "免费入园。",
         "route": [
           "从 Avenue de la Porte-d’Auteuil 一侧抵达，走开放的入口。",
@@ -802,7 +802,7 @@ const visits: Record<string, RegionalVisit> = {
         "faq": []
       },
       "zh": {
-        "hours": "2026 年 10 月 25 日至 2027 年 2 月 28 日： 每日 09:30–17:00。",
+        "hours": "2026 年 10 月 25 日至 2027 年 2 月 28 日：每日 09:30–17:00。",
         "tickets": "10 月至次年 3 月免费。4–9 月全价 2.80 欧元，优惠价 1.60 欧元。",
         "route": [
           "从 Bagatelle–Pré Catelan 站沿 Longchamp 大道走到东侧荣誉门。",

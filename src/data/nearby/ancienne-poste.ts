@@ -25,7 +25,7 @@ export const anciennePoste: NearbyPlace = {
       "Oui. L’Ancienne Poste annonce des expositions temporaires. Consultez son programme pour les dates et les conditions de la visite choisie.",
     ],
     en: [
-      "Versailles’s former central post office occupied this building on Avenue de Paris. The city bought and refurbished it, then inaugurated the cultural venue on 23 July 2024.",
+      "Versailles’s former central post office occupied this building on Avenue de Paris. The city bought the building in 2019 and had it refurbished. The cultural venue opened on 23 July 2024.",
       "The building has broad floor plates across three levels and a large courtyard. Its cultural spaces host temporary exhibitions and other events according to the programme.",
       "From Versailles Château–Rive Gauche on the RER C, the venue gives a walk of about five minutes. Use the main entrance at 3 avenue de Paris.",
       "Check the programme, choose the exhibition or event you wish to see, and confirm its opening hours and ticket arrangements. You can also view the façade from the avenue.",

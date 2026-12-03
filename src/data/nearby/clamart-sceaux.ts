@@ -59,7 +59,7 @@ export const clamartSceauxPlaces: NearbyPlace[] = [
         practical: "The city asks visitors to observe the posted opening hours for its parks. Check municipal notices and follow the signs at the gate.",
         faq: [
           ["What survives from the nineteenth-century garden?", "The municipal heritage guide identifies the pond and the bandstand as the two surviving features."],
-          ["What should I see on a short stop?", "Follow the pond path and then head towards the bandstand. Those two views give a good sense of the historic layout."],
+          ["What should I see on a short stop?", "Follow the pond path and then walk up towards the bandstand. Those two views give a good sense of the historic layout."],
         ],
       },
       zh: {
@@ -67,7 +67,7 @@ export const clamartSceauxPlaces: NearbyPlace[] = [
         practical: "克拉马尔市要求按公园入口公示的开放时间入园。出发前可查市政公告，到场以现场指引为准。",
         faq: [
           ["19 世纪的花园还保留了什么？", "市方遗产导览指出，池塘与音乐亭是当时那组设施里保留至今的两处。"],
-          ["只想短暂停留，先走哪段？", "先走池塘边的路，再往音乐亭走。从这两处容易看出花园原有的布局。"],
+          ["只想短暂停留，先走哪段？", "先走池塘边的路，再上行到音乐亭。从这两处容易看出花园原有的布局。"],
         ],
       },
     },
@@ -100,7 +100,7 @@ export const clamartSceauxPlaces: NearbyPlace[] = [
         "In the late seventeenth century, Colbert and then his son, the Marquis de Seignelay, commissioned work on the estate. André Le Nôtre designed the formal garden and returned to work on the Grand Canal.",
         "The main sightline near the château shows how the parterres step down across the grounds. The Grand Canal offers a second way to see the layout.",
         "Use 8 Avenue Claude-Perrault for the Allée d’Honneur entrance. RER B serves several sides of the estate, including Sceaux and Parc de Sceaux stations. Route to your chosen gate so the final walk ends on the right side.",
-        "Start at the Allée d’Honneur and view the parterres from the château grounds. If you have more time, follow open paths towards the Grand Canal and choose your return gate before heading downhill.",
+        "On a first visit, start at the Allée d’Honneur and view the parterres from the château grounds. If you have more time, follow open paths towards the Grand Canal and choose your return gate before heading downhill.",
         "For an axial picture, stand on an authorised path facing down the main vista. At the canal, try a frame from the path that runs parallel to the bank.",
         "Which entrance is best for the château and parterres?",
         "Use the Allée d’Honneur entrance at 8 Avenue Claude-Perrault for the château side of the estate.",

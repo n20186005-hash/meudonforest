@@ -101,12 +101,12 @@
   },
   "tickets": {
     "title": "门票价格",
-    "park": "森林进入",
+    "park": "森林入园",
     "parkPrice": "完全免费，无需门票",
     "parking": "停车场",
     "parkingPrice": "免费（周末建议早到）",
     "guided": "导览游",
-    "guidedPrice": "作为自然科普平台，我们鼓励自由探索。暂不提供商业导游预订服务。"
+    "guidedPrice": "作为自然科普平台，我们鼓励自由探索。本站不提供商业导览预订服务。"
   },
   "transport": {
     "title": "交通方式",

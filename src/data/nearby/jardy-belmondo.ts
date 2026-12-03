@@ -100,7 +100,7 @@ export const jardyBelmondoPlaces: NearbyPlace[] = [
         "The museum occupies Château Buchillot, an eighteenth-century house. It opened in 2010 after sculptor Paul Belmondo’s children donated works and studio material to the city in 2007.",
         "Compare plaster models with sculpture in bronze or marble. Drawings and medals offer a close look at the sculptor’s work on a smaller scale.",
         "Enter at 14 Rue de l’Abreuvoir. The city lists Metro 10 at Boulogne–Jean-Jaurès and bus 123 at Église de Boulogne. Check the walking route to Château Buchillot before leaving.",
-        "On a first visit, choose a few pieces and compare what each material reveals. Allow a separate visit if you also plan to walk around the Albert-Kahn garden.",
+        "On a first visit, choose a few pieces and compare what each material reveals. Book a separate time slot if you also plan to walk around the Albert-Kahn garden.",
         "Step back in the open courtyard to frame the front of the château. Check the museum’s photography rules before taking pictures of sculptures indoors.",
         "Is the Paul Belmondo Museum at Espace Landowski?",
         "Visit Paul Belmondo at Château Buchillot, 14 Rue de l’Abreuvoir. The Musée des Années 30 and Musée Paul-Landowski are both at Espace Landowski, at a different address.",
@@ -109,7 +109,7 @@ export const jardyBelmondoPlaces: NearbyPlace[] = [
         "博物馆设在 18 世纪宅邸布希约城堡内。雕塑家保罗·贝尔蒙多的子女于 2007 年把作品和工作室资料捐给市政府，博物馆于 2010 年开放。",
         "可把石膏模型与青铜或大理石雕塑对照着看，再从素描和纪念章观察雕塑家如何处理较小尺度的构图。",
         "入口在 Rue de l’Abreuvoir 14 号。市方交通指引列出地铁 10 号线 Boulogne–Jean-Jaurès 站，以及 123 路公交 Église de Boulogne 站。出发前可先查到布希约城堡的步行路段。",
-        "第一次参观可以选几件作品，对照不同材质的效果。若还想游览阿尔贝·卡恩花园，请给它另留一段时间。",
+        "第一次参观可以选几件作品，对照不同材质的效果。若还想游览阿尔贝·卡恩花园，请为花园另行预约参观时段。",
         "可在开放的庭院后退几步，把城堡正面拍全。展厅里的雕塑能否拍摄，请先看馆方规定。",
         "保罗·贝尔蒙多博物馆在朗多夫斯基文化中心吗？",
         "保罗·贝尔蒙多博物馆位于 Rue de l’Abreuvoir 14 号的布希约城堡。三十年代博物馆和保罗·朗多夫斯基博物馆都在另一地址的朗多夫斯基文化中心。",
@@ -127,9 +127,9 @@ export const jardyBelmondoPlaces: NearbyPlace[] = [
       },
       en: {
         intro: "See what happens between the sculptor’s first model and the finished piece in an eighteenth-century house.",
-        practical: "Check admission on the municipal museum portal. Select the Paul Belmondo Museum and confirm the Rue de l’Abreuvoir address before travelling.",
+        practical: "Check opening hours and ticket information on the municipal museum portal. Select the Paul Belmondo Museum and confirm the Rue de l’Abreuvoir address before travelling.",
         faq: [
-          ["What should I look at first?", "Start with a plaster model and then a piece in bronze or marble. Notice how light and texture change the way you read the forms."],
+          ["What should I look at first?", "Start with a plaster model and then a piece in bronze or marble. Notice how the surfaces and the light change the way you read the forms."],
           ["Can I pair it with the Albert-Kahn garden?", "Yes. Albert-Kahn is at 2 Rue du Port. Plan the trip between the two addresses and check last admission for each venue."],
         ],
       },
@@ -137,7 +137,7 @@ export const jardyBelmondoPlaces: NearbyPlace[] = [
         intro: "在 18 世纪宅邸里看雕塑家的工作室旧藏，比较模型与完成后的作品。",
         practical: "请从市立博物馆门户查询开放和票务信息，确认所选的是 Rue de l’Abreuvoir 的保罗·贝尔蒙多博物馆。",
         faq: [
-          ["参观时可以先看什么？", "可先看一件石膏模型，再看一件青铜或大理石作品，注意光线和材质怎样改变形体的观感。"],
+          ["参观时可以先看什么？", "可先看一件石膏模型，再看一件青铜或大理石作品，注意光线和作品的表面怎样改变形体的观感。"],
           ["能和阿尔贝·卡恩花园安排在同一天吗？", "可以。阿尔贝·卡恩花园的入口在 Rue du Port 2 号。请分别查两馆的最晚入场时间，并给两处之间的交通留出时间。"],
         ],
       },

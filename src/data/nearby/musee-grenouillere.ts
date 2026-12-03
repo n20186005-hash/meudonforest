@@ -66,7 +66,7 @@ export const museeGrenouillere: NearbyPlace = {
       practical: "博物馆首页公布的散客参观时段为周末下午。出发前请在首页核对开放日期和临时闭馆信息。",
       faq: [
         ["导航参观应使用哪个地址？", "请搜索 Musée de la Grenouillère，地址是克鲁瓦西塞纳河畔的 Espace Chanorier，Grande Rue 12 号。"],
-        ["团体参观要预约吗？", "管理协会接待预约团体。请通过博物馆网站安排参观时段。"],
+        ["团体参观要预约吗？", "团体参观须向管理协会预约。请通过博物馆网站安排参观时段。"],
       ],
     },
   },

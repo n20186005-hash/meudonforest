@@ -35,7 +35,7 @@ export const issyChatenayPlaces: NearbyPlace[] = [
         "Yes. Local residents cultivate allocated plots. The town explains how they work on its website. Visitors can view the garden from public paths.",
       ],
       zh: [
-        "这座位于伊西山坡上的花园自 1990 年向公众开放。市政府于 2011 年在此设立全市首个共享菜园场地，植物园于 2023 年获 EcoJardin 生态园林认证。",
+        "这座位于伊西山坡上的花园自 1990 年向公众开放。市政府于 2011 年在此设立全市首个共享园地，植物园于 2023 年获 EcoJardin 生态园林认证。",
         "园艺区有玫瑰园、果园和池塘，生物多样性区域则保留了草甸，可看到山坡植物的另一种面貌。从园内可俯瞰塞纳河谷。",
         "可走 Boulevard Rodin 115 号附近的入口。市政府还列有 Chemin des Vignes 和 Chemin des Montquartiers 两个入口。若乘公交从 Chemin des Vignes 一侧来，最后一段需要步行上坡。",
         "可先看园艺区，再沿开放步道走向草甸，对照两处植物的布局。请遵守园内标识，留在居民种植地块之外。",
@@ -109,7 +109,7 @@ export const issyChatenayPlaces: NearbyPlace[] = [
         "公园由与阿鲁埃家族和布瓦涅伯爵夫人有关的旧产业合并而成。19 世纪，路易-叙尔皮斯·瓦雷在这里布置了英式园林。上塞纳省于 2025 年 9 月为公园举行揭幕仪式。",
         "曲折园路穿过小树林并沿草甸延伸。柑橘温室、水塔和马蹄形楼梯保留了庄园往昔的痕迹。",
         "从市中心可走 Rue du Docteur Le Savoureux 1 号入口。乘 T10 有轨电车可在 Théâtre La Piscine 站下车，走车站对面 Avenue de la Division Leclerc 上的入口。",
-        "可以穿过公园往返市中心和有轨电车站。若想多停留一会儿，可沿开放园路走过草甸，从步道观察旧建筑。",
+        "可以穿过公园往返市中心和有轨电车站。若想多停留一会儿，可沿草甸旁的开放园路步行，从步道观察旧建筑。",
         "可从步道用树木框住草甸构图。拍建筑时，请从对访客开放的区域取景。",
         "从 T10 车站来走哪个入口？",
         "可走 Théâtre La Piscine 站对面 Avenue de la Division Leclerc 上的入口。Rue du Docteur Le Savoureux 1 号是市中心一侧的入口。",
@@ -138,7 +138,7 @@ export const issyChatenayPlaces: NearbyPlace[] = [
         practical: "请查上塞纳省网站的季节性开放时间。管理方请访客在闭园前十五分钟往出口走。",
         faq: [
           ["公园在狼谷庄园里面吗？", "玫瑰园公园有独立入口，分别靠近市中心和 Théâtre La Piscine 车站。请使用玫瑰园公园自己的地址导航。"],
-          ["可以穿过中央草甸吗？", "管理方对草甸采取保护措施。请走开放步道，并遵守园内标识。"],
+          ["可以穿过中央草甸吗？", "管理方保护草甸，避免踩踏。请走开放步道，并遵守园内标识。"],
         ],
       },
     },
