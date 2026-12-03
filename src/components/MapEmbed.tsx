@@ -2,6 +2,7 @@ import { useTranslations } from 'next-intl';
 
 export default function MapEmbed() {
   const t = useTranslations('mapSection');
+  const controls = useTranslations('controls');
 
   return (
     <section id="map" className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
@@ -31,7 +32,7 @@ export default function MapEmbed() {
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Google Maps - Forêt domaniale de Meudon"
+            title={controls('mapTitle')}
           />
         </div>
 

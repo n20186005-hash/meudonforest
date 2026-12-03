@@ -1,3 +1,4 @@
+import { nearbyPlaceName } from '@/data/nearby/place-names';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
 import { categories, nearbyHref, nearbyLabels, nearbyPlaces, type NearbyPlace } from '@/data/nearby';
@@ -8,7 +9,7 @@ export function NearbyCards({ places, locale }: { places: NearbyPlace[]; locale:
       {places.map((place) => (
         <li key={place.slug}>
           <Link href={nearbyHref(place)} className="block h-full p-4 rounded-xl border hover:underline" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
-            <span className="block font-medium" style={{ color: 'var(--text-primary)' }}>{place.name}</span>
+            <span className="block font-medium" style={{ color: 'var(--text-primary)' }}>{nearbyPlaceName(place, locale)}</span>
             <span className="text-sm" style={{ color: 'var(--text-muted)' }}>{place.town} · {categories[place.category][locale]}</span>
           </Link>
         </li>

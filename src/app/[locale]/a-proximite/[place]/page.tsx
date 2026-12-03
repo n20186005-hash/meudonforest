@@ -1,3 +1,4 @@
+import { nearbyPlaceName } from '@/data/nearby/place-names';
 import { regionalVisit } from '@/data/nearby/regional-visits';
 import type { Metadata } from 'next';
 import { hasLocale } from 'next-intl';
@@ -31,7 +32,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, place: slug } = await params;
   const { place, locale: lang } = getPlace(locale, slug);
   const labels = nearbyLabels[lang];
-  const title = `${place.name} | ${labels.home}`;
+  const name = nearbyPlaceName(place, lang);
+  const title = `${name} | ${labels.home}`;
   const description = place.text[lang][1];
   const alternates = buildAlternates(nearbyHref(place), lang);
   return {
@@ -40,7 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates,
     openGraph: {
       title, description, url: alternates.canonical, type: 'article',
-      images: place.image ? [{ url: place.image.url, alt: place.name }] : [],
+      images: place.image ? [{ url: place.image.url, alt: name }] : [],
     },
     twitter: { card: place.image ? 'summary_large_image' : 'summary', title, description, images: place.image ? [place.image.url] : [] },
   };
@@ -51,6 +53,7 @@ export default async function NearbyDetail({ params }: Props) {
   const { place, locale: lang } = getPlace(locale, slug);
   setRequestLocale(lang);
   const labels = nearbyLabels[lang];
+  const name = nearbyPlaceName(place, lang);
   const [history, landscape, access, visit, photo, question, answer] = place.text[lang];
   const visitor = place.visitor?.[lang];
   const guide = guideLabels[lang];
@@ -98,11 +101,11 @@ export default async function NearbyDetail({ params }: Props) {
   return (
     <>
       <StructuredData data={[
-        buildWebPageSchema({ url, name: place.name, locale: lang }),
+        buildWebPageSchema({ url, name, locale: lang }),
         buildBreadcrumbSchema([
           { name: labels.home, url: absoluteUrl('/', lang) },
           { name: labels.name, url: absoluteUrl('/a-proximite', lang) },
-          { name: place.name, url },
+          { name, url },
         ]),
       ]} />
       <main className="max-w-5xl mx-auto px-5 py-6 sm:py-10">
@@ -115,13 +118,13 @@ export default async function NearbyDetail({ params }: Props) {
         <header className="mb-8 rounded-2xl overflow-hidden border" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
           {place.image && (
             <figure>
-              <img src={place.image.url} alt={place.name} className="w-full max-h-96 object-contain" style={{ background: 'var(--bg-tertiary)' }} />
+              <img src={place.image.url} alt={name} className="w-full max-h-96 object-contain" style={{ background: 'var(--bg-tertiary)' }} />
               <figcaption className="px-5 pt-2 text-sm"><a className="underline" href={place.image.page}>{place.image.credit}</a></figcaption>
             </figure>
           )}
           <div className="p-5 sm:p-8">
             <p className="mb-2" style={{ color: 'var(--text-muted)' }}>{place.town} · {categories[place.category][lang]}</p>
-            <h1 className="font-display text-4xl sm:text-6xl font-bold">{place.name}</h1>
+            <h1 className="font-display text-4xl sm:text-6xl font-bold">{name}</h1>
             {regionalText && <p className="mt-3 max-w-3xl" style={{ color: 'var(--text-secondary)' }}>{regionalText.hours}</p>}
             <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
               <a className="font-semibold underline" href="#opening-hours">{guide.hours}</a>
@@ -213,7 +216,7 @@ export default async function NearbyDetail({ params }: Props) {
         <section className="my-8">
           <h2 className="font-display text-2xl font-semibold mb-3">{labels.maps}</h2>
           <p className="mb-3">{address ?? place.town}</p>
-          <iframe className="rounded-xl w-full h-72 border-0" loading="lazy" title={`${labels.maps} — ${place.name}`} src={`https://maps.google.com/maps?q=${query}&output=embed`} referrerPolicy="no-referrer-when-downgrade" />
+          <iframe className="rounded-xl w-full h-72 border-0" loading="lazy" title={`${labels.maps} — ${name}`} src={`https://maps.google.com/maps?q=${query}&output=embed`} referrerPolicy="no-referrer-when-downgrade" />
           <a className="mt-3 inline-block underline" href={maps}>{guide.openMap}</a>
           <Link href="/carte-foret-meudon" className="block mt-2 underline">{labels.forestMap}</Link>
         </section>

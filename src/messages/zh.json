@@ -1,4 +1,12 @@
 {
+  "controls": {
+    "switchLanguage": "切换语言",
+    "toggleTheme": "切换主题",
+    "previousPhoto": "上一张照片",
+    "nextPhoto": "下一张照片",
+    "closePhoto": "关闭照片查看器",
+    "mapTitle": "默东国有森林的 Google 地图"
+  },
   "meta": {
     "title": "默东森林指南｜徒步路线、池塘、地图与交通",
     "description": "规划巴黎近郊默东森林之旅，查池塘徒步、车站与进林入口，并了解附近公园、博物馆和历史景点。"

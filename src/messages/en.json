@@ -1,4 +1,12 @@
 {
+  "controls": {
+    "switchLanguage": "Switch language",
+    "toggleTheme": "Toggle theme",
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "closePhoto": "Close photo viewer",
+    "mapTitle": "Google Maps of Meudon Forest"
+  },
   "meta": {
     "title": "Meudon Forest: walks, ponds, map and train access",
     "description": "Plan a walk in Meudon Forest near Paris. Find pond routes, train stations and nearby parks, museums and historic sites."

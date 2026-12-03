@@ -1,4 +1,12 @@
 {
+  "controls": {
+    "switchLanguage": "Changer de langue",
+    "toggleTheme": "Changer le thème",
+    "previousPhoto": "Photo précédente",
+    "nextPhoto": "Photo suivante",
+    "closePhoto": "Fermer la visionneuse",
+    "mapTitle": "Carte Google de la forêt domaniale de Meudon"
+  },
   "meta": {
     "title": "Forêt de Meudon : balades, étangs, carte et accès",
     "description": "Préparez une balade dans la forêt de Meudon : circuits des étangs, carte, accès en train et visites dans les communes voisines."
