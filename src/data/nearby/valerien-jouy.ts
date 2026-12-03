@@ -10,6 +10,11 @@ export const valerienJouyPlaces: NearbyPlace[] = [
     map: 'Mémorial du Mont-Valérien, 1 avenue du Professeur Léon Bernard, 92150 Suresnes, France',
     source: 'https://www.mont-valerien.fr/informations-pratiques-et-pedagogie/les-visites/',
     more: 'https://www.mont-valerien.fr/en/informations-pratiques-et-pedagogie/acceder-au-mont-valerien/',
+    image: {
+      url: '/nearby/memorial-mont-valerien.webp',
+      credit: 'Philippe Bajcik · Wikimedia Commons',
+      page: 'https://commons.wikimedia.org/wiki/File:Le_Mont_Val%C3%A9rien_en_contre_plong%C3%A9e.jpg',
+    },
     text: {
       fr: [
         "Pendant la Seconde Guerre mondiale, les forces d’occupation allemandes ont exécuté au Mont-Valérien des résistants condamnés et des otages. Charles de Gaulle y a inauguré le Mémorial de la France combattante le 18 juin 1960.",
@@ -76,6 +81,11 @@ export const valerienJouyPlaces: NearbyPlace[] = [
     map: 'Musée de la Toile de Jouy, Château de l’Églantine, 54 rue Charles de Gaulle, 78350 Jouy-en-Josas, France',
     source: 'https://www.museedelatoiledejouy.fr/votre-visite/infos-pratiques/',
     more: 'https://www.jouy-en-josas.fr/musee_toile_jouy.aspx',
+    image: {
+      url: "/nearby/musee-toile-de-jouy.webp",
+      credit: "Jebulon",
+      page: "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_la_toile_de_Jouy_Ch%C3%A2teau_de_l'%C3%A9glantine.jpg",
+    },
     text: {
       fr: [
         "Christophe-Philippe Oberkampf a fondé sa manufacture d’impression textile à Jouy-en-Josas en 1760. Depuis 1990, le musée installé au château de l’Églantine présente cet héritage.",

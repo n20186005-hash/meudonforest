@@ -9,6 +9,11 @@ export const museeLiberationParis: NearbyPlace = {
   map: 'Musée de la Libération de Paris, 4 avenue du Colonel Henri Rol-Tanguy, 75014 Paris, France',
   source: 'https://www.museeliberation-leclerc-moulin.paris.fr/venir-au-musee/informations-pratiques',
   more: 'https://www.museeliberation-leclerc-moulin.paris.fr/le-musee/lhistoire-du-musee',
+  image: {
+    url: "/nearby/musee-liberation-paris.webp",
+    credit: "Exhibitions Paris",
+    page: "https://exhibitions.paris/venue/musee-de-la-liberation-de-paris-musee-du-general-leclerc-musee-jean-moulin/",
+  },
   text: {
     fr: [
       "Inauguré à Montparnasse en 1994, le musée s’installe place Denfert-Rochereau le 25 août 2019, pour le 75e anniversaire de la Libération de Paris. Il réunit les parcours du général Leclerc et de Jean Moulin au sein d’un même établissement.",

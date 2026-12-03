@@ -8,6 +8,11 @@ export const sainteJamesPlace: NearbyPlace = {
   manager: 'Département des Hauts-de-Seine',
   map: 'Parc de la Folie Sainte-James, 34 avenue de Madrid, 92200 Neuilly-sur-Seine, France',
   source: 'https://www.hauts-de-seine.fr/le-parc-de-la-folie-sainte-james',
+  image: {
+    url: "/nearby/parc-folie-sainte-james.webp",
+    credit: "CCR",
+    page: "https://entreprise-ccr.com/2023/11/20/neuilly-maison-du-parc-de-la-folie-st-james/",
+  },
   text: {
     fr: [
       "À partir de 1777, François-Joseph Bélanger a aménagé pour Baudard de Sainte-James un jardin pittoresque ponctué de constructions d’ornement. Une partie de cet ancien domaine est devenue un parc départemental en 2009.",

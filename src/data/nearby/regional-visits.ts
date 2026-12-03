@@ -333,6 +333,342 @@ const visits: Record<string, RegionalVisit> = {
       }
     }
   },
+  "villa-savoye-poissy": {
+    "address": "82 rue de Villiers, 78300 Poissy",
+    "source": "https://www.villa-savoye.fr/visiter/informations-pratiques",
+    "text": {
+      "fr": {
+        "hours": "Du mardi au dimanche : 10 h–17 h de septembre à avril, 10 h–18 h du 2 mai au 31 août. Dernière entrée 30 min avant. Fermé le 1er janvier, le 1er mai et le 25 décembre.",
+        "tickets": "9 € au tarif individuel affiché. La billetterie indique les tarifs de 2027.",
+        "practical": "Gardez du temps pour la montée de la rampe et le retour au jardin.",
+        "stay": "Logez près de la gare de Poissy pour relier la villa en bus.",
+        "route": [
+          "Arrivez par le 82 rue de Villiers et observez les pilotis depuis le jardin.",
+          "Montez par la rampe et comparez les vues depuis le séjour et la terrasse.",
+          "Terminez au jardin pour revoir la façade à distance."
+        ],
+        "faq": []
+      },
+      "en": {
+        "hours": "Tuesday–Sunday, 10 am–5 pm September–April and 10 am–6 pm 2 May–31 August. Last admission 30 minutes before closing. Closed 1 January, 1 May and 25 December.",
+        "tickets": "The published individual ticket is €9. Check the box office for 2027 rates.",
+        "practical": "Allow time for the ramp and the return through the garden.",
+        "stay": "Stay near Poissy station for a bus connection to the villa.",
+        "route": [
+          "Enter at 82 Rue de Villiers and view the pilotis from the garden.",
+          "Follow the ramp and compare the views from the living room and terrace.",
+          "Finish in the garden to see the façade from farther back."
+        ],
+        "faq": []
+      },
+      "zh": {
+        "hours": "周二至周日开放。9 月至次年 4 月 10:00–17:00，5 月 2 日至 8 月 31 日 10:00–18:00，闭馆前 30 分钟停止入场。1 月 1 日、5 月 1 日、12 月 25 日闭馆。",
+        "tickets": "馆方现列个人票 9 欧元。2027 年票价以售票页公布为准。",
+        "practical": "给室内坡道和回程花园留出时间。",
+        "stay": "可住普瓦西火车站附近，换乘公交前往别墅。",
+        "route": [
+          "从 Rue de Villiers 82 号进园，先看底层架空柱。",
+          "沿坡道上行，对比起居室与露台的视野。",
+          "回到花园，从远处再看一遍整座立面。"
+        ],
+        "faq": []
+      }
+    }
+  },
+  "maison-de-balzac-paris": {
+    "address": "49 rue Raynouard, 75016 Paris",
+    "source": "https://www.maisondebalzac.paris.fr/votre-visite/informations-pratiques",
+    "text": {
+      "fr": {
+        "hours": "Du mardi au dimanche de 10 h à 18 h. Dernière entrée à 17 h 30. Fermé les 1er janvier, 1er mai et 25 décembre.",
+        "tickets": "Collections permanentes gratuites pour les visiteurs individuels.",
+        "practical": "Le jardin et les collections permanentes sont accessibles aux personnes à mobilité réduite.",
+        "stay": "Pour une visite à pied, choisissez Passy ou La Muette.",
+        "route": [
+          "Entrez au 49 rue Raynouard.",
+          "Visitez les salles consacrées à Balzac et à ses personnages.",
+          "Faites une pause dans le jardin avant de remonter vers Passy."
+        ],
+        "faq": []
+      },
+      "en": {
+        "hours": "Tuesday–Sunday, 10 am–6 pm. Last admission 5:30 pm. Closed 1 January, 1 May and 25 December.",
+        "tickets": "Free permanent collections for individual visitors.",
+        "practical": "The garden and permanent collections are accessible to visitors with reduced mobility.",
+        "stay": "Stay in Passy or near La Muette for a walk to the house.",
+        "route": [
+          "Enter at 49 Rue Raynouard.",
+          "Explore the rooms dedicated to Balzac and his characters.",
+          "Pause in the garden before returning uphill into Passy."
+        ],
+        "faq": []
+      },
+      "zh": {
+        "hours": "周二至周日 10:00–18:00，17:30 停止入场。1 月 1 日、5 月 1 日、12 月 25 日闭馆。",
+        "tickets": "散客免费参观常设展。",
+        "practical": "花园与常设展区可供行动不便访客进入。",
+        "stay": "想步行到故居，可住帕西或 La Muette 附近。",
+        "route": [
+          "从 Rue Raynouard 49 号入内。",
+          "沿展室了解巴尔扎克与他笔下的人物。",
+          "走到花园休息，再上坡返回帕西街区。"
+        ],
+        "faq": []
+      }
+    }
+  },
+  "palais-galliera-paris": {
+    "address": "10 avenue Pierre Ier de Serbie, 75116 Paris",
+    "source": "https://www.palaisgalliera.paris.fr/preparer-votre-visite/informations-pratiques",
+    "text": {
+      "fr": {
+        "hours": "Mardi–dimanche 10 h–18 h, dernière entrée 17 h. Vendredi jusqu’à 21 h, dernière entrée 20 h. Fermé le 1er janvier, le 1er mai et le 25 décembre.",
+        "tickets": "Billet solo 14 €, réduit 12 €. Billet couplé 17 €, réduit 15 €. Gratuit pour les moins de 18 ans.",
+        "practical": "Réservez un créneau, y compris pour un billet gratuit.",
+        "stay": "Logez près d’Iéna ou d’Alma–Marceau pour venir à pied.",
+        "route": [
+          "Rejoignez l’entrée avenue Pierre Ier de Serbie.",
+          "Commencez par l’exposition pour laquelle vous avez réservé.",
+          "À la sortie, prenez du recul pour observer la façade du palais."
+        ],
+        "faq": []
+      },
+      "en": {
+        "hours": "Tuesday–Sunday 10 am–6 pm, last entry 5 pm. Friday until 9 pm, last entry 8 pm. Closed 1 January, 1 May and 25 December.",
+        "tickets": "Single exhibition €14 or €12 reduced. Combined ticket €17 or €15 reduced. Free for under-18s.",
+        "practical": "Reserve a time slot, including for free admission.",
+        "stay": "Stay near Iéna or Alma–Marceau to walk to the museum.",
+        "route": [
+          "Find the entrance on Avenue Pierre Ier de Serbie.",
+          "Start with the exhibition named on your ticket.",
+          "After the galleries, step back outside for a view of the palace façade."
+        ],
+        "faq": []
+      },
+      "zh": {
+        "hours": "周二至周日 10:00–18:00，17:00 停止入场。周五延长至 21:00，20:00 停止入场。1 月 1 日、5 月 1 日、12 月 25 日闭馆。",
+        "tickets": "单展全价 14 欧元、优惠价 12 欧元；联票全价 17 欧元、优惠价 15 欧元。未满 18 岁免费。",
+        "practical": "包含免费票在内，建议提前预约入场时段。",
+        "stay": "可住 Iéna 或 Alma–Marceau 站附近，步行前往。",
+        "route": [
+          "从 Avenue Pierre Ier de Serbie 一侧入馆。",
+          "先看所订门票对应的展览，再按所选票种安排其余展区。",
+          "出馆后退几步，把宫殿立面完整看一遍。"
+        ],
+        "faq": []
+      }
+    }
+  },
+  "chateau-de-malmaison": {
+    "address": "Avenue du Château de Malmaison, 92500 Rueil-Malmaison",
+    "source": "https://musees-nationaux-malmaison.fr/chateau-malmaison/informations-pratiques",
+    "text": {
+      "fr": {
+        "hours": "Sauf mardi : 10 h–12 h 30, reprise à 13 h 30. Octobre–mars : fermeture à 17 h 15 en semaine, 17 h 45 le week-end. Avril–septembre : 17 h 45 en semaine, 18 h 15 le week-end.",
+        "tickets": "Château 8 €, réduit 6 €, parc seul 1,50 €.",
+        "practical": "Dernière entrée 30 minutes avant la pause de midi et 45 minutes avant la fermeture du soir.",
+        "stay": "Choisissez Rueil-Malmaison pour visiter le château et le centre-ville.",
+        "route": [
+          "Depuis La Défense, prenez le bus 258 jusqu’à Le Château.",
+          "Visitez les salles du château pendant le créneau d’ouverture.",
+          "Reprenez l’allée vers le parc pour terminer dehors."
+        ],
+        "faq": []
+      },
+      "en": {
+        "hours": "Except Tuesday: 10 am–12:30 pm, reopening 1:30 pm. October–March closing 5:15 pm weekdays or 5:45 pm weekends. April–September 5:45 pm weekdays or 6:15 pm weekends.",
+        "tickets": "Château €8 full price, €6 reduced. Park only €1.50.",
+        "practical": "Last entry is 30 minutes before lunch closure and 45 minutes before evening closure.",
+        "stay": "Stay in Rueil-Malmaison to combine the château and town centre.",
+        "route": [
+          "From La Défense, take bus 258 to Le Château.",
+          "Explore the rooms during a morning or afternoon opening window.",
+          "Finish outside on the paths through the château park."
+        ],
+        "faq": []
+      },
+      "zh": {
+        "hours": "周二闭馆。开放日上午 10:00–12:30，下午 13:30 起开放。10 月至次年 3 月平日 17:15、周末 17:45 关闭；4–9 月平日 17:45、周末 18:15 关闭。",
+        "tickets": "城堡全价 8 欧元、优惠价 6 欧元，公园单票 1.50 欧元。",
+        "practical": "午间闭馆前 30 分钟、傍晚闭馆前 45 分钟停止入场。",
+        "stay": "想同时逛城堡和镇中心，可住吕埃-马尔迈松。",
+        "route": [
+          "从拉德芳斯乘 258 路公交到 Le Château 站。",
+          "选上午或下午开放时段参观室内。",
+          "最后走城堡公园的步道，把室外部分留在回程。"
+        ],
+        "faq": []
+      }
+    }
+  },
+  "musee-zadkine-paris": {
+    "address": "100 bis rue d’Assas, 75006 Paris",
+    "source": "https://www.zadkine.paris.fr/votre-visite/informations-pratiques",
+    "text": {
+      "fr": {
+        "hours": "Mardi–dimanche, 10 h–18 h.",
+        "tickets": "Collections permanentes gratuites et sans réservation.",
+        "practical": "Pour une visite de groupe, réservez auprès du musée.",
+        "stay": "Le secteur du Luxembourg permet de rejoindre le musée à pied.",
+        "route": [
+          "Entrez au 100 bis rue d’Assas.",
+          "Comparez les silhouettes sculptées dans les salles de l’atelier.",
+          "Retrouvez les contrastes de matière dans le jardin."
+        ],
+        "faq": []
+      },
+      "en": {
+        "hours": "Tuesday–Sunday, 10 am–6 pm.",
+        "tickets": "The permanent collection is free and requires no booking.",
+        "practical": "Groups need to book with the museum.",
+        "stay": "Stay near the Luxembourg Gardens for a short walk to the museum.",
+        "route": [
+          "Enter at 100 bis Rue d’Assas.",
+          "Compare the sculpted figures inside the former studio.",
+          "Look for contrasts of material and texture in the garden."
+        ],
+        "faq": []
+      },
+      "zh": {
+        "hours": "周二至周日 10:00–18:00。",
+        "tickets": "常设展免费，散客无需预约。",
+        "practical": "团体参观须向馆方预约。",
+        "stay": "住卢森堡公园一带，可步行到博物馆。",
+        "route": [
+          "从 Rue d’Assas 100 bis 号入馆。",
+          "在旧工作室的展室对比雕像轮廓。",
+          "走到花园，继续观察不同材质与表面纹理。"
+        ],
+        "faq": []
+      }
+    }
+  },
+  "musee-monnaie-paris": {
+    "address": "11 quai de Conti, 75006 Paris",
+    "source": "https://www.monnaiedeparis.fr/le-lieu-culturel/preparer-sa-visite/horaires-acces",
+    "text": {
+      "fr": {
+        "hours": "Mardi–dimanche 11 h–18 h, mercredi jusqu’à 21 h. Dernière entrée 30 minutes avant. Fermé les 1er janvier, 1er mai et 25 décembre.",
+        "tickets": "Billet musée 12 €, réduit 8 €. Gratuit le premier dimanche du mois.",
+        "practical": "Les accès du quai de Conti et de la rue Guénégaud restent ouverts pendant les travaux.",
+        "stay": "Logez autour d’Odéon pour rejoindre à pied le quai de Conti.",
+        "route": [
+          "Entrez au 11 quai de Conti.",
+          "Suivez dans les salles la transformation du métal en monnaie.",
+          "Revenez sur le quai et prenez du recul pour lire la façade."
+        ],
+        "faq": []
+      },
+      "en": {
+        "hours": "Tuesday–Sunday 11 am–6 pm, Wednesday until 9 pm. Last admission 30 minutes before closing. Closed 1 January, 1 May and 25 December.",
+        "tickets": "Museum €12, reduced €8. Free on the first Sunday of the month.",
+        "practical": "The Quai de Conti and Rue Guénégaud entrances remain open during works.",
+        "stay": "Stay near Odéon to reach Quai de Conti on foot.",
+        "route": [
+          "Enter at 11 Quai de Conti.",
+          "Follow the stages that turn metal into coins in the museum galleries.",
+          "Return to the quay for a wider view of the façade."
+        ],
+        "faq": []
+      },
+      "zh": {
+        "hours": "周二至周日 11:00–18:00，周三延长到 21:00，闭馆前 30 分钟停止入场。1 月 1 日、5 月 1 日和 12 月 25 日闭馆。",
+        "tickets": "博物馆全票 12 欧元、优惠票 8 欧元，每月第一个周日免费。",
+        "practical": "施工期间，Quai de Conti 与 Rue Guénégaud 的入口照常开放。",
+        "stay": "住奥德翁一带，可步行到孔蒂河岸。",
+        "route": [
+          "从 Quai de Conti 11 号进去。",
+          "在展厅跟着工艺流程看金属如何变成钱币。",
+          "回到河岸后退几步，看看整座建筑立面。"
+        ],
+        "faq": []
+      }
+    }
+  },
+  "musee-liberation-paris": {
+    "address": "4 avenue du Colonel Henri Rol-Tanguy, 75014 Paris",
+    "source": "https://www.museeliberation-leclerc-moulin.paris.fr/venir-au-musee/informations-pratiques",
+    "text": {
+      "fr": {
+        "hours": "Mardi–dimanche 10 h–18 h, dernier accès 17 h 30.",
+        "tickets": "Collections permanentes en accès gratuit.",
+        "practical": "Pour le poste de commandement souterrain, renseignez-vous à l’accueil dès l’arrivée.",
+        "stay": "Logez près de Denfert-Rochereau pour rejoindre le musée à pied.",
+        "route": [
+          "Repérez le pavillon au 4 avenue du Colonel Henri Rol-Tanguy.",
+          "Suivez la chronologie de l’Occupation à la Libération.",
+          "Prolongez la visite par le poste souterrain sur le créneau indiqué à l’accueil."
+        ],
+        "faq": []
+      },
+      "en": {
+        "hours": "Tuesday–Sunday 10 am–6 pm. Last admission 5:30 pm.",
+        "tickets": "The permanent galleries are free.",
+        "practical": "Ask at reception on arrival about access to the underground command post.",
+        "stay": "Stay near Denfert-Rochereau for a short walk to the museum.",
+        "route": [
+          "Find the pavilion at 4 Avenue du Colonel Henri Rol-Tanguy.",
+          "Follow the displays from the Occupation through to the Liberation.",
+          "Continue to the underground command post at the time given by reception."
+        ],
+        "faq": []
+      },
+      "zh": {
+        "hours": "周二至周日 10:00–18:00，17:30 停止入场。",
+        "tickets": "常设展免费。",
+        "practical": "想看地下指挥所，抵达后先到接待处了解当天场次。",
+        "stay": "住丹费尔罗什罗一带，可以步行来馆。",
+        "route": [
+          "从 Avenue du Colonel Henri Rol-Tanguy 4 号进馆。",
+          "按时间顺序看从德军占领到巴黎解放的展陈。",
+          "按接待处安排的场次参观地下指挥所。"
+        ],
+        "faq": []
+      }
+    }
+  },
+  "musee-postal-paris": {
+    "address": "34 boulevard de Vaugirard, 75015 Paris",
+    "source": "https://www.museedelaposte.fr/fr/tarifs",
+    "text": {
+      "fr": {
+        "hours": "11 h–18 h, fermé le mardi ainsi que les 1er janvier, 1er mai et 25 décembre.",
+        "tickets": "11 € plein tarif, 9 € hors exposition temporaire, 6 € réduit. Gratuit le premier dimanche.",
+        "practical": "À Montparnasse-Bienvenüe, prenez la sortie 2 pour rejoindre le boulevard de Vaugirard.",
+        "stay": "Choisissez Montparnasse si vous arrivez en train.",
+        "route": [
+          "Entrez au 34 boulevard de Vaugirard.",
+          "Suivez l’évolution du transport du courrier et du tri.",
+          "Terminez par les timbres et leurs détails graphiques."
+        ],
+        "faq": []
+      },
+      "en": {
+        "hours": "11 am–6 pm. Closed Tuesday, 1 January, 1 May and 25 December.",
+        "tickets": "€11 full price, €9 without a temporary exhibition, €6 reduced. Free on the first Sunday of the month.",
+        "practical": "At Montparnasse-Bienvenüe, use exit 2 for Boulevard de Vaugirard.",
+        "stay": "Stay in Montparnasse if arriving by train.",
+        "route": [
+          "Enter at 34 Boulevard de Vaugirard.",
+          "Follow the changes in mail transport and sorting.",
+          "Finish in the stamp displays and look closely at their graphic details."
+        ],
+        "faq": []
+      },
+      "zh": {
+        "hours": "11:00–18:00，周二、1 月 1 日、5 月 1 日及 12 月 25 日闭馆。",
+        "tickets": "全票 11 欧元，无临展期间 9 欧元，优惠票 6 欧元。每月第一个周日免费。",
+        "practical": "在 Montparnasse-Bienvenüe 站，从 2 号出口上到 Boulevard de Vaugirard。",
+        "stay": "乘火车到巴黎可住蒙帕纳斯附近。",
+        "route": [
+          "从 Boulevard de Vaugirard 34 号进去。",
+          "先看邮件的运输和分拣如何演变。",
+          "最后看邮票展区，细读边框、图案和面值。"
+        ],
+        "faq": []
+      }
+    }
+  },
 };
 
 export function regionalVisit(slug: string) {

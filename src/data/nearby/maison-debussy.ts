@@ -9,6 +9,11 @@ export const maisonDebussy: NearbyPlace = {
   map: 'Maison natale Claude-Debussy, 38 rue au Pain, 78100 Saint-Germain-en-Laye, France',
   source: 'https://culture.saintgermainenlaye.fr/1553/musee-municipal-ducastel-vera/informations-pratiques.htm',
   more: 'https://culture.saintgermainenlaye.fr/1557/musee-municipal-ducastel-vera/maison-natale-claude-debussy.htm',
+  image: {
+    url: "/nearby/maison-natale-claude-debussy.webp",
+    credit: "PM Éditions, Strasbourg",
+    page: "https://commons.wikimedia.org/wiki/File:Maison_natale_de_Debussy.jpg",
+  },
   text: {
     fr: [
       "Claude Debussy est né ici le 22 août 1862. Ses parents louaient un appartement au premier étage et tenaient boutique au rez-de-chaussée. La maison a rouvert au public en novembre 2024 après restauration.",

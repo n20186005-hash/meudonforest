@@ -9,6 +9,11 @@ export const museeArcheologieNationale: NearbyPlace = {
   map: '48.897872, 2.096123',
   source: 'https://musee-archeologienationale.fr/acces-et-plans',
   more: 'https://musee-archeologienationale.fr/ouverture-des-salles-du-musee',
+  image: {
+    url: "/nearby/musee-archeologie-nationale-saint-germain.webp",
+    credit: "OPPIC",
+    page: "https://www.oppic.fr/article136.html",
+  },
   text: {
     fr: [
       "L’ancienne résidence royale de Saint-Germain-en-Laye abrite le musée créé par Napoléon III en 1862. Les premières salles ont été inaugurées en 1867, pendant la restauration du château.",

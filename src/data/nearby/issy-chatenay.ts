@@ -10,6 +10,11 @@ export const issyChatenayPlaces: NearbyPlace[] = [
     map: 'Jardin botanique d’Issy-les-Moulineaux, 115 boulevard Rodin, 92130 Issy-les-Moulineaux, France',
     source: 'https://www.issy.com/espaces-verts',
     more: 'https://label-ecojardin.fr/site/jardin-botanique',
+    image: {
+      url: "/nearby/jardin-botanique-issy.webp",
+      credit: "Kirdec · Geocaching",
+      page: "https://www.geocaching.com/geocache/GC71MVW",
+    },
     text: {
       fr: [
         "Ce jardin des coteaux d’Issy est ouvert au public depuis 1990. La Ville y a créé son premier site de jardins partagés en 2011. Le jardin botanique a reçu le label EcoJardin en 2023.",
@@ -76,6 +81,11 @@ export const issyChatenayPlaces: NearbyPlace[] = [
     map: 'Parc départemental de la Roseraie, 1 rue du Docteur Le Savoureux, 92290 Châtenay-Malabry, France',
     source: 'https://www.hauts-de-seine.fr/le-parc-de-la-roseraie',
     more: 'https://www.chatenay-malabry.fr/un-nouveau-parc-entre-histoire-et-nature/',
+    image: {
+      url: "/nearby/parc-de-la-roseraie-chatenay.webp",
+      credit: "Binche",
+      page: "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Roseraie_-_Chatenay-Malabry_-_Haut-de-Seine_%E2%80%93_France_%E2%80%93_M%C3%A9rim%C3%A9e_PA00088086_(2).jpg",
+    },
     text: {
       fr: [
         "Le parc rassemble d’anciennes propriétés liées à la famille Arouet et à la comtesse de Boigne. Louis-Sulpice Varé y a aménagé un paysage à l’anglaise au XIXe siècle. Le parc départemental a été inauguré en septembre 2025.",

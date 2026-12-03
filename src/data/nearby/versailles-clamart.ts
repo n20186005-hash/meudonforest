@@ -10,6 +10,11 @@ export const versaillesClamartPlaces: NearbyPlace[] = [
     map: 'Potager du Roi, 10 rue du Maréchal Joffre, 78000 Versailles, France',
     source: 'https://www.ecole-paysage.fr/fr/potager-du-roi',
     more: 'https://www.ecole-paysage.fr/fr/preparer-ma-visite',
+    image: {
+      url: "/nearby/potager-du-roi.webp",
+      credit: "Paris Histoire",
+      page: "https://commons.wikimedia.org/wiki/File:Potager_du_Roi.jpg",
+    },
     text: {
       fr: [
         "Jean-Baptiste de La Quintinie a créé ce potager pour Louis XIV entre 1678 et 1683. Destiné à fournir la table royale, le jardin accueille aujourd’hui l’École nationale supérieure de paysage.",
@@ -76,6 +81,11 @@ export const versaillesClamartPlaces: NearbyPlace[] = [
     map: 'Cimetière du Parc, 108 rue de la Porte de Trivaux, 92140 Clamart, France',
     source: 'https://www.cimetiere-du-parc.com/',
     more: 'https://www.cimetiere-du-parc.com/informations',
+    image: {
+      url: "/nearby/cimetiere-du-parc.webp",
+      credit: "Ville de Clamart",
+      page: "https://patrimoine.clamart.fr/monuments/29",
+    },
     text: {
       fr: [
         "Robert Auzelle a conçu ce cimetière intercommunal pour Clamart et des communes voisines. Son plan associe l’architecture funéraire à un paysage de pelouses et d’arbres.",

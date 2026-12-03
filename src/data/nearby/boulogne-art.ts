@@ -10,6 +10,11 @@ export const boulogneArtPlaces: NearbyPlace[] = [
     map: 'Le Large centre d’art contemporain, 3 parvis Amont, Île Seguin, 92100 Boulogne-Billancourt, France',
     source: 'https://www.large-emerige.fr/fr/informations-pratiques',
     more: 'https://www.large-emerige.fr/fr/expositions/moteur-imaginaire',
+    image: {
+      url: "/nearby/le-large-ile-seguin.webp",
+      credit: "HenriDavel",
+      page: "https://commons.wikimedia.org/wiki/File:Vue_alentours_Le_Large.jpg",
+    },
     text: {
       fr: [
         "Porté par le Groupe Emerige, Le Large est un centre d’art contemporain situé à la Pointe des Arts de l’île Seguin. Le lieu se découvre au fil des expositions et des œuvres produites pour sa programmation.",
@@ -76,6 +81,11 @@ export const boulogneArtPlaces: NearbyPlace[] = [
     map: 'Musée des Années 30, Espace Landowski, 28 avenue André Morizet, 92100 Boulogne-Billancourt, France',
     source: 'https://musees.boulognebillancourt.com/fr/horaires-tarifs-acces',
     more: 'https://musees.boulognebillancourt.com/fr/les-musees',
+    image: {
+      url: "/nearby/musee-des-annees-30.webp",
+      credit: "Jean-Pierre Dalbéra",
+      page: "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_ann%C3%A9es_30_boulogne_1.jpg",
+    },
     text: {
       fr: [
         "À l’Espace Landowski, le musée municipal des Années 30 raconte la création de l’entre-deux-guerres. Ses collections rapprochent les arts décoratifs des peintures, sculptures, dessins et projets d’architecture.",

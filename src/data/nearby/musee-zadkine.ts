@@ -9,6 +9,11 @@ export const museeZadkine: NearbyPlace = {
   map: 'Musée Zadkine, 100 bis rue d’Assas, 75006 Paris, France',
   source: 'https://www.paris.fr/lieux/musee-zadkine-2892',
   more: 'https://www.parismusees.paris.fr/fr/actualite/portrait-d-un-lieu-le-musee-zadkine-une-parenthese-d-art',
+  image: {
+    url: "/nearby/musee-zadkine-paris.webp",
+    credit: "Celette",
+    page: "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Zadkine%2C_100_bis_rue_d'Assas%2C_Paris_6e.jpg",
+  },
   text: {
     fr: [
       "Le sculpteur Ossip Zadkine et la peintre Valentine Prax s’installent rue d’Assas en 1928. Le musée ouvre en 1982 dans leur ancienne maison-atelier, grâce au legs de Valentine Prax à la Ville de Paris.",

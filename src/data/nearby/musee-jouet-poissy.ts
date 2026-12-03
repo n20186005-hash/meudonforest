@@ -9,6 +9,11 @@ export const museeJouetPoissy: NearbyPlace = {
   map: "Musée du Jouet de Poissy, 1 Enclos de l'Abbaye, 78300 Poissy, France",
   source: 'https://musees.ville-poissy.fr/fr/individuels',
   more: 'https://musees.ville-poissy.fr/fr/presentation-des-collections',
+  image: {
+    url: "/nearby/musee-du-jouet-poissy.webp",
+    credit: "Esquisses Adélaïde",
+    page: "https://esquisses-adelaide.fr/le-musee-du-jouet-poissy/",
+  },
   text: {
     fr: [
       "Le Musée du Jouet s’installe en 1976 dans la porterie de l’ancien prieuré royal Saint-Louis. Après des travaux de réhabilitation et d’extension, son parcours d’exposition a été renouvelé en 2019.",

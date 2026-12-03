@@ -9,6 +9,11 @@ export const museePostal: NearbyPlace = {
   map: 'Musée Postal, 34 boulevard de Vaugirard, 75015 Paris, France',
   source: 'https://www.museepostal.fr/fr/visiter-le-musee',
   more: 'https://www.museepostal.fr/fr/exposition-permanente',
+  image: {
+    url: '/nearby/musee-postal-paris.webp',
+    credit: 'Thierry Debonnaire · Manifesto',
+    page: 'https://manifesto.fr/en/projects/musee-de-la-poste',
+  },
   text: {
     fr: [
       "Créé en 1946 sous le nom de Musée de La Poste, le musée s’installe à Montparnasse en 1973. Il rouvre en 2019 après rénovation et conserve les archives de fabrication des timbres-poste français.",

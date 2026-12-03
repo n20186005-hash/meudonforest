@@ -9,6 +9,11 @@ export const museeMonnaieParis: NearbyPlace = {
   map: 'Monnaie de Paris, 11 quai de Conti, 75006 Paris, France',
   source: 'https://www.monnaiedeparis.fr/fr/le-lieu-culturel/preparer-sa-visite/horaires-acces',
   more: 'https://www.monnaiedeparis.fr/fr/le-lieu-culturel/le-musee',
+  image: {
+    url: "/nearby/musee-monnaie-paris.webp",
+    credit: "Parisology",
+    page: "https://www.parisology.net/la-monnaie-de-paris-mint-museum",
+  },
   text: {
     fr: [
       "L’architecte Jacques-Denis Antoine conçoit l’Hôtel de la Monnaie comme un palais et une manufacture. La frappe des monnaies s’installe quai de Conti en 1775. Le site parisien accueille aujourd’hui un musée et des ateliers d’art encore en activité.",

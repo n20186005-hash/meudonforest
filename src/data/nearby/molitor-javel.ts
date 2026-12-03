@@ -10,6 +10,11 @@ export const molitorJavelPlaces: NearbyPlace[] = [
     map: 'Appartement-atelier de Le Corbusier, 24 rue Nungesser-et-Coli, 75016 Paris, France',
     source: 'https://www.fondationlecorbusier.fr/visite/appartement-le-corbusier-paris/',
     more: 'https://www.fondationlecorbusier.fr/actualite/visite-virtuelle-de-lappartement-atelier/',
+    image: {
+      url: "/nearby/appartement-atelier-le-corbusier.webp",
+      credit: "Frédéric Betsch · Fondation Le Corbusier",
+      page: "https://www.fondationlecorbusier.fr/en/work-architecture/achievements-molitor-building-paris-france-1931-1934/",
+    },
     text: {
       fr: [
         "Le Corbusier et Pierre Jeanneret ont conçu l’immeuble Molitor entre 1931 et 1934. Sur les deux derniers niveaux, le duplex réunissait le logement de Le Corbusier et son atelier de peinture.",
@@ -76,6 +81,11 @@ export const molitorJavelPlaces: NearbyPlace[] = [
     map: 'Parc André Citroën, 2 rue Cauchy, 75015 Paris, France',
     source: 'https://www.paris.fr/lieux/parc-andre-citroen-1791',
     more: 'https://mairie15.paris.fr/pages/parcs-squares-et-jardins-du-15e-13161',
+    image: {
+      url: "/nearby/parc-andre-citroen.webp",
+      credit: "GIRAUD Patrick",
+      page: "https://commons.wikimedia.org/wiki/File:Paris_Parc_Andre_Citroen.jpg",
+    },
     text: {
       fr: [
         "Ouvert en 1992 dans le quartier de Javel, ce parc a remplacé l’ancienne usine parisienne de Citroën. Sa grande pelouse donne vers la Seine, en rappelant la relation du site industriel avec le quai.",

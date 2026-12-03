@@ -10,6 +10,11 @@ export const vanvesVersaillesPlaces: NearbyPlace[] = [
     map: 'Parc Frédéric Pic, 2 rue Falret, 92170 Vanves, France',
     source: 'https://journeesdupatrimoine.culture.gouv.fr/w/391796/evenement/20198118/visite-commentee-des-glacieres-du-parc-municipal-frederic-pic',
     more: 'https://pop.culture.gouv.fr/notice/merimee/IA00060620',
+    image: {
+      url: "/nearby/parc-frederic-pic.webp",
+      credit: "Guilhem Vellut",
+      page: "https://commons.wikimedia.org/wiki/File:Parc_Fr%C3%A9d%C3%A9ric_Pic_%40_Vanves_(35076168896).jpg",
+    },
     text: {
       fr: [
         "Le parc occupe l’ancien domaine de la duchesse de Mortemart, devenu maison de santé au XIXe siècle. Vanves en a fait un parc public ouvert dès 1933, aménagé par l’architecte Payret-Dortail.",
@@ -76,6 +81,11 @@ export const vanvesVersaillesPlaces: NearbyPlace[] = [
     map: 'Musée Lambinet, 54 boulevard de la Reine, 78000 Versailles, France',
     source: 'https://www.versailles.fr/51/culture/musee-lambinet.htm',
     more: 'https://www.versailles.fr/204/culture/musee-lambinet/informations-pratiques-et-contacts.htm',
+    image: {
+      url: "/nearby/musee-lambinet.webp",
+      credit: "Wikimedia Commons",
+      page: "https://commons.wikimedia.org/wiki/File:Versailles_Mus%C3%A9e_Lambinet.jpg",
+    },
     text: {
       fr: [
         "Construit au XVIIIe siècle pour Joseph-Barnabé Porchon, cet hôtel particulier est devenu un musée municipal après le legs de Nathalie Lambinet. Le musée a ouvert en 1932.",

@@ -9,6 +9,11 @@ export const maisonLeonBlum: NearbyPlace = {
   map: 'Maison Léon Blum, 4 rue Léon Blum, 78350 Jouy-en-Josas, France',
   source: 'https://www.maisonleonblum.fr/infospratiques',
   more: 'https://www.maisonleonblum.fr/lamaison',
+  image: {
+    url: "/nearby/maison-leon-blum-jouy-en-josas.webp",
+    credit: "Wikimedia Commons",
+    page: "https://commons.wikimedia.org/wiki/File:Maison_L%C3%A9on_Blum_-_Jouy_en_Josas.jpg",
+  },
   text: {
     fr: [
       "Le Clos des Metz, une ancienne ferme de Jouy-en-Josas, est la dernière demeure de Léon Blum. Il y vit avec Jeanne après la Seconde Guerre mondiale. La maison devient un musée en 1986.",

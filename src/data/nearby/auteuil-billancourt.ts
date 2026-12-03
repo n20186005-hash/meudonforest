@@ -9,6 +9,11 @@ export const auteuilBillancourtPlaces: NearbyPlace[] = [
     manager: 'Ville de Paris · Jardin botanique de Paris',
     map: 'Jardin des Serres d’Auteuil, 3 avenue de la Porte-d’Auteuil, 75016 Paris, France',
     source: 'https://www.paris.fr/lieux/jardin-des-serres-d-auteuil-1780',
+    image: {
+      url: "/nearby/jardin-serres-auteuil.webp",
+      credit: "GFreihalter",
+      page: "https://commons.wikimedia.org/wiki/File:Paris_16e_Jardin_des_Serres_d%E2%80%99Auteuil_232.jpg",
+    },
     text: {
       fr: [
         "Louis XV fit aménager un jardin horticole sur ce site en 1761. Les grandes serres métalliques et le jardin actuel doivent leur composition à Jean-Camille Formigé, qui a dirigé le chantier de 1895 à 1898.",
@@ -75,6 +80,11 @@ export const auteuilBillancourtPlaces: NearbyPlace[] = [
     map: 'Parc de Billancourt, 67 avenue Pierre Lefaucheux, 92100 Boulogne-Billancourt, France',
     source: 'https://www.seineouest.fr/parc-de-billancourt-labellise-ecojardin',
     more: 'https://ileseguin-rivesdeseine.fr/fr/projet/parc-de-billancourt',
+    image: {
+      url: "/nearby/parc-de-billancourt.webp",
+      credit: "Thomon",
+      page: "https://commons.wikimedia.org/wiki/File:Parc_de_Billancourt_1.jpg",
+    },
     text: {
       fr: [
         "Les premiers espaces du parc ont ouvert en 2011 dans le quartier du Trapèze. Le parc conçu par l’agence TER a accompagné la transformation du quartier et l’aménagement d’un réseau de collecte des eaux de pluie.",

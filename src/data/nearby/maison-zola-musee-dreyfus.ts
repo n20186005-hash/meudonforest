@@ -9,6 +9,11 @@ export const maisonZolaMuseeDreyfus: NearbyPlace = {
   map: 'Maison Zola – Musée Dreyfus, 26 rue Pasteur, 78670 Médan, France',
   source: 'https://www.maisonzola-museedreyfus.com/infos-pratiques/',
   more: 'https://www.maisonzola-museedreyfus.com/visiter/',
+  image: {
+    url: "/nearby/maison-zola-musee-dreyfus-medan.webp",
+    credit: "Nicolas Schimp · Destination Yvelines",
+    page: "https://www.destination-yvelines.fr/en/discoveries-and-cultural-sites/maison-zola-dreyfus-museum/",
+  },
   text: {
     fr: [
       "Émile Zola achète sa maison de Médan en 1878. Restaurée, elle rouvre au public en 2021, lorsque le bâtiment voisin, ancien lazaret, est aménagé en musée consacré à l’affaire Dreyfus.",

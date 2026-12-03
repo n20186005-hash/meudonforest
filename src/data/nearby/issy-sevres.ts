@@ -10,6 +10,11 @@ export const issySevresPlaces: NearbyPlace[] = [
     map: 'Parc Henri Barbusse, rue Henri Tariel, 92130 Issy-les-Moulineaux, France',
     source: 'https://www.issy.com/espaces-verts',
     more: 'https://www.issy.com/actualites/rendez-vous-aux-jardins-le-parc-henri-barbusse-au-coeur-de-l-histoire',
+    image: {
+      url: "/nearby/parc-henri-barbusse-issy.webp",
+      credit: "Guilhem Vellut",
+      page: "https://commons.wikimedia.org/wiki/File:Parc_Henri_Barbusse_%40_Issy-les-Moulineaux_(34305506623).jpg",
+    },
     text: {
       fr: [
         "Le parc occupe une partie de l’ancien jardin du château d’Issy, détruit en 1871. La Ville a racheté une partie du terrain et ouvert le jardin public en 1936, sous le nom de l’écrivain Henri Barbusse.",
@@ -76,6 +81,11 @@ export const issySevresPlaces: NearbyPlace[] = [
     map: 'Le JAD Jardin des métiers d’Art et du Design, 6 Grande Rue, 92310 Sèvres, France',
     source: 'https://www.le-jad.fr/informations-pratiques/',
     more: 'https://www.le-jad.fr/le-jad/un-monument-historique/',
+    image: {
+      url: "/nearby/le-jad-sevres.webp",
+      credit: "Département des Hauts-de-Seine",
+      page: "https://www.hauts-de-seine.fr/umay",
+    },
     text: {
       fr: [
         "Le JAD a ouvert en 2022 dans les bâtiments classés de l’ancienne École nationale supérieure de céramique. Le Département des Hauts-de-Seine porte ce projet qui réunit artisans d’art et designers.",

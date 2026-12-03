@@ -9,6 +9,11 @@ export const anciennePoste: NearbyPlace = {
   map: 'Ancienne Poste de Versailles, 3 avenue de Paris, 78000 Versailles, France',
   source: 'https://www.ancienne-poste.fr/1730/infos.htm',
   more: 'https://www.ancienne-poste.fr/1817/ancienne-poste.htm',
+  image: {
+    url: "/nearby/ancienne-poste-versailles.webp",
+    credit: "Pierrick Daul · Ville de Versailles",
+    page: "https://www.ancienne-poste.fr/",
+  },
   text: {
     fr: [
       "L’ancienne Poste centrale occupait cet immeuble de l’avenue de Paris. La Ville l’a acquis en 2019 et l’a fait réhabiliter. Le lieu culturel a été inauguré le 23 juillet 2024.",

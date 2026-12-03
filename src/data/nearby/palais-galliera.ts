@@ -9,6 +9,11 @@ export const palaisGalliera: NearbyPlace = {
   map: 'Palais Galliera, 10 avenue Pierre Ier de Serbie, 75116 Paris, France',
   source: 'https://www.palaisgalliera.paris.fr/preparer-votre-visite/informations-pratiques',
   more: 'https://www.palaisgalliera.paris.fr/le-palais-galliera/le-musee/lhistoire-du-palais-galliera',
+  image: {
+    url: "/nearby/palais-galliera-paris.webp",
+    credit: "Wikimedia Commons",
+    page: "https://commons.wikimedia.org/wiki/File:Paris_16e_Palais_Galliera_161.jpg",
+  },
   text: {
     fr: [
       "La duchesse de Galliera commande à Paul-René-Léon Ginain un musée pour sa collection d’art. Le palais est inauguré en 1895 et la Ville de Paris le consacre à la mode en 1977.",

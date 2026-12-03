@@ -9,6 +9,11 @@ export const museeMauriceDenis: NearbyPlace = {
   map: 'Musée départemental Maurice Denis, 2 bis rue Maurice Denis, 78100 Saint-Germain-en-Laye, France',
   source: 'https://www.musee-mauricedenis.fr/infos-pratiques/article/acces',
   more: 'https://www.musee-mauricedenis.fr/le-musee/',
+  image: {
+    url: "/nearby/musee-departemental-maurice-denis.webp",
+    credit: "Raimond Spekking",
+    page: "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_Mus%C3%A9e_d%C3%A9partemental_Maurice_Denis_Le_Prieur%C3%A9%2C_Saint-Germain-en-Laye-1026.jpg",
+  },
   text: {
     fr: [
       "Cet ancien hôpital royal de la fin du XVIIe siècle devient la maison de Maurice Denis en 1914. Le peintre le nomme Le Prieuré. Le musée départemental y accueille le public depuis 1980.",

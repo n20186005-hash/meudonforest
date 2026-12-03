@@ -23,6 +23,11 @@ export const regionalPlaces: NearbyPlace[] = [
   {
     slug: 'maison-des-jardies', name: 'Maison des Jardies', town: 'Sèvres', category: 'culture', manager: cmn,
     source: 'https://maison-jardies.monuments-nationaux.fr/', more: 'https://www.monuments-nationaux.fr/en/conservation-and-research/built-heritage/monument-families/the-homes-of-famous-figures/history-of-the-maison-des-jardies',
+    image: {
+      url: "/nearby/maison-des-jardies.webp",
+      credit: "France Voyage",
+      page: "https://www.france-voyage.com/frankrijk-toerisme/landhuis-maison-jardies-2905.htm",
+    },
     text: {
       fr: ["Le Centre des monuments nationaux rattache cette maison à Honoré de Balzac puis à Léon Gambetta, qui y mourut en 1882.", "Cette petite demeure raconte deux biographies à une adresse. L’échelle domestique distingue la visite des galeries de la Cité de la céramique.", "Ciblez la Maison des Jardies, côté Sèvres, près de la gare de Sèvres–Ville-d’Avray. Vérifiez le côté de sortie de la gare avant de marcher.", "Choisissez un créneau confirmé par le Centre des monuments nationaux. Gardez du temps pour lire la présentation historique avant de poursuivre votre promenade.", "Pour l’extérieur, composez avec le jardin et la maison. Demandez les consignes avant de photographier à l’intérieur.", "La visite dépend-elle du musée national de céramique ?", "La Maison des Jardies est un site du Centre des monuments nationaux avec ses propres informations de visite."],
       en: ["The Centre des monuments nationaux connects this house with Honoré de Balzac and later Léon Gambetta, who died here in 1882.", "The small home tells two biographies at one address. Its domestic scale makes for a different visit from the ceramics galleries.", "Pin Maison des Jardies on the Sèvres side near Sèvres–Ville-d’Avray station. Check which exit suits your walk.", "Choose a time confirmed by the monument operator. Leave time to read about the house before continuing your walk.", "For outside photographs, compose with both house and garden. Check rules before taking pictures indoors.", "Is it part of the National Ceramics Museum?", "Maison des Jardies belongs to the Centre des monuments nationaux and has its own visitor arrangements."],
@@ -61,6 +66,11 @@ export const regionalPlaces: NearbyPlace[] = [
   {
     slug: 'fondation-arp', name: 'Fondation Arp', town: 'Clamart', category: 'culture', manager: 'Fondation Arp',
     source: 'https://www.fondationarp.org/visite.html', more: 'https://www.fondationarp.org/accueil.html',
+    image: {
+      url: "/nearby/fondation-arp.webp",
+      credit: "Wikimedia Commons",
+      page: "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_du_b%C3%A2timent_de_la_fondation_Arp_%C3%A0_Clamart.jpg",
+    },
     text: {
       fr: ["La fondation conserve le lieu de travail et de vie de Jean Arp et de Sophie Taeuber-Arp. La maison-atelier donne un cadre concret aux deux démarches artistiques.", "L’échelle intime du site permet de comparer l’espace de travail aux œuvres. Noter une forme ou une matière à retrouver dans la suite de la visite donne un fil conducteur.", "Depuis Meudon Val-Fleury (RER C), suivez la montée indiquée par la fondation vers la rue Charles-Infroit puis le lieu de visite à Clamart.", "Vérifiez la réservation avant de monter. Gardez le temps de relire les indications du parcours si la visite se termine dans un espace différent de l’entrée.", "Pour les photographies, demandez quelles salles et œuvres sont autorisées. Depuis la rue, incluez le contexte résidentiel sans photographier les propriétés voisines.", "Peut-on venir sans vérifier le programme ?", "La fondation publie ses modalités de visite. Sélectionnez un créneau confirmé avant de vous déplacer."],
       en: ["The foundation preserves the home and workplace of Jean Arp and Sophie Taeuber-Arp. The house and studios give both artistic practices a tangible setting.", "The intimate site lets you compare working spaces with finished works. Pick a shape or material to look for from one part of the visit to the next.", "From Meudon Val-Fleury (RER C), follow the foundation’s uphill directions towards Rue Charles-Infroit and the venue in Clamart.", "Check booking before climbing up. Leave time to read the route instructions if the visit ends away from the entrance.", "Ask which rooms and works can be photographed. From the street, show the setting while respecting neighbours’ privacy.", "Can I turn up without checking the schedule?", "The foundation publishes its visit arrangements. Select a confirmed time before making the trip."],
@@ -70,6 +80,11 @@ export const regionalPlaces: NearbyPlace[] = [
   {
     slug: 'foret-de-fausses-reposes', name: 'Forêt domaniale de Fausses-Reposes', town: 'Ville-d’Avray', category: 'forest', manager: onf,
     source: 'https://www.onf.fr/vivre-la-foret/foret-domaniale-pres-de-chez-moi/%2B/18d4%3A%3Aforet-domaniale-de-fausses-reposes.html',
+    image: {
+      url: "/nearby/foret-de-fausses-reposes.webp",
+      credit: "ONF",
+      page: "https://www.onf.fr/vivre-la-foret/foret-domaniale-pres-de-chez-moi/%2B/18d4%3A%3Aforet-domaniale-de-fausses-reposes.html",
+    },
     text: {
       fr: ["Fausses-Reposes est un massif domanial distinct, dont le nom et la gestion sont documentés par l’ONF. Le tracé des chemins garde la mémoire des usages anciens du bois.", "Les bois autour de Ville-d’Avray offrent un autre versant de promenade à l’ouest de Meudon. Le relief et les carrefours demandent de choisir un secteur précis.", "Pour le secteur de Ville-d’Avray, vérifiez l’entrée depuis Sèvres–Ville-d’Avray. Préparez le chemin à pied jusqu’à la lisière avant de choisir la boucle.", "Consultez les avis ONF de travaux et les jours d’intervention. Gardez une boucle de repli et ne changez pas de chemin au hasard.", "Utilisez un carrefour ou une allée comme ligne directrice en photo. Le fond des sous-bois révèle le relief quand la lumière traverse les troncs.", "Un plan de la forêt de Meudon suffit-il ?", "Téléchargez le plan du massif de Fausses-Reposes et marquez votre sortie propre avant de marcher."],
       en: ["Fausses-Reposes is a separate state forest documented by the ONF. Its network of paths preserves traces of earlier uses of the woodland.", "The woods around Ville-d’Avray offer a different outing west of Meudon. Choose a specific sector because the hills and junctions change the walk.", "For the Ville-d’Avray sector, check an entrance from Sèvres–Ville-d’Avray station. Plan the walk to the forest edge before choosing a loop.", "Read the ONF notices for forestry work and closures. Save an alternative loop rather than improvising at a closed path.", "Use a junction or avenue as a leading line. Look for sunlight across the trunks to show the shape of the ground.", "Will my Meudon Forest map cover the visit?", "Save the Fausses-Reposes map and mark your own exit before stepping into the woods."],
@@ -107,6 +122,11 @@ export const regionalPlaces: NearbyPlace[] = [
   {
     slug: 'arboretum-vallee-aux-loups', name: 'Arboretum de la Vallée-aux-Loups', town: 'Châtenay-Malabry', map: 'Arboretum de la Vallée-aux-Loups, 102 rue de Chateaubriand, Châtenay-Malabry', category: 'parks', manager: department,
     source: 'https://www.hauts-de-seine.fr/sortir-et-decouvrir/patrimoine-vert/les-espaces-verts-pres-de-chez-vous/les-parcs-departementaux/le-parc-du-domaine-de-la-vallee-aux-loups', more: valley,
+    image: {
+      url: "/nearby/arboretum-vallee-aux-loups.webp",
+      credit: "Wikimedia Commons",
+      page: "https://commons.wikimedia.org/wiki/File:Glaci%C3%A8re_%40_Arboretum_de_la_Vall%C3%A9e-aux-Loups.jpg",
+    },
     text: {
       fr: ["L’Arboretum est une collection végétale du domaine départemental. Les plantations relèvent d’une histoire horticole différente de celle de la forêt domaniale.", "Approchez la promenade comme une lecture des silhouettes, écorces et feuillages. Repérez le cèdre bleu pleureur et le contraste entre sa ramure retombante et les autres silhouettes du jardin à l’anglaise.", "Visez l’Arboretum à Châtenay-Malabry, plutôt que le repère général de la Vallée-aux-Loups. Choisissez l’entrée à partir de votre arrêt.", "Consultez le plan et les fermetures du jardin. Préparez une courte sélection d’arbres à voir au lieu d’essayer de parcourir tous les secteurs.", "Prenez du recul pour les silhouettes de grands arbres; près des détails, restez sur les surfaces autorisées.", "Faut-il d’abord entrer dans la maison de Chateaubriand ?", "L’Arboretum se prépare comme une visite indépendante. Vérifiez son entrée et ses horaires propres."],
       en: ["The Arboretum is a living plant collection on the departmental estate. Its horticultural past is different from that of a state forest.", "Use the walk to compare silhouettes, bark and foliage. Look for the weeping blue cedar and compare its spreading shape with the other specimen trees in the English-style garden.", "Pin the Arboretum in Châtenay-Malabry instead of the generic Vallée-aux-Loups marker. Select an entrance to suit your transport stop.", "Check the park map and any garden closures. Pick a few trees to look for before trying to cover every area.", "Step back for the outlines of large trees. Stay on permitted surfaces when looking for close details.", "Do I enter through Chateaubriand’s house first?", "Plan a separate Arboretum visit. Check its own entrance and hours."],
@@ -116,6 +136,11 @@ export const regionalPlaces: NearbyPlace[] = [
   {
     slug: 'ile-de-monsieur', name: 'Parc nautique de l’Île de Monsieur', town: 'Sèvres', category: 'parks', manager: department,
     source: 'https://ile-de-monsieur.hauts-de-seine.fr/', more: 'https://ile-de-monsieur.hauts-de-seine.fr/une-base-nautique/informations-pratiques',
+    image: {
+      url: "/nearby/ile-de-monsieur.webp",
+      credit: "Département des Hauts-de-Seine",
+      page: "https://ile-de-monsieur.hauts-de-seine.fr/une-base-nautique/informations-pratiques",
+    },
     text: {
       fr: ["Le secteur a été aménagé en parc nautique départemental, au bord de la Seine. Ici, l’accès au fleuve structure le site.", "Le paysage est ouvert sur le fleuve et les installations nautiques. L’endroit offre une halte de berge après une visite au musée de Sèvres.", "Repérez le parc côté Sèvres puis suivez l’approche publiée par la base depuis le T2 ou Pont de Sèvres. Utilisez les traversées piétonnes indiquées.", "Séparez la promenade de la pratique nautique. Pour une activité sur l’eau, contactez l’organisme qui la propose.", "Depuis une zone publique, utilisez la ligne de rive pour organiser le cadre. Laissez libres les zones d’embarquement.", "Se promener dans le parc permet-il de louer du matériel ?", "Chaque activité nautique a ses propres conditions. Renseignez-vous auprès du prestataire concerné."],
       en: ["The riverside site was developed as a departmental water-sports park. Access to the Seine shapes its layout.", "The open setting looks onto the river and sailing facilities. It can be a bankside stop after the museum in Sèvres.", "Pin the Sèvres-side park, then use the centre’s directions from T2 or Pont de Sèvres. Follow signed pedestrian crossings.", "Treat walking and water activities as separate plans. Contact the provider before booking a session on the water.", "Use the shoreline to organise the frame from a public area. Keep equipment and launch areas clear.", "Can I hire equipment as part of a park walk?", "Each water activity has separate arrangements. Check directly with the provider concerned."],
@@ -125,6 +150,11 @@ export const regionalPlaces: NearbyPlace[] = [
   {
     slug: 'tour-aux-figures', name: 'Tour aux figures', town: 'Issy-les-Moulineaux', category: 'culture', manager: department,
     source: 'https://tourauxfigures.hauts-de-seine.fr/', more: 'https://tourauxfigures.hauts-de-seine.fr/infos-pratiques',
+    image: {
+      url: "/nearby/tour-aux-figures.webp",
+      credit: "Wikimedia Commons",
+      page: "https://commons.wikimedia.org/wiki/File:Tour_aux_Figures_%40_Parc_de_l'Ile_Saint-Germain_%40_Paris_(30184619573).jpg",
+    },
     text: {
       fr: ["La Tour aux figures est une œuvre monumentale de Jean Dubuffet. Sa forme sculptée et son parcours intérieur font partie du même projet artistique.", "Les motifs de la tour se détachent dans le parc de l’île Saint-Germain. Plusieurs points de vue extérieurs aident à comprendre comment les figures changent autour du volume.", "Visez la Tour aux figures dans le parc de l’île Saint-Germain. Depuis le T2 à Les Moulineaux, vérifiez l’accès piéton et le pont donnant sur le parc.", "Pour l’intérieur, réservez selon les modalités officielles et lisez les contraintes du parcours. La promenade extérieure peut constituer une sortie à elle seule.", "Photographiez le volume à différentes distances depuis le parc. En intérieur, vérifiez les consignes de visite.", "Puis-je entrer avec une simple promenade dans le parc ?", "L’accès intérieur est organisé séparément. Consultez les créneaux et les conditions de visite de la Tour."],
       en: ["Tour aux figures is a monumental artwork by Jean Dubuffet. The sculpted form and interior route are part of the same design.", "The tower’s patterns stand out in the park of Île Saint-Germain. Try different exterior viewpoints to see how the figures change around the structure.", "Pin Tour aux figures in Parc de l’Île Saint-Germain. From Les Moulineaux on tram T2, check the foot route and the bridge to the park.", "Book the interior through the official page and read the constraints of the route. Seeing the outside can make an outing in itself.", "Photograph the tower at several distances from the park. Check the rules before taking pictures inside.", "Can I walk in during a park stroll?", "Inside access is arranged separately. Check the tower’s available visit times and conditions."],
@@ -134,6 +164,11 @@ export const regionalPlaces: NearbyPlace[] = [
   {
     slug: 'la-seine-musicale', name: 'La Seine Musicale', town: 'Boulogne-Billancourt', category: 'culture', manager: 'La Seine Musicale',
     source: 'https://www.laseinemusicale.com/',
+    image: {
+      url: "/nearby/la-seine-musicale.webp",
+      credit: "Architonic",
+      page: "https://www.architonic.com/de/pr/la-seine-musicale/5106105/",
+    },
     text: {
       fr: ["La Seine Musicale occupe l’île Seguin, liée à l’histoire industrielle automobile. La salle de spectacle représente un nouvel usage culturel de l’île.", "L’auditorium vitré et les berges donnent des vues différentes depuis l’île et la rive. Prenez un peu de recul pour comprendre l’implantation du bâtiment dans le fleuve.", "Ciblez l’accès de La Seine Musicale sur l’île Seguin. Vérifiez les liaisons piétonnes depuis votre arrêt avant le spectacle.", "Consultez l’agenda pour une représentation. Pour l’architecture seule, préparez une promenade extérieure en respectant les accès publics.", "Depuis la berge, cadrez le bâtiment et la Seine. Pendant un spectacle, appliquez les règles photo de la production.", "Faut-il un billet pour voir l’extérieur ?", "Planifiez une vue depuis une voie publique. Pour une salle ou un événement, consultez la billetterie et les accès du jour."],
       en: ["La Seine Musicale stands on Île Seguin, which has a history of automobile manufacturing. The concert venue represents a new cultural use for the island.", "The glazed auditorium and the river edges offer different views from the island and the bank. Step back to see how the building fits into the Seine.", "Pin the venue entrance on Île Seguin. Before a performance, check the pedestrian link from your stop.", "Use the calendar to select a show. For architecture alone, plan an outdoor walk built around public access.", "Frame the building with the Seine from the bank. At a show, follow the production’s photography rules.", "Do I need a ticket to see the exterior?", "Use a public viewpoint for the exterior. For a hall or event, check ticketing and access on the day."],

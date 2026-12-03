@@ -9,6 +9,11 @@ export const rothschildPark: NearbyPlace = {
   map: 'Parc Edmond de Rothschild, 3 rue des Victoires, 92100 Boulogne-Billancourt, France',
   source: 'https://destination.hauts-de-seine.fr/parc-edmond-de-rothschild-boulogne-billancourt.html',
   more: 'https://www.seineouest.fr/boulogne-billancourt-parc-rothschild-debardage-a-cheval-octobre-2022',
+  image: {
+    url: '/nearby/parc-edmond-de-rothschild.webp',
+    credit: 'Alain de Baudus · Ville de Boulogne-Billancourt',
+    page: 'https://www.hauts-de-seine.fr/fileadmin/user_upload/Mon_departement/01_Missions_et_actions/01.2_Patrimoine_vert/PDIPR/Boulogne-BillancourtPDIPR2019.pdf#page=1',
+  },
   text: {
     fr: [
       "Ce jardin paysager appartenait à Edmond de Rothschild. Le guide départemental situe sa création vers 1860, d’après un projet de Joseph Paxton remanié par Paul Loyre. La quasi-totalité du parc est devenue propriété communale.",

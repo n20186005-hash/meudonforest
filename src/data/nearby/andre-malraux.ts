@@ -9,6 +9,11 @@ export const andreMalrauxPark: NearbyPlace = {
   map: 'Parc départemental André-Malraux, 39 avenue Pablo-Picasso, 92000 Nanterre, France',
   source: 'https://www.hauts-de-seine.fr/le-parc-andre-malraux',
   more: 'https://destination.hauts-de-seine.fr/le-parc-departemental-andre-malraux-a-nanterre.html',
+  image: {
+    url: "/nearby/parc-andre-malraux.webp",
+    credit: "Guilhem Vellut",
+    page: "https://commons.wikimedia.org/wiki/File:Parc_Andr%C3%A9_Malraux_%40_Nanterre_(34800978370).jpg",
+  },
   text: {
     fr: [
       "Aménagé sur d’anciens terrains de carrières et des friches, le parc a ouvert progressivement de 1977 à 1980. Des déblais du chantier de La Défense ont servi à modeler son relief.",

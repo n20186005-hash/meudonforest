@@ -10,6 +10,11 @@ export const natureBrassensPlaces: NearbyPlace[] = [
     map: 'Maison de la Nature et de l’Arbre, 14 ruelle des Ménagères, 92190 Meudon, France',
     source: 'https://www.seineouest.fr/vos-activites/maison-de-la-nature',
     more: 'https://www.seineouest.fr/fetedelanature',
+    image: {
+      url: "/nearby/maison-nature-arbre.webp",
+      credit: "Grand Paris Seine Ouest",
+      page: "https://www.seineouest.fr/vos-activites/maison-de-la-nature",
+    },
     text: {
       fr: [
         "La Maison de la Nature et de l’Arbre est un lieu d’éducation à l’environnement géré par Grand Paris Seine Ouest. En mai 2026, elle a accueilli la Fête de la Nature autour de son jardin et des pratiques de jardinage écologique.",
@@ -76,6 +81,11 @@ export const natureBrassensPlaces: NearbyPlace[] = [
     map: 'Parc Georges Brassens, 2 place Jacques-Marette, 75015 Paris, France',
     source: 'https://www.paris.fr/lieux/parc-georges-brassens-1805',
     more: 'https://www.paris.fr/pages/le-parc-georges-brassens-l-endroit-ideal-pour-se-becoter-sur-les-bancs-publics-35711',
+    image: {
+      url: "/nearby/parc-georges-brassens.webp",
+      credit: "Sortir à Paris",
+      page: "https://www.sortiraparis.com/nl/wat-te-bezoeken-in-parijs/wandelen/articles/10013-het-georges-brassens-park-een-luchtbel-van-platteland-in-het-15e-arrondissement",
+    },
     text: {
       fr: [
         "Le parc public a pris la place des anciens abattoirs de Vaugirard. Le site avait auparavant accueilli des vignes puis des cultures maraîchères. Les noms de certaines allées rappellent les chansons de Georges Brassens.",

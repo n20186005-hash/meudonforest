@@ -9,6 +9,11 @@ export const museeFournaise: NearbyPlace = {
   map: 'Musée Fournaise, 3 rue du Bac, 78400 Chatou, France',
   source: 'https://www.musee-fournaise.com/informations-pratiques/acces/',
   more: 'https://www.chatou.fr/mes-loisirs/culture/le-musee-fournaise/',
+  image: {
+    url: "/nearby/musee-fournaise-chatou.webp",
+    credit: "Pymouss44",
+    page: "https://commons.wikimedia.org/wiki/File:Maison_Fournaise01.jpg",
+  },
   text: {
     fr: [
       "Le musée occupe une ancienne guinguette du XIXe siècle sur l’île des Impressionnistes. Le restaurant de la famille Fournaise a servi de décor au Déjeuner des canotiers de Pierre-Auguste Renoir.",

@@ -9,6 +9,11 @@ export const museeMarmottanMonet: NearbyPlace = {
   map: 'Musée Marmottan Monet, 2 rue Louis-Boilly, 75016 Paris, France',
   source: 'https://www.marmottan.fr/preparer-sa-visite/informations-pratiques/',
   more: 'https://www.marmottan.fr/le-musee/historique/',
+  image: {
+    url: "/nearby/musee-marmottan-monet-paris.webp",
+    credit: "Wikimedia Commons",
+    page: "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_marmottant_monet.jpg",
+  },
   text: {
     fr: [
       "Paul Marmottan lègue son hôtel particulier et ses collections à l’Académie des beaux-arts. Le musée ouvre en 1934. Les legs et les dons l’enrichissent ensuite d’un important ensemble impressionniste.",

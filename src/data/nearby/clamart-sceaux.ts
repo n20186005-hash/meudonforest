@@ -10,6 +10,11 @@ export const clamartSceauxPlaces: NearbyPlace[] = [
     map: 'Parc de la Maison Blanche, 2 rue Gabriel Péri, 92140 Clamart, France',
     source: 'https://www.clamart.fr/fr/annuaire-des-lieux-de-l%E2%80%99agenda/parc-de-la-maison-blanche',
     more: 'https://patrimoine.clamart.fr/monuments/27',
+    image: {
+      url: "/nearby/parc-de-la-maison-blanche.webp",
+      credit: "FranceRent",
+      page: "https://francerent.com/destinations/Clamart",
+    },
     text: {
       fr: [
         "Aménagé dans les années 1830, ce jardin à l’anglaise comprenait une orangerie, des serres et une grotte. L’étang et le kiosque à musique sont les deux éléments de cet ensemble que le parcours patrimonial de Clamart signale encore aujourd’hui.",

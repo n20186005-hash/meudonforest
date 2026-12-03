@@ -9,6 +9,11 @@ export const chateauMalmaison: NearbyPlace = {
   map: 'Château de Malmaison, avenue du Château de Malmaison, 92500 Rueil-Malmaison, France',
   source: 'https://musees-nationaux-malmaison.fr/chateau-malmaison/informations-pratiques',
   more: 'https://musees-nationaux-malmaison.fr/chateau-malmaison/histoire-du-chateau-de-malmaison',
+  image: {
+    url: "/nearby/chateau-de-malmaison.webp",
+    credit: "Pedro Faber",
+    page: "https://commons.wikimedia.org/wiki/File:Chateaudemalmaison.jpg",
+  },
   text: {
     fr: [
       "Joséphine Bonaparte acquiert Malmaison en 1799. De 1800 à 1802, les ministres du Consulat s’y réunissent régulièrement. Joséphine y conserve sa résidence après son divorce et y vit jusqu’à sa mort en 1814.",

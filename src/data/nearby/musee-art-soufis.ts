@@ -9,6 +9,11 @@ export const museeArtSoufis: NearbyPlace = {
   map: 'Musée d’Art et de Culture Soufis MTO, 6 avenue des Tilleuls, 78400 Chatou, France',
   source: 'https://www.macsmto.fr/visiter/',
   more: 'https://www.macsmto.fr/collection/',
+  image: {
+    url: "/nearby/musee-art-culture-soufis-mto.webp",
+    credit: "Jean-Pierre Dalbéra",
+    page: "https://commons.wikimedia.org/wiki/File:Le_Mus%C3%A9e_d%E2%80%99Art_et_de_Culture_Soufis_MTO_(Chatou)_(54805313791).png",
+  },
   text: {
     fr: [
       "Le musée a ouvert en septembre 2024 dans un hôtel particulier du XIXe siècle à Chatou. Il présente les traditions artistiques du soufisme et les rapproche de la création contemporaine.",

@@ -9,6 +9,11 @@ export const villaSavoye: NearbyPlace = {
   map: 'Villa Savoye, 82 rue de Villiers, 78300 Poissy, France',
   source: 'https://www.villa-savoye.fr/visiter/informations-pratiques',
   more: 'https://www.villa-savoye.fr/decouvrir/histoire-de-la-villa-savoye',
+  image: {
+    url: "/nearby/villa-savoye-poissy.webp",
+    credit: "Wasily",
+    page: "https://commons.wikimedia.org/wiki/File:Savoye_3.JPG",
+  },
   text: {
     fr: [
       "Pierre et Eugénie Savoye commandent une maison de campagne en 1928. Le Corbusier et Pierre Jeanneret conçoivent la villa, achevée en 1931. Elle fait partie de l’ensemble d’œuvres de Le Corbusier inscrit au patrimoine mondial en 2016.",

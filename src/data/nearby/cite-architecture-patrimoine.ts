@@ -9,6 +9,11 @@ export const citeArchitecture: NearbyPlace = {
   map: 'Cité de l’architecture et du patrimoine, 1 place du Trocadéro et du 11 Novembre, 75116 Paris, France',
   source: 'https://www.citedelarchitecture.fr/fr/informations-pratiques',
   more: 'https://collections.citedelarchitecture.fr/fr/article/histoire-du-musee',
+  image: {
+    url: "/nearby/cite-architecture-patrimoine-paris.webp",
+    credit: "Architecture Patrimoine",
+    page: "https://commons.wikimedia.org/wiki/File:Cite_de_l'architecture_et_du_patrimoine.jpg",
+  },
   text: {
     fr: [
       "Le Musée de sculpture comparée ouvre en 1882 dans l’ancien palais du Trocadéro. Il devient le Musée des Monuments français en 1937, dans le nouveau palais de Chaillot. La Cité ouvre en 2007 avec une galerie consacrée à l’architecture moderne et contemporaine.",

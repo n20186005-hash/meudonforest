@@ -10,6 +10,11 @@ export const jardyBelmondoPlaces: NearbyPlace[] = [
     map: 'Haras de Jardy, 39 boulevard de Jardy, 92430 Marnes-la-Coquette, France',
     source: 'https://www.hauts-de-seine.fr/sortir-et-decouvrir/sport/equipements-sportifs/le-domaine-du-haras-de-jardy',
     more: 'https://harasdejardy.com/',
+    image: {
+      url: "/nearby/haras-de-jardy.webp",
+      credit: "Télérama",
+      page: "https://www.telerama.fr/sortir/balade-de-saint-cloud-a-marnes-la-coquette-le-bonheur-sous-le-sabot-d-un-cheval-7013927.php",
+    },
     text: {
       fr: [
         "L’État confie le haras au Département en 1980, puis le domaine devient propriété départementale en 2007. Les écuries historiques et les installations sportives actuelles se lisent côte à côte.",
@@ -76,6 +81,11 @@ export const jardyBelmondoPlaces: NearbyPlace[] = [
     map: 'Musée Paul Belmondo, Château Buchillot, 14 rue de l’Abreuvoir, 92100 Boulogne-Billancourt, France',
     source: 'https://www.boulognebillancourt.com/loisirs/culture/musees/musee-paul-belmondo',
     more: 'https://musees.boulognebillancourt.com/fr/les-musees',
+    image: {
+      url: "/nearby/musee-paul-belmondo.webp",
+      credit: "VisitParisRegion",
+      page: "https://www.visitparisregion.com/en/paul-belmondo-museum",
+    },
     text: {
       fr: [
         "Le musée occupe le château Buchillot, une demeure du XVIIIe siècle. Il a ouvert en 2010 après la donation à la Ville, en 2007, d’œuvres et de documents d’atelier par les enfants du sculpteur Paul Belmondo.",

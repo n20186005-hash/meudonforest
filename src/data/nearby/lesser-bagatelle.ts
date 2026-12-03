@@ -10,6 +10,11 @@ export const lesserBagatellePlaces: NearbyPlace[] = [
     map: 'Parc de Lesser, 59 rue de Sèvres, 92410 Ville-d’Avray, France',
     source: 'https://www.seineouest.fr/ecojardin-square-pasteur-parc-lesser',
     more: 'https://www.mairie-villedavray.fr/Parcs-et-jardins/4057/',
+    image: {
+      url: "/nearby/parc-de-lesser.webp",
+      credit: "Stéphane",
+      page: "https://commons.wikimedia.org/wiki/File:Ville-d'Avray_-_parc_de_Lesser_-_bo%C3%AEte_%C3%A0_livres.jpg",
+    },
     text: {
       fr: [
         "Créé comme jardin privé au XIXe siècle, le parc de Lesser est ouvert au public depuis 1950. La commune l’a rénové en 2008 en conservant sa composition symétrique.",
@@ -76,6 +81,11 @@ export const lesserBagatellePlaces: NearbyPlace[] = [
     map: 'Parc de Bagatelle, Grille de Sèvres, route de Sèvres à Neuilly, 75016 Paris, France',
     source: 'https://www.paris.fr/lieux/parc-de-bagatelle-1808',
     more: 'https://www.paris.fr/pages/le-parc-de-bagatelle-un-ecrin-botanique-a-chaque-saison-20617',
+    image: {
+      url: "/nearby/parc-de-bagatelle.webp",
+      credit: "Wikimedia Commons",
+      page: "https://commons.wikimedia.org/wiki/File:Parc_de_Bagatelle_%40_Paris_(27765961074).jpg",
+    },
     text: {
       fr: [
         "Le comte d’Artois a acquis le domaine de Bagatelle en 1775. La Ville de Paris l’a racheté en 1905 et a confié son réaménagement à Jean-Claude-Nicolas Forestier, qui a développé les collections botaniques et la roseraie.",

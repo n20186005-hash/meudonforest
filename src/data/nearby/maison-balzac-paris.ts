@@ -9,6 +9,11 @@ export const maisonBalzacParis: NearbyPlace = {
   map: '49 rue Raynouard, 75016 Paris, France',
   source: 'https://www.maisondebalzac.paris.fr/votre-visite/informations-pratiques',
   more: 'https://www.maisondebalzac.paris.fr/votre-visite/la-maison-de-balzac',
+  image: {
+    url: "/nearby/maison-de-balzac-paris.webp",
+    credit: "WhichMuseum",
+    page: "https://whichmuseum.com/museum/maison-de-balzac-paris-6787",
+  },
   text: {
     fr: [
       "Honoré de Balzac occupe une partie de cette maison de Passy de 1840 à 1847. Il y remanie La Comédie humaine dans son cabinet de travail. La maison devient un musée municipal en 1949.",

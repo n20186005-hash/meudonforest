@@ -9,6 +9,11 @@ export const chateauMaisons: NearbyPlace = {
   map: 'Château de Maisons, 2 avenue Carnot, 78600 Maisons-Laffitte, France',
   source: 'https://www.chateau-maisons.fr/visiter/informations-pratiques',
   more: 'https://www.chateau-maisons.fr/decouvrir/histoire-du-monument',
+  image: {
+    url: "/nearby/chateau-de-maisons-maisons-laffitte.webp",
+    credit: "EXistenZ",
+    page: "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Maisons-Laffitte.jpg",
+  },
   text: {
     fr: [
       "René de Longueil confie au XVIIe siècle la construction du château à François Mansart. Louis XIV le visite en 1651. Jacques Laffitte acquiert ensuite le domaine en 1818 et fait lotir une partie du parc.",

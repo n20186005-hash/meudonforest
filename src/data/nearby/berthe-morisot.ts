@@ -9,6 +9,11 @@ export const bertheMorisot: NearbyPlace = {
   map: 'Maison Berthe Morisot, 1 avenue de la Drionne, 78380 Bougival, France',
   source: 'https://maisonberthemorisot.fr/preparer-sa-visite/',
   more: 'https://maisonberthemorisot.fr/la-maison/',
+  image: {
+    url: "/nearby/maison-berthe-morisot-bougival.webp",
+    credit: "Télérama",
+    page: "https://www.telerama.fr/arts-expositions/a-partir-de-la-maison-berthe-morisot-balade-dans-le-bougival-du-xix-siecle-7027254.php",
+  },
   text: {
     fr: [
       "Berthe Morisot séjourne dans cette maison de Bougival avec Eugène Manet et leur fille Julie de 1881 à 1884. La Ville acquiert la demeure en 2015 et l’ouvre au public en décembre 2024.",

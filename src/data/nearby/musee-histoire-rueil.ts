@@ -9,6 +9,11 @@ export const museeHistoireRueil: NearbyPlace = {
   map: 'Musée d’Histoire locale de Rueil-Malmaison, place du 11 Novembre 1918, 92500 Rueil-Malmaison, France',
   source: 'https://www.rueil-tourisme.com/patrimoine-culturel/musee-dhistoire-locale/',
   more: 'https://www.villederueil.fr/sortir-loisirs/les-lieux-culturels-et-patrimoniaux/musees-et-lieux-dexposition/musee-dhistoire-locale/',
+  image: {
+    url: "/nearby/musee-histoire-locale-rueil-malmaison.webp",
+    credit: "France Voyage",
+    page: "https://www.france-voyage.com/tourisme/musee-histoire-locale-rueil-malmaison-2898.htm",
+  },
   text: {
     fr: [
       "Le musée municipal a ouvert en 1982 dans l’ancienne mairie de Rueil-Malmaison. Ses salles thématiques racontent la vie de la commune à partir d’objets, d’œuvres et de souvenirs locaux.",

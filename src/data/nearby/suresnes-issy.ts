@@ -10,6 +10,11 @@ export const suresnesIssyPlaces: NearbyPlace[] = [
     map: 'MUS Musée d’histoire urbaine et sociale de Suresnes, 1 place Michel Colucci, 92150 Suresnes, France',
     source: 'https://mus.suresnes.fr/le-musee/',
     more: 'https://mus.suresnes.fr/se-rendre-au-mus/plan-daccessibilite-depuis-le-tramway-t2-au-mus-en-francais-facile/',
+    image: {
+      url: "/nearby/mus-suresnes.webp",
+      credit: "Wikimedia Commons",
+      page: "https://commons.wikimedia.org/wiki/File:2013_MUS_Musee_Urbanisme_de_Suresnes.JPG",
+    },
     text: {
       fr: [
         "Le MUS a ouvert dans l’ancienne gare de Suresnes-Longchamp en juin 2013. Le bâtiment ferroviaire date de 1889. Le musée retrace l’évolution de la ville et met l’accent sur l’urbanisme social de l’entre-deux-guerres.",
@@ -76,6 +81,11 @@ export const suresnesIssyPlaces: NearbyPlace[] = [
     map: 'Parc Saint Jean-Paul II, rue Minard, 92130 Issy-les-Moulineaux, France',
     source: 'https://www.issy.com/espaces-verts',
     more: 'https://destination.hauts-de-seine.fr/parc-jean-paul-2-issy-les-moulineaux.html',
+    image: {
+      url: "/nearby/parc-saint-jean-paul-ii.webp",
+      credit: "Wikimedia Commons",
+      page: "https://commons.wikimedia.org/wiki/File:Parc_Jean-Paul_II_%40_Issy-les-Moulineaux_(34951001412).jpg",
+    },
     text: {
       fr: [
         "Le parc occupe une partie des anciens jardins du séminaire de Saint-Sulpice. En 1975, la Ville a signé un bail de longue durée pour y aménager le parc public. Son nom rappelle la visite de Jean-Paul II en 1980.",

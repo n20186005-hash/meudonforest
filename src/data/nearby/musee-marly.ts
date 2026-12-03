@@ -9,6 +9,11 @@ export const museeMarly: NearbyPlace = {
   map: 'Musée du Domaine royal de Marly, 1 Grille royale, 78160 Marly-le-Roi, France',
   source: 'https://musee-domaine-marly.fr/acces/',
   more: 'https://musee-domaine-marly.fr/le-parcours/',
+  image: {
+    url: "/nearby/musee-domaine-royal-de-marly.webp",
+    credit: "Amis du Domaine de Marly",
+    page: "https://www.amis-domaine-marly.fr/coinDesAmis/bienvenue-au-musee-du-domaine-royal-de-marly-par-sophie-lardenois-23",
+  },
   text: {
     fr: [
       "Louis XIV fit aménager à Marly une résidence de retrait où il recevait des invités choisis. Le bâtiment actuel du musée a ouvert en 1982 à la Grille royale, l’entrée historique du domaine.",

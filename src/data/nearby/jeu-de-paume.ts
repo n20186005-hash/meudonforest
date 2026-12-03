@@ -9,6 +9,11 @@ export const jeuDePaume: NearbyPlace = {
   map: 'Salle du Jeu de Paume, 1 rue du Jeu de Paume, 78000 Versailles, France',
   source: 'https://www.versailles-tourisme.com/salle-du-jeu-de-paume.html',
   more: 'https://www.chateauversailles.fr/decouvrir/domaine/salle-jeu-paume',
+  image: {
+    url: "/nearby/salle-du-jeu-de-paume-versailles.webp",
+    credit: "Wikimedia Commons",
+    page: "https://commons.wikimedia.org/wiki/File:Salle_du_jeu_de_paume_Versailles.jpg",
+  },
   text: {
     fr: [
       "Cette salle a été construite en 1686 pour le jeu de paume, ancêtre du tennis. Le 20 juin 1789, des députés y prêtent serment de rester réunis jusqu’à ce que la France ait une constitution écrite.",

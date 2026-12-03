@@ -10,6 +10,11 @@ export const architectureVenues: NearbyPlace[] = [
     map: 'Maison La Roche, 10 square du Docteur Blanche, 75016 Paris, France',
     source: 'https://www.fondationlecorbusier.fr/en/visit/maison-la-roche-paris/',
     more: 'https://www.fondationlecorbusier.fr/en/work-architecture/achievements-maisons-la-roche-jeanneret-paris-france-1923-1925/',
+    image: {
+      url: "/nearby/maison-la-roche.webp",
+      credit: "mwanasimba",
+      page: "https://commons.wikimedia.org/wiki/File:Maison_de_La_Roche_en_hiver_(3224041845).jpg",
+    },
     text: {
       fr: [
         "Le Corbusier et Pierre Jeanneret ont conçu cette maison entre 1923 et 1925 pour le banquier et collectionneur Raoul La Roche. Le projet réunit une galerie destinée à ses tableaux et des pièces d’habitation.",
@@ -76,6 +81,11 @@ export const architectureVenues: NearbyPlace[] = [
     map: 'Espace Richaud, 78 boulevard de la Reine, 78000 Versailles, France',
     source: 'https://www.versailles.fr/188/culture/espace-richaud.htm',
     more: 'https://www.versailles.fr/185/culture/espace-richaud/histoire-de-l-espace-richaud.htm',
+    image: {
+      url: "/nearby/espace-richaud.webp",
+      credit: "Sebring12Hrs",
+      page: "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_Richaud%2C_Versailles_1.jpg",
+    },
     text: {
       fr: [
         "Le chantier de l’hôpital royal a commencé en 1781 sous la direction de Charles-François Darnaudin. La Ville a restauré l’ancienne chapelle, devenue un espace culturel ouvert au public en 2015.",

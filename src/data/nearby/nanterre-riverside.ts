@@ -9,6 +9,11 @@ export const cheminIlePark: NearbyPlace = {
   map: 'Parc départemental du Chemin de l’Île, 90 avenue Hoche, 92000 Nanterre, France',
   source: 'https://www.hauts-de-seine.fr/le-parc-du-chemin-de-lile',
   more: 'https://www.hauts-de-seine.fr/faq-parc-departemental-du-chemin-de-lile',
+  image: {
+    url: "/nearby/parc-du-chemin-de-lile.webp",
+    credit: "Wikimedia Commons",
+    page: "https://commons.wikimedia.org/wiki/File:ParcDuCheminDeLIleNanterre2.jpg",
+  },
   text: {
     fr: [
       "Le parc a ouvert en juin 2006 dans un secteur de Nanterre marqué par les Papeteries de la Seine et les grandes infrastructures routières. Lors de l’aménagement, du béton récupéré sur place a servi de fondation pour les allées. Le parc a été agrandi en 2012.",

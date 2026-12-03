@@ -9,6 +9,11 @@ export const museeGrenouillere: NearbyPlace = {
   map: 'Musée de la Grenouillère, 12 Grande Rue, 78290 Croissy-sur-Seine, France',
   source: 'https://www.chanorier.com/voir/le-musee-de-la-grenouillere',
   more: 'https://www.grenouillere-museum.com/grenouillere/',
+  image: {
+    url: "/nearby/musee-de-la-grenouillere.webp",
+    credit: "Saint Germain Boucles de Seine",
+    page: "https://www.seine-saintgermain.fr/les-villes-et-villages/terres-dartistes/croissy-sur-seine/",
+  },
   text: {
     fr: [
       "Dans la seconde moitié du XIXe siècle, la Grenouillère attirait les amateurs de bains, de canotage et de bals sur la Seine. Monet et Renoir ont peint ce lieu de loisirs en 1869. Le musée qui en conserve la mémoire occupe les anciens communs du château Chanorier.",

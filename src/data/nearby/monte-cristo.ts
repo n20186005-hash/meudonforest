@@ -9,6 +9,11 @@ export const monteCristo: NearbyPlace = {
   map: '48.881076, 2.105606',
   source: 'https://chateau-monte-cristo.com/main/plan-acces/',
   more: 'https://chateau-monte-cristo.com/main/presentation-chateau/',
+  image: {
+    url: "/nearby/chateau-de-monte-cristo.webp",
+    credit: "Moonik",
+    page: "https://commons.wikimedia.org/wiki/File:Le_Port-Marly_Ch%C3%A2teau_de_Monte-Cristo_001.JPG",
+  },
   text: {
     fr: [
       "Alexandre Dumas confie à l’architecte Hippolyte Durand la construction de sa demeure sur les coteaux du Port-Marly. Il y reçoit ses invités pour la pendaison de crémaillère en 1847.",
